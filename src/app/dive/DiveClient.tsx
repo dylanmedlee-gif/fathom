@@ -29,6 +29,7 @@ import {
   type TodayPayload,
 } from "@/lib/client/types";
 import { sfx } from "@/lib/sfx";
+import { replaceUrl } from "@/lib/client/nav";
 import { ConfirmDialog } from "@/components/ConfirmDialog";
 import { DepthColumn } from "@/components/DepthColumn";
 import { TierBadge, tierName } from "@/components/TierBadge";
@@ -387,7 +388,7 @@ export function DiveClient() {
       const n = info.endlessNumber;
       updateStore((s) => ({ ...s, endlessCounter: Math.max(s.endlessCounter, n) }));
     }
-    window.history.replaceState(null, "", `/dive?attempt=${info.attemptId}`);
+    replaceUrl(`/dive?attempt=${info.attemptId}`);
     void startRound(0);
   }
 
@@ -817,7 +818,7 @@ export function DiveClient() {
               payload={payload}
               onDiveAgain={() => void restart()}
               onNewEndless={() => {
-                window.history.replaceState(null, "", "/dive?mode=endless&new=1");
+                replaceUrl("/dive?mode=endless&new=1");
                 void createAttempt("endless");
               }}
               onRestart={() => setConfirmOpen(true)}

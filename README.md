@@ -128,6 +128,16 @@ dog-breeds,lagotto-romagnolo,9900
 consistently within a prompt. Lines starting with `#` are ignored. Re-run `npm run build:rarity` afterwards. If the file is
 missing, the source contributes nothing. See `data/popularity/google.csv.example`.
 
+## Browser-only build
+
+`npm run build:standalone` writes `dist-standalone/` (`index.html`, `app.js`, `app.css`, `data.json`). Host it on any
+static file server. It runs the same pages and the same API route handlers inside the page: `fetch('/api/…')` is answered
+in-page and Prisma is swapped for an in-memory database saved to `localStorage` (`standalone/memdb.ts`). Pages use
+`#home`, `#dive`, `#archive`, `#logbook`, `#options` and `#how-to-play` addresses.
+
+The trade-offs: answers ship to the browser (so they are not hidden from someone who opens dev tools), progress lives
+only in that browser, and the percentile only counts your own dives. Use the full server build for a real launch.
+
 ## Switching to Postgres for deployment
 
 The schema avoids SQLite-only features (JSON is stored as strings), so it moves over cleanly:

@@ -11,3 +11,4 @@ playwright-report/
 .env
 .claude/
 data/cache/pageviews.json
+dist-standalone/
