@@ -1,0 +1,91 @@
+// Portable schema: switching `provider` to "postgresql" (and DATABASE_URL) is the
+// only change needed to run on Postgres. No SQLite-only features are used.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Attempt {
+  id            String    @id @default(cuid())
+  playerId      String
+  mode          String // "daily" | "archive" | "endless"
+  boardKey      String // e.g. "daily:2026-12-02" or "endless:<uuid>"
+  dayNumber     Int?
+  endlessNumber Int?
+  attemptIndex  Int
+  promptIds     String // JSON string array
+  status        String    @default("active") // "active" | "complete" | "abandoned"
+  isOfficial    Boolean   @default(false)
+  totalScore    Int       @default(0)
+  createdAt     DateTime  @default(now())
+  completedAt   DateTime?
+  rounds        Round[]
+  feedback      Feedback[]
+
+  @@index([playerId, boardKey])
+  @@index([boardKey, isOfficial, status])
+  @@index([playerId, mode])
+}
+
+model Round {
+  id            String    @id @default(cuid())
+  attemptId     String
+  attempt       Attempt   @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  roundIndex    Int
+  promptId      String
+  startedAt     DateTime?
+  previewEndsAt DateTime?
+  deadlineAt    DateTime?
+  state         String    @default("pending") // "pending" | "active" | "accepted" | "missed"
+  answerId      String?
+  typedText     String    @default("")
+  tier          String?
+  points        Int       @default(0)
+  missReason    String? // "blank" | "unrecognized"
+  counted       Boolean   @default(false)
+  eligible      Boolean   @default(false) // first exposure; tallied only if the attempt ends up official
+
+  @@unique([attemptId, roundIndex])
+  @@index([promptId])
+}
+
+model PromptExposure {
+  playerId     String
+  promptId     String
+  firstSeenAt  DateTime @default(now())
+  firstRoundId String
+
+  @@id([playerId, promptId])
+}
+
+model AnswerTally {
+  promptId String
+  answerId String
+  count    Int    @default(0)
+
+  @@id([promptId, answerId])
+}
+
+model TierSnapshot {
+  id         String   @id @default(cuid())
+  boardKey   String? // null = rolling endless snapshot
+  promptId   String
+  tiersJson  String
+  computedAt DateTime @default(now())
+
+  @@unique([boardKey, promptId])
+  @@index([promptId, computedAt])
+}
+
+model Feedback {
+  id        String   @id @default(cuid())
+  attemptId String
+  attempt   Attempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  rating    Int?
+  note      String   @default("")
+  createdAt DateTime @default(now())
+}

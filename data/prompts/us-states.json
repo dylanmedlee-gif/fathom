@@ -1,0 +1,362 @@
+{
+  "id": "us-states",
+  "text": "Name a US state",
+  "category": "geography",
+  "answers": [
+    {
+      "id": "alabama",
+      "name": "Alabama",
+      "aliases": [],
+      "wikiTitle": "Alabama",
+      "manualPopularity": 5
+    },
+    {
+      "id": "alaska",
+      "name": "Alaska",
+      "aliases": [],
+      "wikiTitle": "Alaska",
+      "manualPopularity": 5
+    },
+    {
+      "id": "arizona",
+      "name": "Arizona",
+      "aliases": [],
+      "wikiTitle": "Arizona",
+      "manualPopularity": 5
+    },
+    {
+      "id": "arkansas",
+      "name": "Arkansas",
+      "aliases": [],
+      "wikiTitle": "Arkansas",
+      "manualPopularity": 4
+    },
+    {
+      "id": "california",
+      "name": "California",
+      "aliases": [],
+      "wikiTitle": "California",
+      "manualPopularity": 5
+    },
+    {
+      "id": "colorado",
+      "name": "Colorado",
+      "aliases": [],
+      "wikiTitle": "Colorado",
+      "manualPopularity": 5
+    },
+    {
+      "id": "connecticut",
+      "name": "Connecticut",
+      "aliases": [],
+      "wikiTitle": "Connecticut",
+      "manualPopularity": 4
+    },
+    {
+      "id": "delaware",
+      "name": "Delaware",
+      "aliases": [],
+      "wikiTitle": "Delaware",
+      "manualPopularity": 4
+    },
+    {
+      "id": "florida",
+      "name": "Florida",
+      "aliases": [],
+      "wikiTitle": "Florida",
+      "manualPopularity": 5
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "aliases": [],
+      "wikiTitle": "Georgia (U.S. state)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "aliases": [],
+      "wikiTitle": "Hawaii",
+      "manualPopularity": 5
+    },
+    {
+      "id": "idaho",
+      "name": "Idaho",
+      "aliases": [],
+      "wikiTitle": "Idaho",
+      "manualPopularity": 4
+    },
+    {
+      "id": "illinois",
+      "name": "Illinois",
+      "aliases": [],
+      "wikiTitle": "Illinois",
+      "manualPopularity": 5
+    },
+    {
+      "id": "indiana",
+      "name": "Indiana",
+      "aliases": [],
+      "wikiTitle": "Indiana",
+      "manualPopularity": 4
+    },
+    {
+      "id": "iowa",
+      "name": "Iowa",
+      "aliases": [],
+      "wikiTitle": "Iowa",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kansas",
+      "name": "Kansas",
+      "aliases": [],
+      "wikiTitle": "Kansas",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kentucky",
+      "name": "Kentucky",
+      "aliases": [],
+      "wikiTitle": "Kentucky",
+      "manualPopularity": 4
+    },
+    {
+      "id": "louisiana",
+      "name": "Louisiana",
+      "aliases": [],
+      "wikiTitle": "Louisiana",
+      "manualPopularity": 4
+    },
+    {
+      "id": "maine",
+      "name": "Maine",
+      "aliases": [],
+      "wikiTitle": "Maine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "maryland",
+      "name": "Maryland",
+      "aliases": [],
+      "wikiTitle": "Maryland",
+      "manualPopularity": 4
+    },
+    {
+      "id": "massachusetts",
+      "name": "Massachusetts",
+      "aliases": [],
+      "wikiTitle": "Massachusetts",
+      "manualPopularity": 4
+    },
+    {
+      "id": "michigan",
+      "name": "Michigan",
+      "aliases": [],
+      "wikiTitle": "Michigan",
+      "manualPopularity": 5
+    },
+    {
+      "id": "minnesota",
+      "name": "Minnesota",
+      "aliases": [],
+      "wikiTitle": "Minnesota",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi",
+      "aliases": [],
+      "wikiTitle": "Mississippi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "missouri",
+      "name": "Missouri",
+      "aliases": [],
+      "wikiTitle": "Missouri",
+      "manualPopularity": 4
+    },
+    {
+      "id": "montana",
+      "name": "Montana",
+      "aliases": [],
+      "wikiTitle": "Montana",
+      "manualPopularity": 4
+    },
+    {
+      "id": "nebraska",
+      "name": "Nebraska",
+      "aliases": [],
+      "wikiTitle": "Nebraska",
+      "manualPopularity": 4
+    },
+    {
+      "id": "nevada",
+      "name": "Nevada",
+      "aliases": [],
+      "wikiTitle": "Nevada",
+      "manualPopularity": 4
+    },
+    {
+      "id": "new-hampshire",
+      "name": "New Hampshire",
+      "aliases": [],
+      "wikiTitle": "New Hampshire",
+      "manualPopularity": 4
+    },
+    {
+      "id": "new-jersey",
+      "name": "New Jersey",
+      "aliases": [],
+      "wikiTitle": "New Jersey",
+      "manualPopularity": 5
+    },
+    {
+      "id": "new-mexico",
+      "name": "New Mexico",
+      "aliases": [],
+      "wikiTitle": "New Mexico",
+      "manualPopularity": 4
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "aliases": [
+        "ny"
+      ],
+      "wikiTitle": "New York (state)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "north-carolina",
+      "name": "North Carolina",
+      "aliases": [],
+      "wikiTitle": "North Carolina",
+      "manualPopularity": 4
+    },
+    {
+      "id": "north-dakota",
+      "name": "North Dakota",
+      "aliases": [],
+      "wikiTitle": "North Dakota",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ohio",
+      "name": "Ohio",
+      "aliases": [],
+      "wikiTitle": "Ohio",
+      "manualPopularity": 5
+    },
+    {
+      "id": "oklahoma",
+      "name": "Oklahoma",
+      "aliases": [],
+      "wikiTitle": "Oklahoma",
+      "manualPopularity": 4
+    },
+    {
+      "id": "oregon",
+      "name": "Oregon",
+      "aliases": [],
+      "wikiTitle": "Oregon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pennsylvania",
+      "name": "Pennsylvania",
+      "aliases": [],
+      "wikiTitle": "Pennsylvania",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rhode-island",
+      "name": "Rhode Island",
+      "aliases": [],
+      "wikiTitle": "Rhode Island",
+      "manualPopularity": 3,
+      "pearl": true
+    },
+    {
+      "id": "south-carolina",
+      "name": "South Carolina",
+      "aliases": [],
+      "wikiTitle": "South Carolina",
+      "manualPopularity": 4
+    },
+    {
+      "id": "south-dakota",
+      "name": "South Dakota",
+      "aliases": [],
+      "wikiTitle": "South Dakota",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tennessee",
+      "name": "Tennessee",
+      "aliases": [],
+      "wikiTitle": "Tennessee",
+      "manualPopularity": 4
+    },
+    {
+      "id": "texas",
+      "name": "Texas",
+      "aliases": [],
+      "wikiTitle": "Texas",
+      "manualPopularity": 5
+    },
+    {
+      "id": "utah",
+      "name": "Utah",
+      "aliases": [],
+      "wikiTitle": "Utah",
+      "manualPopularity": 4
+    },
+    {
+      "id": "vermont",
+      "name": "Vermont",
+      "aliases": [],
+      "wikiTitle": "Vermont",
+      "manualPopularity": 4
+    },
+    {
+      "id": "virginia",
+      "name": "Virginia",
+      "aliases": [],
+      "wikiTitle": "Virginia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "washington",
+      "name": "Washington",
+      "aliases": [
+        "washington state"
+      ],
+      "wikiTitle": "Washington (state)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "west-virginia",
+      "name": "West Virginia",
+      "aliases": [],
+      "wikiTitle": "West Virginia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wisconsin",
+      "name": "Wisconsin",
+      "aliases": [],
+      "wikiTitle": "Wisconsin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wyoming",
+      "name": "Wyoming",
+      "aliases": [],
+      "wikiTitle": "Wyoming",
+      "manualPopularity": 3
+    }
+  ]
+}

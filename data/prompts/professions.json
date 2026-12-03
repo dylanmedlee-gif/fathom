@@ -1,0 +1,1147 @@
+{
+  "id": "professions",
+  "text": "Name a job or profession",
+  "category": "people",
+  "answers": [
+    {
+      "id": "doctor",
+      "name": "Doctor",
+      "aliases": [
+        "physician",
+        "gp"
+      ],
+      "wikiTitle": "Doctor",
+      "manualPopularity": 5
+    },
+    {
+      "id": "nurse",
+      "name": "Nurse",
+      "aliases": [],
+      "wikiTitle": "Nurse",
+      "manualPopularity": 5
+    },
+    {
+      "id": "teacher",
+      "name": "Teacher",
+      "aliases": [],
+      "wikiTitle": "Teacher",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lawyer",
+      "name": "Lawyer",
+      "aliases": [
+        "attorney",
+        "solicitor",
+        "barrister"
+      ],
+      "wikiTitle": "Lawyer",
+      "manualPopularity": 5
+    },
+    {
+      "id": "engineer",
+      "name": "Engineer",
+      "aliases": [],
+      "wikiTitle": "Engineer",
+      "manualPopularity": 5
+    },
+    {
+      "id": "accountant",
+      "name": "Accountant",
+      "aliases": [],
+      "wikiTitle": "Accountant",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "aliases": [
+        "cook"
+      ],
+      "wikiTitle": "Chef",
+      "manualPopularity": 5
+    },
+    {
+      "id": "firefighter",
+      "name": "Firefighter",
+      "aliases": [
+        "fireman"
+      ],
+      "wikiTitle": "Firefighter",
+      "manualPopularity": 5
+    },
+    {
+      "id": "police-officer",
+      "name": "Police Officer",
+      "aliases": [
+        "policeman",
+        "policewoman",
+        "cop"
+      ],
+      "wikiTitle": "Police Officer",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pilot",
+      "name": "Pilot",
+      "aliases": [
+        "airline pilot"
+      ],
+      "wikiTitle": "Aircraft pilot",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dentist",
+      "name": "Dentist",
+      "aliases": [],
+      "wikiTitle": "Dentist",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pharmacist",
+      "name": "Pharmacist",
+      "aliases": [
+        "druggist"
+      ],
+      "wikiTitle": "Pharmacist",
+      "manualPopularity": 4
+    },
+    {
+      "id": "veterinarian",
+      "name": "Veterinarian",
+      "aliases": [
+        "vet"
+      ],
+      "wikiTitle": "Veterinarian",
+      "manualPopularity": 5
+    },
+    {
+      "id": "farmer",
+      "name": "Farmer",
+      "aliases": [],
+      "wikiTitle": "Farmer",
+      "manualPopularity": 5
+    },
+    {
+      "id": "plumber",
+      "name": "Plumber",
+      "aliases": [],
+      "wikiTitle": "Plumber",
+      "manualPopularity": 5
+    },
+    {
+      "id": "electrician",
+      "name": "Electrician",
+      "aliases": [],
+      "wikiTitle": "Electrician",
+      "manualPopularity": 5
+    },
+    {
+      "id": "carpenter",
+      "name": "Carpenter",
+      "aliases": [
+        "joiner"
+      ],
+      "wikiTitle": "Carpenter",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mechanic",
+      "name": "Mechanic",
+      "aliases": [],
+      "wikiTitle": "Mechanic",
+      "manualPopularity": 5
+    },
+    {
+      "id": "architect",
+      "name": "Architect",
+      "aliases": [],
+      "wikiTitle": "Architect",
+      "manualPopularity": 5
+    },
+    {
+      "id": "scientist",
+      "name": "Scientist",
+      "aliases": [],
+      "wikiTitle": "Scientist",
+      "manualPopularity": 4
+    },
+    {
+      "id": "software-developer",
+      "name": "Software Developer",
+      "aliases": [
+        "programmer",
+        "software engineer",
+        "coder",
+        "developer"
+      ],
+      "wikiTitle": "Software Developer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "artist",
+      "name": "Artist",
+      "aliases": [],
+      "wikiTitle": "Artist",
+      "manualPopularity": 4
+    },
+    {
+      "id": "musician",
+      "name": "Musician",
+      "aliases": [],
+      "wikiTitle": "Musician",
+      "manualPopularity": 4
+    },
+    {
+      "id": "actor",
+      "name": "Actor",
+      "aliases": [
+        "actress"
+      ],
+      "wikiTitle": "Actor",
+      "manualPopularity": 5
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "aliases": [
+        "author",
+        "novelist"
+      ],
+      "wikiTitle": "Writer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "journalist",
+      "name": "Journalist",
+      "aliases": [
+        "reporter"
+      ],
+      "wikiTitle": "Journalist",
+      "manualPopularity": 4
+    },
+    {
+      "id": "photographer",
+      "name": "Photographer",
+      "aliases": [],
+      "wikiTitle": "Photographer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "graphic-designer",
+      "name": "Graphic Designer",
+      "aliases": [
+        "designer"
+      ],
+      "wikiTitle": "Graphic Designer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "banker",
+      "name": "Banker",
+      "aliases": [],
+      "wikiTitle": "Banker",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier",
+      "aliases": [],
+      "wikiTitle": "Cashier",
+      "manualPopularity": 4
+    },
+    {
+      "id": "waiter",
+      "name": "Waiter",
+      "aliases": [
+        "waitress",
+        "server"
+      ],
+      "wikiTitle": "Waiter",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bartender",
+      "name": "Bartender",
+      "aliases": [
+        "barman",
+        "barmaid"
+      ],
+      "wikiTitle": "Bartender",
+      "manualPopularity": 4
+    },
+    {
+      "id": "barista",
+      "name": "Barista",
+      "aliases": [],
+      "wikiTitle": "Barista",
+      "manualPopularity": 4
+    },
+    {
+      "id": "baker",
+      "name": "Baker",
+      "aliases": [],
+      "wikiTitle": "Baker",
+      "manualPopularity": 4
+    },
+    {
+      "id": "butcher",
+      "name": "Butcher",
+      "aliases": [],
+      "wikiTitle": "Butcher",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hairdresser",
+      "name": "Hairdresser",
+      "aliases": [
+        "hairstylist",
+        "hair stylist"
+      ],
+      "wikiTitle": "Hairdresser",
+      "manualPopularity": 4
+    },
+    {
+      "id": "barber",
+      "name": "Barber",
+      "aliases": [],
+      "wikiTitle": "Barber",
+      "manualPopularity": 4
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "aliases": [],
+      "wikiTitle": "Librarian",
+      "manualPopularity": 4
+    },
+    {
+      "id": "judge",
+      "name": "Judge",
+      "aliases": [],
+      "wikiTitle": "Judge",
+      "manualPopularity": 4
+    },
+    {
+      "id": "soldier",
+      "name": "Soldier",
+      "aliases": [],
+      "wikiTitle": "Soldier",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sailor",
+      "name": "Sailor",
+      "aliases": [],
+      "wikiTitle": "Sailor",
+      "manualPopularity": 3
+    },
+    {
+      "id": "astronaut",
+      "name": "Astronaut",
+      "aliases": [],
+      "wikiTitle": "Astronaut",
+      "manualPopularity": 4
+    },
+    {
+      "id": "surgeon",
+      "name": "Surgeon",
+      "aliases": [],
+      "wikiTitle": "Surgeon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "psychologist",
+      "name": "Psychologist",
+      "aliases": [],
+      "wikiTitle": "Psychologist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "therapist",
+      "name": "Therapist",
+      "aliases": [
+        "counsellor",
+        "counselor"
+      ],
+      "wikiTitle": "Psychotherapist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "social-worker",
+      "name": "Social Worker",
+      "aliases": [],
+      "wikiTitle": "Social Worker",
+      "manualPopularity": 3
+    },
+    {
+      "id": "paramedic",
+      "name": "Paramedic",
+      "aliases": [],
+      "wikiTitle": "Paramedic",
+      "manualPopularity": 4
+    },
+    {
+      "id": "receptionist",
+      "name": "Receptionist",
+      "aliases": [],
+      "wikiTitle": "Receptionist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "secretary",
+      "name": "Secretary",
+      "aliases": [
+        "personal assistant",
+        "pa"
+      ],
+      "wikiTitle": "Secretary",
+      "manualPopularity": 3
+    },
+    {
+      "id": "manager",
+      "name": "Manager",
+      "aliases": [],
+      "wikiTitle": "Manager",
+      "manualPopularity": 3
+    },
+    {
+      "id": "salesperson",
+      "name": "Salesperson",
+      "aliases": [
+        "salesman",
+        "saleswoman",
+        "sales assistant"
+      ],
+      "wikiTitle": "Salesperson",
+      "manualPopularity": 3
+    },
+    {
+      "id": "real-estate-agent",
+      "name": "Real Estate Agent",
+      "aliases": [
+        "estate agent",
+        "realtor"
+      ],
+      "wikiTitle": "Real estate broker",
+      "manualPopularity": 3
+    },
+    {
+      "id": "interpreter",
+      "name": "Interpreter",
+      "aliases": [],
+      "wikiTitle": "Interpreter",
+      "manualPopularity": 2
+    },
+    {
+      "id": "translator",
+      "name": "Translator",
+      "aliases": [],
+      "wikiTitle": "Translator",
+      "manualPopularity": 3
+    },
+    {
+      "id": "economist",
+      "name": "Economist",
+      "aliases": [],
+      "wikiTitle": "Economist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mathematician",
+      "name": "Mathematician",
+      "aliases": [],
+      "wikiTitle": "Mathematician",
+      "manualPopularity": 3
+    },
+    {
+      "id": "physicist",
+      "name": "Physicist",
+      "aliases": [],
+      "wikiTitle": "Physicist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chemist",
+      "name": "Chemist",
+      "aliases": [],
+      "wikiTitle": "Chemist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "biologist",
+      "name": "Biologist",
+      "aliases": [],
+      "wikiTitle": "Biologist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "geologist",
+      "name": "Geologist",
+      "aliases": [],
+      "wikiTitle": "Geologist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "astronomer",
+      "name": "Astronomer",
+      "aliases": [],
+      "wikiTitle": "Astronomer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "archaeologist",
+      "name": "Archaeologist",
+      "aliases": [],
+      "wikiTitle": "Archaeologist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "historian",
+      "name": "Historian",
+      "aliases": [],
+      "wikiTitle": "Historian",
+      "manualPopularity": 3
+    },
+    {
+      "id": "professor",
+      "name": "Professor",
+      "aliases": [
+        "lecturer"
+      ],
+      "wikiTitle": "Professor",
+      "manualPopularity": 4
+    },
+    {
+      "id": "coach",
+      "name": "Coach",
+      "aliases": [],
+      "wikiTitle": "Coach (sport)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "athlete",
+      "name": "Athlete",
+      "aliases": [],
+      "wikiTitle": "Athlete",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dancer",
+      "name": "Dancer",
+      "aliases": [],
+      "wikiTitle": "Dancer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "singer",
+      "name": "Singer",
+      "aliases": [],
+      "wikiTitle": "Singer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "comedian",
+      "name": "Comedian",
+      "aliases": [
+        "stand-up comedian",
+        "comic"
+      ],
+      "wikiTitle": "Comedian",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sculptor",
+      "name": "Sculptor",
+      "aliases": [],
+      "wikiTitle": "Sculptor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tailor",
+      "name": "Tailor",
+      "aliases": [
+        "seamstress",
+        "dressmaker"
+      ],
+      "wikiTitle": "Tailor",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cobbler",
+      "name": "Cobbler",
+      "aliases": [
+        "shoemaker"
+      ],
+      "wikiTitle": "Cobbler",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blacksmith",
+      "name": "Blacksmith",
+      "aliases": [
+        "smith"
+      ],
+      "wikiTitle": "Blacksmith",
+      "manualPopularity": 3
+    },
+    {
+      "id": "welder",
+      "name": "Welder",
+      "aliases": [],
+      "wikiTitle": "Welder",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bricklayer",
+      "name": "Bricklayer",
+      "aliases": [
+        "mason",
+        "stonemason"
+      ],
+      "wikiTitle": "Bricklayer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "roofer",
+      "name": "Roofer",
+      "aliases": [],
+      "wikiTitle": "Roofer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "glazier",
+      "name": "Glazier",
+      "aliases": [],
+      "wikiTitle": "Glazier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "locksmith",
+      "name": "Locksmith",
+      "aliases": [],
+      "wikiTitle": "Locksmith",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gardener",
+      "name": "Gardener",
+      "aliases": [
+        "landscaper"
+      ],
+      "wikiTitle": "Gardener",
+      "manualPopularity": 3
+    },
+    {
+      "id": "florist",
+      "name": "Florist",
+      "aliases": [],
+      "wikiTitle": "Florist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "janitor",
+      "name": "Janitor",
+      "aliases": [
+        "caretaker",
+        "custodian"
+      ],
+      "wikiTitle": "Janitor",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cleaner",
+      "name": "Cleaner",
+      "aliases": [
+        "housekeeper",
+        "maid"
+      ],
+      "wikiTitle": "Cleaner",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nanny",
+      "name": "Nanny",
+      "aliases": [],
+      "wikiTitle": "Nanny",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lifeguard",
+      "name": "Lifeguard",
+      "aliases": [],
+      "wikiTitle": "Lifeguard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "security-guard",
+      "name": "Security Guard",
+      "aliases": [
+        "bouncer"
+      ],
+      "wikiTitle": "Security Guard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "detective",
+      "name": "Detective",
+      "aliases": [
+        "private investigator",
+        "private detective",
+        "pi"
+      ],
+      "wikiTitle": "Detective",
+      "manualPopularity": 3
+    },
+    {
+      "id": "spy",
+      "name": "Spy",
+      "aliases": [
+        "secret agent"
+      ],
+      "wikiTitle": "Spy",
+      "manualPopularity": 3
+    },
+    {
+      "id": "diplomat",
+      "name": "Diplomat",
+      "aliases": [
+        "ambassador"
+      ],
+      "wikiTitle": "Diplomat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "politician",
+      "name": "Politician",
+      "aliases": [],
+      "wikiTitle": "Politician",
+      "manualPopularity": 3
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "aliases": [],
+      "wikiTitle": "Priest",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rabbi",
+      "name": "Rabbi",
+      "aliases": [],
+      "wikiTitle": "Rabbi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "imam",
+      "name": "Imam",
+      "aliases": [],
+      "wikiTitle": "Imam",
+      "manualPopularity": 2
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "aliases": [],
+      "wikiTitle": "Monk",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nun",
+      "name": "Nun",
+      "aliases": [],
+      "wikiTitle": "Nun",
+      "manualPopularity": 2
+    },
+    {
+      "id": "funeral-director",
+      "name": "Funeral Director",
+      "aliases": [
+        "undertaker",
+        "mortician"
+      ],
+      "wikiTitle": "Funeral Director",
+      "manualPopularity": 2
+    },
+    {
+      "id": "optometrist",
+      "name": "Optometrist",
+      "aliases": [
+        "optician"
+      ],
+      "wikiTitle": "Optometrist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "midwife",
+      "name": "Midwife",
+      "aliases": [],
+      "wikiTitle": "Midwife",
+      "manualPopularity": 2
+    },
+    {
+      "id": "surveyor",
+      "name": "Surveyor",
+      "aliases": [],
+      "wikiTitle": "Surveyor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "auditor",
+      "name": "Auditor",
+      "aliases": [],
+      "wikiTitle": "Auditor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "actuary",
+      "name": "Actuary",
+      "aliases": [],
+      "wikiTitle": "Actuary",
+      "manualPopularity": 2
+    },
+    {
+      "id": "statistician",
+      "name": "Statistician",
+      "aliases": [],
+      "wikiTitle": "Statistician",
+      "manualPopularity": 2
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data Scientist",
+      "aliases": [],
+      "wikiTitle": "Data Scientist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "editor",
+      "name": "Editor",
+      "aliases": [],
+      "wikiTitle": "Editor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "illustrator",
+      "name": "Illustrator",
+      "aliases": [],
+      "wikiTitle": "Illustrator",
+      "manualPopularity": 2
+    },
+    {
+      "id": "animator",
+      "name": "Animator",
+      "aliases": [],
+      "wikiTitle": "Animator",
+      "manualPopularity": 2
+    },
+    {
+      "id": "film-director",
+      "name": "Film Director",
+      "aliases": [
+        "director"
+      ],
+      "wikiTitle": "Film Director",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cinematographer",
+      "name": "Cinematographer",
+      "aliases": [
+        "director of photography"
+      ],
+      "wikiTitle": "Cinematographer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dj",
+      "name": "DJ",
+      "aliases": [
+        "disc jockey"
+      ],
+      "wikiTitle": "DJ",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sommelier",
+      "name": "Sommelier",
+      "aliases": [],
+      "wikiTitle": "Sommelier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chauffeur",
+      "name": "Chauffeur",
+      "aliases": [],
+      "wikiTitle": "Chauffeur",
+      "manualPopularity": 2
+    },
+    {
+      "id": "taxi-driver",
+      "name": "Taxi Driver",
+      "aliases": [
+        "cab driver",
+        "cabbie"
+      ],
+      "wikiTitle": "Taxi Driver",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bus-driver",
+      "name": "Bus Driver",
+      "aliases": [],
+      "wikiTitle": "Bus Driver",
+      "manualPopularity": 3
+    },
+    {
+      "id": "truck-driver",
+      "name": "Truck Driver",
+      "aliases": [
+        "lorry driver",
+        "trucker"
+      ],
+      "wikiTitle": "Truck Driver",
+      "manualPopularity": 3
+    },
+    {
+      "id": "courier",
+      "name": "Courier",
+      "aliases": [
+        "delivery driver"
+      ],
+      "wikiTitle": "Courier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "aliases": [
+        "mail carrier",
+        "mailman",
+        "postal worker",
+        "postwoman"
+      ],
+      "wikiTitle": "Postman",
+      "manualPopularity": 3
+    },
+    {
+      "id": "miner",
+      "name": "Miner",
+      "aliases": [],
+      "wikiTitle": "Miner",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fisherman",
+      "name": "Fisherman",
+      "aliases": [
+        "fisher"
+      ],
+      "wikiTitle": "Fisherman",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lumberjack",
+      "name": "Lumberjack",
+      "aliases": [
+        "logger"
+      ],
+      "wikiTitle": "Lumberjack",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shepherd",
+      "name": "Shepherd",
+      "aliases": [],
+      "wikiTitle": "Shepherd",
+      "manualPopularity": 2
+    },
+    {
+      "id": "beekeeper",
+      "name": "Beekeeper",
+      "aliases": [
+        "apiarist"
+      ],
+      "wikiTitle": "Beekeeper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zookeeper",
+      "name": "Zookeeper",
+      "aliases": [],
+      "wikiTitle": "Zookeeper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "park-ranger",
+      "name": "Park Ranger",
+      "aliases": [
+        "ranger"
+      ],
+      "wikiTitle": "Park Ranger",
+      "manualPopularity": 2
+    },
+    {
+      "id": "air-traffic-controller",
+      "name": "Air Traffic Controller",
+      "aliases": [],
+      "wikiTitle": "Air Traffic Controller",
+      "manualPopularity": 2
+    },
+    {
+      "id": "flight-attendant",
+      "name": "Flight Attendant",
+      "aliases": [
+        "steward",
+        "stewardess",
+        "cabin crew",
+        "air hostess"
+      ],
+      "wikiTitle": "Flight Attendant",
+      "manualPopularity": 3
+    },
+    {
+      "id": "auctioneer",
+      "name": "Auctioneer",
+      "aliases": [],
+      "wikiTitle": "Auctioneer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "croupier",
+      "name": "Croupier",
+      "aliases": [
+        "dealer"
+      ],
+      "wikiTitle": "Croupier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cartographer",
+      "name": "Cartographer",
+      "aliases": [
+        "mapmaker"
+      ],
+      "wikiTitle": "Cartographer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "farrier",
+      "name": "Farrier",
+      "aliases": [],
+      "wikiTitle": "Farrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chimney-sweep",
+      "name": "Chimney Sweep",
+      "aliases": [],
+      "wikiTitle": "Chimney Sweep",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cooper",
+      "name": "Cooper",
+      "aliases": [
+        "barrel maker"
+      ],
+      "wikiTitle": "Cooper (profession)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thatcher",
+      "name": "Thatcher",
+      "aliases": [],
+      "wikiTitle": "Thatching",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "wheelwright",
+      "name": "Wheelwright",
+      "aliases": [],
+      "wikiTitle": "Wheelwright",
+      "manualPopularity": 1
+    },
+    {
+      "id": "falconer",
+      "name": "Falconer",
+      "aliases": [],
+      "wikiTitle": "Falconry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "clown",
+      "name": "Clown",
+      "aliases": [],
+      "wikiTitle": "Clown",
+      "manualPopularity": 2
+    },
+    {
+      "id": "magician",
+      "name": "Magician",
+      "aliases": [
+        "illusionist"
+      ],
+      "wikiTitle": "Magician (illusion)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "stunt-performer",
+      "name": "Stunt Performer",
+      "aliases": [
+        "stuntman",
+        "stuntwoman",
+        "stunt double"
+      ],
+      "wikiTitle": "Stunt Performer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "model",
+      "name": "Model",
+      "aliases": [
+        "fashion model"
+      ],
+      "wikiTitle": "Model (person)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "upholsterer",
+      "name": "Upholsterer",
+      "aliases": [],
+      "wikiTitle": "Upholstery",
+      "manualPopularity": 1
+    },
+    {
+      "id": "taxidermist",
+      "name": "Taxidermist",
+      "aliases": [],
+      "wikiTitle": "Taxidermy",
+      "manualPopularity": 1
+    },
+    {
+      "id": "watchmaker",
+      "name": "Watchmaker",
+      "aliases": [
+        "horologist"
+      ],
+      "wikiTitle": "Watchmaker",
+      "manualPopularity": 1
+    },
+    {
+      "id": "luthier",
+      "name": "Luthier",
+      "aliases": [],
+      "wikiTitle": "Luthier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "perfumer",
+      "name": "Perfumer",
+      "aliases": [],
+      "wikiTitle": "Perfumer",
+      "manualPopularity": 1
+    }
+  ]
+}

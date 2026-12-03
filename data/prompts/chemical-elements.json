@@ -1,0 +1,843 @@
+{
+  "id": "chemical-elements",
+  "text": "Name a chemical element",
+  "category": "science",
+  "answers": [
+    {
+      "id": "hydrogen",
+      "name": "Hydrogen",
+      "aliases": [],
+      "wikiTitle": "Hydrogen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "helium",
+      "name": "Helium",
+      "aliases": [],
+      "wikiTitle": "Helium",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lithium",
+      "name": "Lithium",
+      "aliases": [],
+      "wikiTitle": "Lithium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "beryllium",
+      "name": "Beryllium",
+      "aliases": [],
+      "wikiTitle": "Beryllium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "boron",
+      "name": "Boron",
+      "aliases": [],
+      "wikiTitle": "Boron",
+      "manualPopularity": 3
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "aliases": [],
+      "wikiTitle": "Carbon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "nitrogen",
+      "name": "Nitrogen",
+      "aliases": [],
+      "wikiTitle": "Nitrogen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "oxygen",
+      "name": "Oxygen",
+      "aliases": [],
+      "wikiTitle": "Oxygen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "fluorine",
+      "name": "Fluorine",
+      "aliases": [],
+      "wikiTitle": "Fluorine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "aliases": [],
+      "wikiTitle": "Neon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "aliases": [],
+      "wikiTitle": "Sodium",
+      "manualPopularity": 5
+    },
+    {
+      "id": "magnesium",
+      "name": "Magnesium",
+      "aliases": [],
+      "wikiTitle": "Magnesium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aluminium",
+      "name": "Aluminium",
+      "aliases": [
+        "aluminum"
+      ],
+      "wikiTitle": "Aluminium",
+      "manualPopularity": 5
+    },
+    {
+      "id": "silicon",
+      "name": "Silicon",
+      "aliases": [],
+      "wikiTitle": "Silicon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "phosphorus",
+      "name": "Phosphorus",
+      "aliases": [],
+      "wikiTitle": "Phosphorus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sulfur",
+      "name": "Sulfur",
+      "aliases": [
+        "sulphur"
+      ],
+      "wikiTitle": "Sulfur",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chlorine",
+      "name": "Chlorine",
+      "aliases": [],
+      "wikiTitle": "Chlorine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "argon",
+      "name": "Argon",
+      "aliases": [],
+      "wikiTitle": "Argon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "potassium",
+      "name": "Potassium",
+      "aliases": [],
+      "wikiTitle": "Potassium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "calcium",
+      "name": "Calcium",
+      "aliases": [],
+      "wikiTitle": "Calcium",
+      "manualPopularity": 5
+    },
+    {
+      "id": "scandium",
+      "name": "Scandium",
+      "aliases": [],
+      "wikiTitle": "Scandium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "aliases": [],
+      "wikiTitle": "Titanium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "vanadium",
+      "name": "Vanadium",
+      "aliases": [],
+      "wikiTitle": "Vanadium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chromium",
+      "name": "Chromium",
+      "aliases": [],
+      "wikiTitle": "Chromium",
+      "manualPopularity": 3
+    },
+    {
+      "id": "manganese",
+      "name": "Manganese",
+      "aliases": [],
+      "wikiTitle": "Manganese",
+      "manualPopularity": 3
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "aliases": [],
+      "wikiTitle": "Iron",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "aliases": [],
+      "wikiTitle": "Cobalt",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nickel",
+      "name": "Nickel",
+      "aliases": [],
+      "wikiTitle": "Nickel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "aliases": [],
+      "wikiTitle": "Copper",
+      "manualPopularity": 5
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc",
+      "aliases": [],
+      "wikiTitle": "Zinc",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gallium",
+      "name": "Gallium",
+      "aliases": [],
+      "wikiTitle": "Gallium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "germanium",
+      "name": "Germanium",
+      "aliases": [],
+      "wikiTitle": "Germanium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "arsenic",
+      "name": "Arsenic",
+      "aliases": [],
+      "wikiTitle": "Arsenic",
+      "manualPopularity": 3
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium",
+      "aliases": [],
+      "wikiTitle": "Selenium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bromine",
+      "name": "Bromine",
+      "aliases": [],
+      "wikiTitle": "Bromine",
+      "manualPopularity": 2
+    },
+    {
+      "id": "krypton",
+      "name": "Krypton",
+      "aliases": [],
+      "wikiTitle": "Krypton",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rubidium",
+      "name": "Rubidium",
+      "aliases": [],
+      "wikiTitle": "Rubidium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "strontium",
+      "name": "Strontium",
+      "aliases": [],
+      "wikiTitle": "Strontium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "yttrium",
+      "name": "Yttrium",
+      "aliases": [],
+      "wikiTitle": "Yttrium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zirconium",
+      "name": "Zirconium",
+      "aliases": [],
+      "wikiTitle": "Zirconium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "niobium",
+      "name": "Niobium",
+      "aliases": [],
+      "wikiTitle": "Niobium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "molybdenum",
+      "name": "Molybdenum",
+      "aliases": [],
+      "wikiTitle": "Molybdenum",
+      "manualPopularity": 2
+    },
+    {
+      "id": "technetium",
+      "name": "Technetium",
+      "aliases": [],
+      "wikiTitle": "Technetium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ruthenium",
+      "name": "Ruthenium",
+      "aliases": [],
+      "wikiTitle": "Ruthenium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rhodium",
+      "name": "Rhodium",
+      "aliases": [],
+      "wikiTitle": "Rhodium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "palladium",
+      "name": "Palladium",
+      "aliases": [],
+      "wikiTitle": "Palladium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "aliases": [],
+      "wikiTitle": "Silver",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cadmium",
+      "name": "Cadmium",
+      "aliases": [],
+      "wikiTitle": "Cadmium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "indium",
+      "name": "Indium",
+      "aliases": [],
+      "wikiTitle": "Indium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tin",
+      "name": "Tin",
+      "aliases": [],
+      "wikiTitle": "Tin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "antimony",
+      "name": "Antimony",
+      "aliases": [],
+      "wikiTitle": "Antimony",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tellurium",
+      "name": "Tellurium",
+      "aliases": [],
+      "wikiTitle": "Tellurium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "iodine",
+      "name": "Iodine",
+      "aliases": [],
+      "wikiTitle": "Iodine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "xenon",
+      "name": "Xenon",
+      "aliases": [],
+      "wikiTitle": "Xenon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "caesium",
+      "name": "Caesium",
+      "aliases": [
+        "cesium"
+      ],
+      "wikiTitle": "Caesium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barium",
+      "name": "Barium",
+      "aliases": [],
+      "wikiTitle": "Barium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lanthanum",
+      "name": "Lanthanum",
+      "aliases": [],
+      "wikiTitle": "Lanthanum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cerium",
+      "name": "Cerium",
+      "aliases": [],
+      "wikiTitle": "Cerium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "praseodymium",
+      "name": "Praseodymium",
+      "aliases": [],
+      "wikiTitle": "Praseodymium",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "neodymium",
+      "name": "Neodymium",
+      "aliases": [],
+      "wikiTitle": "Neodymium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "promethium",
+      "name": "Promethium",
+      "aliases": [],
+      "wikiTitle": "Promethium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "samarium",
+      "name": "Samarium",
+      "aliases": [],
+      "wikiTitle": "Samarium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "europium",
+      "name": "Europium",
+      "aliases": [],
+      "wikiTitle": "Europium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gadolinium",
+      "name": "Gadolinium",
+      "aliases": [],
+      "wikiTitle": "Gadolinium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "terbium",
+      "name": "Terbium",
+      "aliases": [],
+      "wikiTitle": "Terbium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dysprosium",
+      "name": "Dysprosium",
+      "aliases": [],
+      "wikiTitle": "Dysprosium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "holmium",
+      "name": "Holmium",
+      "aliases": [],
+      "wikiTitle": "Holmium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "erbium",
+      "name": "Erbium",
+      "aliases": [],
+      "wikiTitle": "Erbium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thulium",
+      "name": "Thulium",
+      "aliases": [],
+      "wikiTitle": "Thulium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ytterbium",
+      "name": "Ytterbium",
+      "aliases": [],
+      "wikiTitle": "Ytterbium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lutetium",
+      "name": "Lutetium",
+      "aliases": [],
+      "wikiTitle": "Lutetium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hafnium",
+      "name": "Hafnium",
+      "aliases": [],
+      "wikiTitle": "Hafnium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tantalum",
+      "name": "Tantalum",
+      "aliases": [],
+      "wikiTitle": "Tantalum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tungsten",
+      "name": "Tungsten",
+      "aliases": [
+        "wolfram"
+      ],
+      "wikiTitle": "Tungsten",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhenium",
+      "name": "Rhenium",
+      "aliases": [],
+      "wikiTitle": "Rhenium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "osmium",
+      "name": "Osmium",
+      "aliases": [],
+      "wikiTitle": "Osmium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iridium",
+      "name": "Iridium",
+      "aliases": [],
+      "wikiTitle": "Iridium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "aliases": [],
+      "wikiTitle": "Platinum",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "aliases": [],
+      "wikiTitle": "Gold",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "aliases": [],
+      "wikiTitle": "Mercury (element)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "thallium",
+      "name": "Thallium",
+      "aliases": [],
+      "wikiTitle": "Thallium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lead",
+      "name": "Lead",
+      "aliases": [],
+      "wikiTitle": "Lead",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bismuth",
+      "name": "Bismuth",
+      "aliases": [],
+      "wikiTitle": "Bismuth",
+      "manualPopularity": 2
+    },
+    {
+      "id": "polonium",
+      "name": "Polonium",
+      "aliases": [],
+      "wikiTitle": "Polonium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "astatine",
+      "name": "Astatine",
+      "aliases": [],
+      "wikiTitle": "Astatine",
+      "manualPopularity": 1
+    },
+    {
+      "id": "radon",
+      "name": "Radon",
+      "aliases": [],
+      "wikiTitle": "Radon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "francium",
+      "name": "Francium",
+      "aliases": [],
+      "wikiTitle": "Francium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "radium",
+      "name": "Radium",
+      "aliases": [],
+      "wikiTitle": "Radium",
+      "manualPopularity": 3
+    },
+    {
+      "id": "actinium",
+      "name": "Actinium",
+      "aliases": [],
+      "wikiTitle": "Actinium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thorium",
+      "name": "Thorium",
+      "aliases": [],
+      "wikiTitle": "Thorium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "protactinium",
+      "name": "Protactinium",
+      "aliases": [],
+      "wikiTitle": "Protactinium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "uranium",
+      "name": "Uranium",
+      "aliases": [],
+      "wikiTitle": "Uranium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "neptunium",
+      "name": "Neptunium",
+      "aliases": [],
+      "wikiTitle": "Neptunium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "plutonium",
+      "name": "Plutonium",
+      "aliases": [],
+      "wikiTitle": "Plutonium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "americium",
+      "name": "Americium",
+      "aliases": [],
+      "wikiTitle": "Americium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "curium",
+      "name": "Curium",
+      "aliases": [],
+      "wikiTitle": "Curium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "berkelium",
+      "name": "Berkelium",
+      "aliases": [],
+      "wikiTitle": "Berkelium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "californium",
+      "name": "Californium",
+      "aliases": [],
+      "wikiTitle": "Californium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "einsteinium",
+      "name": "Einsteinium",
+      "aliases": [],
+      "wikiTitle": "Einsteinium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fermium",
+      "name": "Fermium",
+      "aliases": [],
+      "wikiTitle": "Fermium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mendelevium",
+      "name": "Mendelevium",
+      "aliases": [],
+      "wikiTitle": "Mendelevium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nobelium",
+      "name": "Nobelium",
+      "aliases": [],
+      "wikiTitle": "Nobelium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lawrencium",
+      "name": "Lawrencium",
+      "aliases": [],
+      "wikiTitle": "Lawrencium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rutherfordium",
+      "name": "Rutherfordium",
+      "aliases": [],
+      "wikiTitle": "Rutherfordium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dubnium",
+      "name": "Dubnium",
+      "aliases": [],
+      "wikiTitle": "Dubnium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "seaborgium",
+      "name": "Seaborgium",
+      "aliases": [],
+      "wikiTitle": "Seaborgium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bohrium",
+      "name": "Bohrium",
+      "aliases": [],
+      "wikiTitle": "Bohrium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hassium",
+      "name": "Hassium",
+      "aliases": [],
+      "wikiTitle": "Hassium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "meitnerium",
+      "name": "Meitnerium",
+      "aliases": [],
+      "wikiTitle": "Meitnerium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "darmstadtium",
+      "name": "Darmstadtium",
+      "aliases": [],
+      "wikiTitle": "Darmstadtium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "roentgenium",
+      "name": "Roentgenium",
+      "aliases": [],
+      "wikiTitle": "Roentgenium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "copernicium",
+      "name": "Copernicium",
+      "aliases": [],
+      "wikiTitle": "Copernicium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nihonium",
+      "name": "Nihonium",
+      "aliases": [],
+      "wikiTitle": "Nihonium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "flerovium",
+      "name": "Flerovium",
+      "aliases": [],
+      "wikiTitle": "Flerovium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "moscovium",
+      "name": "Moscovium",
+      "aliases": [],
+      "wikiTitle": "Moscovium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "livermorium",
+      "name": "Livermorium",
+      "aliases": [],
+      "wikiTitle": "Livermorium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tennessine",
+      "name": "Tennessine",
+      "aliases": [],
+      "wikiTitle": "Tennessine",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oganesson",
+      "name": "Oganesson",
+      "aliases": [],
+      "wikiTitle": "Oganesson",
+      "manualPopularity": 2,
+      "redHerring": true
+    }
+  ]
+}

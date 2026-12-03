@@ -1,0 +1,789 @@
+{
+  "id": "music-genres",
+  "text": "Name a music genre",
+  "category": "music",
+  "answers": [
+    {
+      "id": "rock",
+      "name": "Rock",
+      "aliases": [],
+      "wikiTitle": "Rock music",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "aliases": [],
+      "wikiTitle": "Pop music",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "aliases": [],
+      "wikiTitle": "Jazz",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blues",
+      "name": "Blues",
+      "aliases": [],
+      "wikiTitle": "Blues",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hip-hop",
+      "name": "Hip Hop",
+      "aliases": [
+        "hip-hop",
+        "rap"
+      ],
+      "wikiTitle": "Hip-hop",
+      "manualPopularity": 5
+    },
+    {
+      "id": "country",
+      "name": "Country",
+      "aliases": [
+        "country music",
+        "country and western"
+      ],
+      "wikiTitle": "Country music",
+      "manualPopularity": 5
+    },
+    {
+      "id": "classical",
+      "name": "Classical",
+      "aliases": [
+        "classical music"
+      ],
+      "wikiTitle": "Classical music",
+      "manualPopularity": 5
+    },
+    {
+      "id": "r-and-b",
+      "name": "R&B",
+      "aliases": [
+        "rnb",
+        "rhythm and blues"
+      ],
+      "wikiTitle": "Contemporary R&B",
+      "manualPopularity": 4
+    },
+    {
+      "id": "soul",
+      "name": "Soul",
+      "aliases": [],
+      "wikiTitle": "Soul music",
+      "manualPopularity": 4
+    },
+    {
+      "id": "funk",
+      "name": "Funk",
+      "aliases": [],
+      "wikiTitle": "Funk",
+      "manualPopularity": 4
+    },
+    {
+      "id": "disco",
+      "name": "Disco",
+      "aliases": [],
+      "wikiTitle": "Disco",
+      "manualPopularity": 4
+    },
+    {
+      "id": "reggae",
+      "name": "Reggae",
+      "aliases": [],
+      "wikiTitle": "Reggae",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ska",
+      "name": "Ska",
+      "aliases": [],
+      "wikiTitle": "Ska",
+      "manualPopularity": 3
+    },
+    {
+      "id": "punk",
+      "name": "Punk",
+      "aliases": [
+        "punk rock"
+      ],
+      "wikiTitle": "Punk rock",
+      "manualPopularity": 4
+    },
+    {
+      "id": "heavy-metal",
+      "name": "Heavy Metal",
+      "aliases": [
+        "metal"
+      ],
+      "wikiTitle": "Heavy Metal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grunge",
+      "name": "Grunge",
+      "aliases": [],
+      "wikiTitle": "Grunge",
+      "manualPopularity": 3
+    },
+    {
+      "id": "indie",
+      "name": "Indie",
+      "aliases": [
+        "indie rock"
+      ],
+      "wikiTitle": "Indie rock",
+      "manualPopularity": 3
+    },
+    {
+      "id": "folk",
+      "name": "Folk",
+      "aliases": [
+        "folk music"
+      ],
+      "wikiTitle": "Folk music",
+      "manualPopularity": 4
+    },
+    {
+      "id": "edm",
+      "name": "EDM",
+      "aliases": [
+        "electronic dance music",
+        "electronic"
+      ],
+      "wikiTitle": "Electronic dance music",
+      "manualPopularity": 3
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "aliases": [
+        "house music"
+      ],
+      "wikiTitle": "House music",
+      "manualPopularity": 3
+    },
+    {
+      "id": "techno",
+      "name": "Techno",
+      "aliases": [],
+      "wikiTitle": "Techno",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trance",
+      "name": "Trance",
+      "aliases": [],
+      "wikiTitle": "Trance music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dubstep",
+      "name": "Dubstep",
+      "aliases": [],
+      "wikiTitle": "Dubstep",
+      "manualPopularity": 3
+    },
+    {
+      "id": "drum-and-bass",
+      "name": "Drum and Bass",
+      "aliases": [
+        "dnb",
+        "d&b",
+        "drum n bass"
+      ],
+      "wikiTitle": "Drum and Bass",
+      "manualPopularity": 2
+    },
+    {
+      "id": "uk-garage",
+      "name": "UK Garage",
+      "aliases": [
+        "garage"
+      ],
+      "wikiTitle": "UK Garage",
+      "manualPopularity": 2
+    },
+    {
+      "id": "grime",
+      "name": "Grime",
+      "aliases": [],
+      "wikiTitle": "Grime (music genre)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gospel",
+      "name": "Gospel",
+      "aliases": [],
+      "wikiTitle": "Gospel music",
+      "manualPopularity": 3
+    },
+    {
+      "id": "opera",
+      "name": "Opera",
+      "aliases": [],
+      "wikiTitle": "Opera",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swing",
+      "name": "Swing",
+      "aliases": [],
+      "wikiTitle": "Swing music",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bebop",
+      "name": "Bebop",
+      "aliases": [],
+      "wikiTitle": "Bebop",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bluegrass",
+      "name": "Bluegrass",
+      "aliases": [],
+      "wikiTitle": "Bluegrass music",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rockabilly",
+      "name": "Rockabilly",
+      "aliases": [],
+      "wikiTitle": "Rockabilly",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rock-and-roll",
+      "name": "Rock and Roll",
+      "aliases": [
+        "rock n roll",
+        "rock 'n' roll"
+      ],
+      "wikiTitle": "Rock and Roll",
+      "manualPopularity": 4
+    },
+    {
+      "id": "salsa",
+      "name": "Salsa",
+      "aliases": [],
+      "wikiTitle": "Salsa music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bossa-nova",
+      "name": "Bossa Nova",
+      "aliases": [],
+      "wikiTitle": "Bossa Nova",
+      "manualPopularity": 2
+    },
+    {
+      "id": "samba",
+      "name": "Samba",
+      "aliases": [],
+      "wikiTitle": "Samba",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tango",
+      "name": "Tango",
+      "aliases": [],
+      "wikiTitle": "Tango music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "flamenco",
+      "name": "Flamenco",
+      "aliases": [],
+      "wikiTitle": "Flamenco",
+      "manualPopularity": 2
+    },
+    {
+      "id": "k-pop",
+      "name": "K-pop",
+      "aliases": [
+        "kpop"
+      ],
+      "wikiTitle": "K-pop",
+      "manualPopularity": 4
+    },
+    {
+      "id": "j-pop",
+      "name": "J-pop",
+      "aliases": [
+        "jpop"
+      ],
+      "wikiTitle": "J-pop",
+      "manualPopularity": 2
+    },
+    {
+      "id": "afrobeats",
+      "name": "Afrobeats",
+      "aliases": [
+        "afrobeat"
+      ],
+      "wikiTitle": "Afrobeats",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dancehall",
+      "name": "Dancehall",
+      "aliases": [],
+      "wikiTitle": "Dancehall",
+      "manualPopularity": 2
+    },
+    {
+      "id": "reggaeton",
+      "name": "Reggaeton",
+      "aliases": [],
+      "wikiTitle": "Reggaeton",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trap",
+      "name": "Trap",
+      "aliases": [],
+      "wikiTitle": "Trap music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "drill",
+      "name": "Drill",
+      "aliases": [],
+      "wikiTitle": "Drill music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lo-fi",
+      "name": "Lo-fi",
+      "aliases": [
+        "lofi",
+        "lo fi"
+      ],
+      "wikiTitle": "Lo-fi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ambient",
+      "name": "Ambient",
+      "aliases": [],
+      "wikiTitle": "Ambient music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "new-wave",
+      "name": "New Wave",
+      "aliases": [],
+      "wikiTitle": "New wave music",
+      "manualPopularity": 2
+    },
+    {
+      "id": "synth-pop",
+      "name": "Synth-pop",
+      "aliases": [
+        "synthpop",
+        "synth pop"
+      ],
+      "wikiTitle": "Synth-pop",
+      "manualPopularity": 2
+    },
+    {
+      "id": "emo",
+      "name": "Emo",
+      "aliases": [],
+      "wikiTitle": "Emo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "goth",
+      "name": "Goth",
+      "aliases": [
+        "gothic rock"
+      ],
+      "wikiTitle": "Gothic rock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "post-punk",
+      "name": "Post-punk",
+      "aliases": [
+        "post punk"
+      ],
+      "wikiTitle": "Post-punk",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shoegaze",
+      "name": "Shoegaze",
+      "aliases": [],
+      "wikiTitle": "Shoegaze",
+      "manualPopularity": 1
+    },
+    {
+      "id": "progressive-rock",
+      "name": "Progressive Rock",
+      "aliases": [
+        "prog",
+        "prog rock"
+      ],
+      "wikiTitle": "Progressive Rock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "psychedelic-rock",
+      "name": "Psychedelic Rock",
+      "aliases": [
+        "psychedelia",
+        "psych rock"
+      ],
+      "wikiTitle": "Psychedelic Rock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hard-rock",
+      "name": "Hard Rock",
+      "aliases": [],
+      "wikiTitle": "Hard Rock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "glam-rock",
+      "name": "Glam Rock",
+      "aliases": [
+        "glam"
+      ],
+      "wikiTitle": "Glam Rock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "death-metal",
+      "name": "Death Metal",
+      "aliases": [],
+      "wikiTitle": "Death Metal",
+      "manualPopularity": 2
+    },
+    {
+      "id": "black-metal",
+      "name": "Black Metal",
+      "aliases": [],
+      "wikiTitle": "Black Metal",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thrash-metal",
+      "name": "Thrash Metal",
+      "aliases": [
+        "thrash"
+      ],
+      "wikiTitle": "Thrash Metal",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nu-metal",
+      "name": "Nu Metal",
+      "aliases": [],
+      "wikiTitle": "Nu Metal",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hardcore-punk",
+      "name": "Hardcore Punk",
+      "aliases": [
+        "hardcore"
+      ],
+      "wikiTitle": "Hardcore Punk",
+      "manualPopularity": 1
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial",
+      "aliases": [],
+      "wikiTitle": "Industrial music",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trip-hop",
+      "name": "Trip Hop",
+      "aliases": [],
+      "wikiTitle": "Trip Hop",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "aliases": [],
+      "wikiTitle": "Jungle music",
+      "manualPopularity": 1
+    },
+    {
+      "id": "breakbeat",
+      "name": "Breakbeat",
+      "aliases": [],
+      "wikiTitle": "Breakbeat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "acid-house",
+      "name": "Acid House",
+      "aliases": [],
+      "wikiTitle": "Acid House",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vaporwave",
+      "name": "Vaporwave",
+      "aliases": [],
+      "wikiTitle": "Vaporwave",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hyperpop",
+      "name": "Hyperpop",
+      "aliases": [],
+      "wikiTitle": "Hyperpop",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bachata",
+      "name": "Bachata",
+      "aliases": [],
+      "wikiTitle": "Bachata (music)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cumbia",
+      "name": "Cumbia",
+      "aliases": [],
+      "wikiTitle": "Cumbia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mariachi",
+      "name": "Mariachi",
+      "aliases": [],
+      "wikiTitle": "Mariachi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zydeco",
+      "name": "Zydeco",
+      "aliases": [],
+      "wikiTitle": "Zydeco",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "cajun",
+      "name": "Cajun",
+      "aliases": [
+        "cajun music"
+      ],
+      "wikiTitle": "Cajun music",
+      "manualPopularity": 1
+    },
+    {
+      "id": "motown",
+      "name": "Motown",
+      "aliases": [
+        "motown sound"
+      ],
+      "wikiTitle": "Motown",
+      "manualPopularity": 2
+    },
+    {
+      "id": "doo-wop",
+      "name": "Doo-wop",
+      "aliases": [
+        "doo wop"
+      ],
+      "wikiTitle": "Doo-wop",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barbershop",
+      "name": "Barbershop",
+      "aliases": [
+        "barbershop music"
+      ],
+      "wikiTitle": "Barbershop music",
+      "manualPopularity": 1
+    },
+    {
+      "id": "a-cappella",
+      "name": "A Cappella",
+      "aliases": [
+        "acapella"
+      ],
+      "wikiTitle": "A Cappella",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gregorian-chant",
+      "name": "Gregorian Chant",
+      "aliases": [
+        "plainchant",
+        "plainsong"
+      ],
+      "wikiTitle": "Gregorian Chant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "polka",
+      "name": "Polka",
+      "aliases": [],
+      "wikiTitle": "Polka",
+      "manualPopularity": 2
+    },
+    {
+      "id": "klezmer",
+      "name": "Klezmer",
+      "aliases": [],
+      "wikiTitle": "Klezmer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "qawwali",
+      "name": "Qawwali",
+      "aliases": [],
+      "wikiTitle": "Qawwali",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bhangra",
+      "name": "Bhangra",
+      "aliases": [],
+      "wikiTitle": "Bhangra (music)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "highlife",
+      "name": "Highlife",
+      "aliases": [],
+      "wikiTitle": "Highlife",
+      "manualPopularity": 1
+    },
+    {
+      "id": "soukous",
+      "name": "Soukous",
+      "aliases": [],
+      "wikiTitle": "Soukous",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fado",
+      "name": "Fado",
+      "aliases": [],
+      "wikiTitle": "Fado",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chanson",
+      "name": "Chanson",
+      "aliases": [],
+      "wikiTitle": "Chanson",
+      "manualPopularity": 1
+    },
+    {
+      "id": "enka",
+      "name": "Enka",
+      "aliases": [],
+      "wikiTitle": "Enka",
+      "manualPopularity": 1
+    },
+    {
+      "id": "city-pop",
+      "name": "City Pop",
+      "aliases": [],
+      "wikiTitle": "City Pop",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sea-shanty",
+      "name": "Sea Shanty",
+      "aliases": [
+        "shanty",
+        "sea shanties"
+      ],
+      "wikiTitle": "Sea Shanty",
+      "manualPopularity": 2
+    },
+    {
+      "id": "krautrock",
+      "name": "Krautrock",
+      "aliases": [],
+      "wikiTitle": "Krautrock",
+      "manualPopularity": 1
+    },
+    {
+      "id": "math-rock",
+      "name": "Math Rock",
+      "aliases": [],
+      "wikiTitle": "Math Rock",
+      "manualPopularity": 1
+    },
+    {
+      "id": "post-rock",
+      "name": "Post-rock",
+      "aliases": [
+        "post rock"
+      ],
+      "wikiTitle": "Post-rock",
+      "manualPopularity": 1
+    },
+    {
+      "id": "screamo",
+      "name": "Screamo",
+      "aliases": [],
+      "wikiTitle": "Screamo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stoner-rock",
+      "name": "Stoner Rock",
+      "aliases": [],
+      "wikiTitle": "Stoner Rock",
+      "manualPopularity": 1
+    },
+    {
+      "id": "surf-rock",
+      "name": "Surf Rock",
+      "aliases": [
+        "surf music"
+      ],
+      "wikiTitle": "Surf Rock",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yacht-rock",
+      "name": "Yacht Rock",
+      "aliases": [],
+      "wikiTitle": "Yacht Rock",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ragtime",
+      "name": "Ragtime",
+      "aliases": [],
+      "wikiTitle": "Ragtime",
+      "manualPopularity": 2
+    },
+    {
+      "id": "big-band",
+      "name": "Big Band",
+      "aliases": [],
+      "wikiTitle": "Big Band",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bolero",
+      "name": "Bolero",
+      "aliases": [],
+      "wikiTitle": "Bolero (Cuban music)",
+      "manualPopularity": 1
+    }
+  ]
+}

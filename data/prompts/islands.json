@@ -1,0 +1,798 @@
+{
+  "id": "islands",
+  "text": "Name an island",
+  "category": "geography",
+  "notes": "A named island (not an island country made of many islands, unless it is one main island).",
+  "answers": [
+    {
+      "id": "greenland",
+      "name": "Greenland",
+      "aliases": [],
+      "wikiTitle": "Greenland",
+      "manualPopularity": 5
+    },
+    {
+      "id": "new-guinea",
+      "name": "New Guinea",
+      "aliases": [],
+      "wikiTitle": "New Guinea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "borneo",
+      "name": "Borneo",
+      "aliases": [],
+      "wikiTitle": "Borneo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "aliases": [],
+      "wikiTitle": "Madagascar",
+      "manualPopularity": 5
+    },
+    {
+      "id": "baffin-island",
+      "name": "Baffin Island",
+      "aliases": [
+        "baffin"
+      ],
+      "wikiTitle": "Baffin Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sumatra",
+      "name": "Sumatra",
+      "aliases": [],
+      "wikiTitle": "Sumatra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "honshu",
+      "name": "Honshu",
+      "aliases": [
+        "honshū"
+      ],
+      "wikiTitle": "Honshu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-britain",
+      "name": "Great Britain",
+      "aliases": [
+        "britain"
+      ],
+      "wikiTitle": "Great Britain",
+      "manualPopularity": 4
+    },
+    {
+      "id": "victoria-island",
+      "name": "Victoria Island",
+      "aliases": [],
+      "wikiTitle": "Victoria Island (Canada)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ellesmere-island",
+      "name": "Ellesmere Island",
+      "aliases": [
+        "ellesmere"
+      ],
+      "wikiTitle": "Ellesmere Island",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sulawesi",
+      "name": "Sulawesi",
+      "aliases": [
+        "celebes"
+      ],
+      "wikiTitle": "Sulawesi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "south-island",
+      "name": "South Island",
+      "aliases": [
+        "te waipounamu"
+      ],
+      "wikiTitle": "South Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "aliases": [],
+      "wikiTitle": "Java",
+      "manualPopularity": 3
+    },
+    {
+      "id": "north-island",
+      "name": "North Island",
+      "aliases": [
+        "te ika-a-maui"
+      ],
+      "wikiTitle": "North Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "luzon",
+      "name": "Luzon",
+      "aliases": [],
+      "wikiTitle": "Luzon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "newfoundland",
+      "name": "Newfoundland",
+      "aliases": [],
+      "wikiTitle": "Newfoundland (island)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "aliases": [],
+      "wikiTitle": "Cuba",
+      "manualPopularity": 5
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "aliases": [],
+      "wikiTitle": "Iceland",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mindanao",
+      "name": "Mindanao",
+      "aliases": [],
+      "wikiTitle": "Mindanao",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "aliases": [],
+      "wikiTitle": "Ireland",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hokkaido",
+      "name": "Hokkaido",
+      "aliases": [
+        "hokkaidō"
+      ],
+      "wikiTitle": "Hokkaido",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hispaniola",
+      "name": "Hispaniola",
+      "aliases": [],
+      "wikiTitle": "Hispaniola",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sakhalin",
+      "name": "Sakhalin",
+      "aliases": [],
+      "wikiTitle": "Sakhalin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka",
+      "aliases": [
+        "ceylon"
+      ],
+      "wikiTitle": "Sri Lanka",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tasmania",
+      "name": "Tasmania",
+      "aliases": [],
+      "wikiTitle": "Tasmania",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sicily",
+      "name": "Sicily",
+      "aliases": [
+        "sicilia"
+      ],
+      "wikiTitle": "Sicily",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sardinia",
+      "name": "Sardinia",
+      "aliases": [
+        "sardegna"
+      ],
+      "wikiTitle": "Sardinia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "corsica",
+      "name": "Corsica",
+      "aliases": [
+        "corse"
+      ],
+      "wikiTitle": "Corsica",
+      "manualPopularity": 4
+    },
+    {
+      "id": "crete",
+      "name": "Crete",
+      "aliases": [
+        "kriti"
+      ],
+      "wikiTitle": "Crete",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus",
+      "aliases": [],
+      "wikiTitle": "Cyprus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mallorca",
+      "name": "Mallorca",
+      "aliases": [
+        "majorca"
+      ],
+      "wikiTitle": "Mallorca",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ibiza",
+      "name": "Ibiza",
+      "aliases": [],
+      "wikiTitle": "Ibiza",
+      "manualPopularity": 4
+    },
+    {
+      "id": "menorca",
+      "name": "Menorca",
+      "aliases": [
+        "minorca"
+      ],
+      "wikiTitle": "Menorca",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tenerife",
+      "name": "Tenerife",
+      "aliases": [],
+      "wikiTitle": "Tenerife",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gran-canaria",
+      "name": "Gran Canaria",
+      "aliases": [],
+      "wikiTitle": "Gran Canaria",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lanzarote",
+      "name": "Lanzarote",
+      "aliases": [],
+      "wikiTitle": "Lanzarote",
+      "manualPopularity": 3
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira",
+      "aliases": [],
+      "wikiTitle": "Madeira Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "malta",
+      "name": "Malta",
+      "aliases": [],
+      "wikiTitle": "Malta (island)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhodes",
+      "name": "Rhodes",
+      "aliases": [
+        "rodos"
+      ],
+      "wikiTitle": "Rhodes",
+      "manualPopularity": 3
+    },
+    {
+      "id": "santorini",
+      "name": "Santorini",
+      "aliases": [
+        "thira",
+        "thera"
+      ],
+      "wikiTitle": "Santorini",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mykonos",
+      "name": "Mykonos",
+      "aliases": [],
+      "wikiTitle": "Mykonos",
+      "manualPopularity": 3
+    },
+    {
+      "id": "corfu",
+      "name": "Corfu",
+      "aliases": [
+        "kerkyra"
+      ],
+      "wikiTitle": "Corfu",
+      "manualPopularity": 3
+    },
+    {
+      "id": "capri",
+      "name": "Capri",
+      "aliases": [],
+      "wikiTitle": "Capri",
+      "manualPopularity": 3
+    },
+    {
+      "id": "elba",
+      "name": "Elba",
+      "aliases": [],
+      "wikiTitle": "Elba",
+      "manualPopularity": 2
+    },
+    {
+      "id": "isle-of-man",
+      "name": "Isle of Man",
+      "aliases": [],
+      "wikiTitle": "Isle of Man",
+      "manualPopularity": 3
+    },
+    {
+      "id": "isle-of-wight",
+      "name": "Isle of Wight",
+      "aliases": [
+        "wight"
+      ],
+      "wikiTitle": "Isle of Wight",
+      "manualPopularity": 3
+    },
+    {
+      "id": "anglesey",
+      "name": "Anglesey",
+      "aliases": [
+        "ynys mon"
+      ],
+      "wikiTitle": "Anglesey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "isle-of-skye",
+      "name": "Isle of Skye",
+      "aliases": [
+        "skye"
+      ],
+      "wikiTitle": "Isle of Skye",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jersey",
+      "name": "Jersey",
+      "aliases": [],
+      "wikiTitle": "Jersey",
+      "manualPopularity": 3
+    },
+    {
+      "id": "guernsey",
+      "name": "Guernsey",
+      "aliases": [],
+      "wikiTitle": "Guernsey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gotland",
+      "name": "Gotland",
+      "aliases": [],
+      "wikiTitle": "Gotland",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bornholm",
+      "name": "Bornholm",
+      "aliases": [],
+      "wikiTitle": "Bornholm",
+      "manualPopularity": 1
+    },
+    {
+      "id": "svalbard",
+      "name": "Svalbard",
+      "aliases": [
+        "spitsbergen"
+      ],
+      "wikiTitle": "Spitsbergen",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "aliases": [],
+      "wikiTitle": "Bali",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lombok",
+      "name": "Lombok",
+      "aliases": [],
+      "wikiTitle": "Lombok",
+      "manualPopularity": 2
+    },
+    {
+      "id": "phuket",
+      "name": "Phuket",
+      "aliases": [],
+      "wikiTitle": "Phuket",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jeju",
+      "name": "Jeju",
+      "aliases": [
+        "jeju island",
+        "jejudo"
+      ],
+      "wikiTitle": "Jeju Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hainan",
+      "name": "Hainan",
+      "aliases": [],
+      "wikiTitle": "Hainan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "okinawa",
+      "name": "Okinawa",
+      "aliases": [],
+      "wikiTitle": "Okinawa Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "aliases": [
+        "formosa"
+      ],
+      "wikiTitle": "Taiwan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "aliases": [],
+      "wikiTitle": "Singapore Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zanzibar",
+      "name": "Zanzibar",
+      "aliases": [
+        "unguja"
+      ],
+      "wikiTitle": "Unguja",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mauritius",
+      "name": "Mauritius",
+      "aliases": [],
+      "wikiTitle": "Mauritius",
+      "manualPopularity": 3
+    },
+    {
+      "id": "reunion",
+      "name": "Réunion",
+      "aliases": [
+        "reunion"
+      ],
+      "wikiTitle": "Réunion",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tahiti",
+      "name": "Tahiti",
+      "aliases": [],
+      "wikiTitle": "Tahiti",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bora-bora",
+      "name": "Bora Bora",
+      "aliases": [],
+      "wikiTitle": "Bora Bora",
+      "manualPopularity": 3
+    },
+    {
+      "id": "easter-island",
+      "name": "Easter Island",
+      "aliases": [
+        "rapa nui"
+      ],
+      "wikiTitle": "Easter Island",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "aliases": [
+        "big island"
+      ],
+      "wikiTitle": "Hawaii (island)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "maui",
+      "name": "Maui",
+      "aliases": [],
+      "wikiTitle": "Maui",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oahu",
+      "name": "Oahu",
+      "aliases": [
+        "oʻahu"
+      ],
+      "wikiTitle": "Oahu",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kauai",
+      "name": "Kauai",
+      "aliases": [],
+      "wikiTitle": "Kauai",
+      "manualPopularity": 2
+    },
+    {
+      "id": "galapagos",
+      "name": "Galápagos",
+      "aliases": [
+        "galapagos"
+      ],
+      "wikiTitle": "Galápagos Islands",
+      "manualPopularity": 3
+    },
+    {
+      "id": "manhattan",
+      "name": "Manhattan",
+      "aliases": [],
+      "wikiTitle": "Manhattan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "long-island",
+      "name": "Long Island",
+      "aliases": [],
+      "wikiTitle": "Long Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "staten-island",
+      "name": "Staten Island",
+      "aliases": [],
+      "wikiTitle": "Staten Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nantucket",
+      "name": "Nantucket",
+      "aliases": [],
+      "wikiTitle": "Nantucket",
+      "manualPopularity": 3
+    },
+    {
+      "id": "martha-s-vineyard",
+      "name": "Martha's Vineyard",
+      "aliases": [
+        "marthas vineyard"
+      ],
+      "wikiTitle": "Martha's Vineyard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "alcatraz",
+      "name": "Alcatraz",
+      "aliases": [],
+      "wikiTitle": "Alcatraz Island",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ellis-island",
+      "name": "Ellis Island",
+      "aliases": [],
+      "wikiTitle": "Ellis Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jamaica",
+      "name": "Jamaica",
+      "aliases": [],
+      "wikiTitle": "Jamaica",
+      "manualPopularity": 5
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "aliases": [],
+      "wikiTitle": "Puerto Rico",
+      "manualPopularity": 4
+    },
+    {
+      "id": "barbados",
+      "name": "Barbados",
+      "aliases": [],
+      "wikiTitle": "Barbados",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trinidad",
+      "name": "Trinidad",
+      "aliases": [],
+      "wikiTitle": "Trinidad",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tobago",
+      "name": "Tobago",
+      "aliases": [],
+      "wikiTitle": "Tobago",
+      "manualPopularity": 2
+    },
+    {
+      "id": "st-lucia",
+      "name": "St Lucia",
+      "aliases": [
+        "saint lucia"
+      ],
+      "wikiTitle": "St Lucia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vancouver-island",
+      "name": "Vancouver Island",
+      "aliases": [],
+      "wikiTitle": "Vancouver Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "prince-edward-island",
+      "name": "Prince Edward Island",
+      "aliases": [
+        "pei"
+      ],
+      "wikiTitle": "Prince Edward Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cape-breton-island",
+      "name": "Cape Breton Island",
+      "aliases": [
+        "cape breton"
+      ],
+      "wikiTitle": "Cape Breton Island",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kodiak-island",
+      "name": "Kodiak Island",
+      "aliases": [
+        "kodiak"
+      ],
+      "wikiTitle": "Kodiak Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fraser-island",
+      "name": "Fraser Island",
+      "aliases": [
+        "k'gari",
+        "kgari"
+      ],
+      "wikiTitle": "K'gari",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kangaroo-island",
+      "name": "Kangaroo Island",
+      "aliases": [],
+      "wikiTitle": "Kangaroo Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tierra-del-fuego",
+      "name": "Tierra del Fuego",
+      "aliases": [
+        "isla grande de tierra del fuego"
+      ],
+      "wikiTitle": "Isla Grande de Tierra del Fuego",
+      "manualPopularity": 2
+    },
+    {
+      "id": "socotra",
+      "name": "Socotra",
+      "aliases": [],
+      "wikiTitle": "Socotra",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "christmas-island",
+      "name": "Christmas Island",
+      "aliases": [],
+      "wikiTitle": "Christmas Island",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pitcairn-island",
+      "name": "Pitcairn Island",
+      "aliases": [
+        "pitcairn"
+      ],
+      "wikiTitle": "Pitcairn Island",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tristan-da-cunha",
+      "name": "Tristan da Cunha",
+      "aliases": [],
+      "wikiTitle": "Tristan da Cunha",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saint-helena",
+      "name": "Saint Helena",
+      "aliases": [
+        "st helena"
+      ],
+      "wikiTitle": "Saint Helena",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ascension-island",
+      "name": "Ascension Island",
+      "aliases": [
+        "ascension"
+      ],
+      "wikiTitle": "Ascension Island",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lord-howe-island",
+      "name": "Lord Howe Island",
+      "aliases": [
+        "lord howe"
+      ],
+      "wikiTitle": "Lord Howe Island",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bouvet-island",
+      "name": "Bouvet Island",
+      "aliases": [
+        "bouvetoya",
+        "bouvet"
+      ],
+      "wikiTitle": "Bouvet Island",
+      "manualPopularity": 1,
+      "redHerring": true
+    }
+  ]
+}

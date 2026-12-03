@@ -1,0 +1,702 @@
+{
+  "id": "mythical-creatures",
+  "text": "Name a mythical creature",
+  "category": "mythology",
+  "notes": "Creatures from myth, legend, folklore or cryptozoology.",
+  "answers": [
+    {
+      "id": "dragon",
+      "name": "Dragon",
+      "aliases": [],
+      "wikiTitle": "Dragon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorn",
+      "aliases": [],
+      "wikiTitle": "Unicorn",
+      "manualPopularity": 5
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "aliases": [],
+      "wikiTitle": "Phoenix (mythology)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "griffin",
+      "name": "Griffin",
+      "aliases": [
+        "gryphon",
+        "griffon"
+      ],
+      "wikiTitle": "Griffin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "aliases": [
+        "merman",
+        "merfolk"
+      ],
+      "wikiTitle": "Mermaid",
+      "manualPopularity": 5
+    },
+    {
+      "id": "centaur",
+      "name": "Centaur",
+      "aliases": [],
+      "wikiTitle": "Centaur",
+      "manualPopularity": 4
+    },
+    {
+      "id": "minotaur",
+      "name": "Minotaur",
+      "aliases": [],
+      "wikiTitle": "Minotaur",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus",
+      "aliases": [],
+      "wikiTitle": "Pegasus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "aliases": [
+        "lernaean hydra"
+      ],
+      "wikiTitle": "Lernaean Hydra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "aliases": [],
+      "wikiTitle": "Kraken",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sphinx",
+      "name": "Sphinx",
+      "aliases": [],
+      "wikiTitle": "Sphinx",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "aliases": [
+        "cyclopes"
+      ],
+      "wikiTitle": "Cyclops",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chimera",
+      "name": "Chimera",
+      "aliases": [],
+      "wikiTitle": "Chimera (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "basilisk",
+      "name": "Basilisk",
+      "aliases": [],
+      "wikiTitle": "Basilisk",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cockatrice",
+      "name": "Cockatrice",
+      "aliases": [],
+      "wikiTitle": "Cockatrice",
+      "manualPopularity": 2
+    },
+    {
+      "id": "werewolf",
+      "name": "Werewolf",
+      "aliases": [
+        "lycanthrope"
+      ],
+      "wikiTitle": "Werewolf",
+      "manualPopularity": 5
+    },
+    {
+      "id": "vampire",
+      "name": "Vampire",
+      "aliases": [],
+      "wikiTitle": "Vampire",
+      "manualPopularity": 5
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "aliases": [],
+      "wikiTitle": "Zombie",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "aliases": [],
+      "wikiTitle": "Ghost",
+      "manualPopularity": 4
+    },
+    {
+      "id": "banshee",
+      "name": "Banshee",
+      "aliases": [],
+      "wikiTitle": "Banshee",
+      "manualPopularity": 3
+    },
+    {
+      "id": "leprechaun",
+      "name": "Leprechaun",
+      "aliases": [],
+      "wikiTitle": "Leprechaun",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fairy",
+      "name": "Fairy",
+      "aliases": [
+        "faerie",
+        "fae"
+      ],
+      "wikiTitle": "Fairy",
+      "manualPopularity": 5
+    },
+    {
+      "id": "elf",
+      "name": "Elf",
+      "aliases": [],
+      "wikiTitle": "Elf",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dwarf",
+      "name": "Dwarf",
+      "aliases": [],
+      "wikiTitle": "Dwarf (folklore)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gnome",
+      "name": "Gnome",
+      "aliases": [],
+      "wikiTitle": "Gnome",
+      "manualPopularity": 3
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "aliases": [],
+      "wikiTitle": "Goblin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "troll",
+      "name": "Troll",
+      "aliases": [],
+      "wikiTitle": "Troll",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ogre",
+      "name": "Ogre",
+      "aliases": [],
+      "wikiTitle": "Ogre",
+      "manualPopularity": 3
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "aliases": [],
+      "wikiTitle": "Giant (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yeti",
+      "name": "Yeti",
+      "aliases": [
+        "abominable snowman"
+      ],
+      "wikiTitle": "Yeti",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bigfoot",
+      "name": "Bigfoot",
+      "aliases": [
+        "sasquatch"
+      ],
+      "wikiTitle": "Bigfoot",
+      "manualPopularity": 4
+    },
+    {
+      "id": "loch-ness-monster",
+      "name": "Loch Ness Monster",
+      "aliases": [
+        "nessie"
+      ],
+      "wikiTitle": "Loch Ness Monster",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chupacabra",
+      "name": "Chupacabra",
+      "aliases": [],
+      "wikiTitle": "Chupacabra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wendigo",
+      "name": "Wendigo",
+      "aliases": [],
+      "wikiTitle": "Wendigo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kelpie",
+      "name": "Kelpie",
+      "aliases": [],
+      "wikiTitle": "Kelpie",
+      "manualPopularity": 2
+    },
+    {
+      "id": "selkie",
+      "name": "Selkie",
+      "aliases": [],
+      "wikiTitle": "Selkie",
+      "manualPopularity": 2
+    },
+    {
+      "id": "siren",
+      "name": "Siren",
+      "aliases": [],
+      "wikiTitle": "Siren (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "harpy",
+      "name": "Harpy",
+      "aliases": [],
+      "wikiTitle": "Harpy",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gorgon",
+      "name": "Gorgon",
+      "aliases": [],
+      "wikiTitle": "Gorgon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "manticore",
+      "name": "Manticore",
+      "aliases": [],
+      "wikiTitle": "Manticore",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wyvern",
+      "name": "Wyvern",
+      "aliases": [],
+      "wikiTitle": "Wyvern",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hippogriff",
+      "name": "Hippogriff",
+      "aliases": [],
+      "wikiTitle": "Hippogriff",
+      "manualPopularity": 2
+    },
+    {
+      "id": "roc",
+      "name": "Roc",
+      "aliases": [],
+      "wikiTitle": "Roc (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "aliases": [],
+      "wikiTitle": "Thunderbird (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kitsune",
+      "name": "Kitsune",
+      "aliases": [],
+      "wikiTitle": "Kitsune",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tengu",
+      "name": "Tengu",
+      "aliases": [],
+      "wikiTitle": "Tengu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kappa",
+      "name": "Kappa",
+      "aliases": [],
+      "wikiTitle": "Kappa (folklore)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oni",
+      "name": "Oni",
+      "aliases": [],
+      "wikiTitle": "Oni",
+      "manualPopularity": 1
+    },
+    {
+      "id": "naga",
+      "name": "Naga",
+      "aliases": [],
+      "wikiTitle": "Nāga",
+      "manualPopularity": 1
+    },
+    {
+      "id": "garuda",
+      "name": "Garuda",
+      "aliases": [],
+      "wikiTitle": "Garuda",
+      "manualPopularity": 1
+    },
+    {
+      "id": "djinn",
+      "name": "Djinn",
+      "aliases": [
+        "jinn",
+        "genie",
+        "djinni"
+      ],
+      "wikiTitle": "Jinn",
+      "manualPopularity": 3
+    },
+    {
+      "id": "golem",
+      "name": "Golem",
+      "aliases": [],
+      "wikiTitle": "Golem",
+      "manualPopularity": 3
+    },
+    {
+      "id": "imp",
+      "name": "Imp",
+      "aliases": [],
+      "wikiTitle": "Imp",
+      "manualPopularity": 2
+    },
+    {
+      "id": "demon",
+      "name": "Demon",
+      "aliases": [],
+      "wikiTitle": "Demon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pixie",
+      "name": "Pixie",
+      "aliases": [],
+      "wikiTitle": "Pixie",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "aliases": [],
+      "wikiTitle": "Sprite (folklore)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nymph",
+      "name": "Nymph",
+      "aliases": [],
+      "wikiTitle": "Nymph",
+      "manualPopularity": 2
+    },
+    {
+      "id": "satyr",
+      "name": "Satyr",
+      "aliases": [],
+      "wikiTitle": "Satyr",
+      "manualPopularity": 3
+    },
+    {
+      "id": "faun",
+      "name": "Faun",
+      "aliases": [],
+      "wikiTitle": "Faun",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dryad",
+      "name": "Dryad",
+      "aliases": [],
+      "wikiTitle": "Dryad",
+      "manualPopularity": 2
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "aliases": [],
+      "wikiTitle": "Valkyrie",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bunyip",
+      "name": "Bunyip",
+      "aliases": [],
+      "wikiTitle": "Bunyip",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yowie",
+      "name": "Yowie",
+      "aliases": [],
+      "wikiTitle": "Yowie",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mothman",
+      "name": "Mothman",
+      "aliases": [],
+      "wikiTitle": "Mothman",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jersey-devil",
+      "name": "Jersey Devil",
+      "aliases": [],
+      "wikiTitle": "Jersey Devil",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jackalope",
+      "name": "Jackalope",
+      "aliases": [],
+      "wikiTitle": "Jackalope",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "hodag",
+      "name": "Hodag",
+      "aliases": [],
+      "wikiTitle": "Hodag",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ghoul",
+      "name": "Ghoul",
+      "aliases": [],
+      "wikiTitle": "Ghoul",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wraith",
+      "name": "Wraith",
+      "aliases": [],
+      "wikiTitle": "Wraith (folklore)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "succubus",
+      "name": "Succubus",
+      "aliases": [],
+      "wikiTitle": "Succubus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "incubus",
+      "name": "Incubus",
+      "aliases": [],
+      "wikiTitle": "Incubus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "doppelganger",
+      "name": "Doppelgänger",
+      "aliases": [
+        "doppelganger"
+      ],
+      "wikiTitle": "Doppelgänger",
+      "manualPopularity": 2
+    },
+    {
+      "id": "poltergeist",
+      "name": "Poltergeist",
+      "aliases": [],
+      "wikiTitle": "Poltergeist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "qilin",
+      "name": "Qilin",
+      "aliases": [
+        "kirin"
+      ],
+      "wikiTitle": "Qilin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "baku",
+      "name": "Baku",
+      "aliases": [],
+      "wikiTitle": "Baku (folklore)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leviathan",
+      "name": "Leviathan",
+      "aliases": [],
+      "wikiTitle": "Leviathan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "behemoth",
+      "name": "Behemoth",
+      "aliases": [],
+      "wikiTitle": "Behemoth",
+      "manualPopularity": 2
+    },
+    {
+      "id": "simurgh",
+      "name": "Simurgh",
+      "aliases": [],
+      "wikiTitle": "Simurgh",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hellhound",
+      "name": "Hellhound",
+      "aliases": [],
+      "wikiTitle": "Hellhound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "will-o-the-wisp",
+      "name": "Will-o'-the-wisp",
+      "aliases": [
+        "will o the wisp",
+        "will o wisp",
+        "jack-o'-lantern spirit"
+      ],
+      "wikiTitle": "Will-o'-the-wisp",
+      "manualPopularity": 2
+    },
+    {
+      "id": "boggart",
+      "name": "Boggart",
+      "aliases": [],
+      "wikiTitle": "Boggart",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "aliases": [],
+      "wikiTitle": "Brownie (folklore)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dullahan",
+      "name": "Dullahan",
+      "aliases": [
+        "headless horseman"
+      ],
+      "wikiTitle": "Dullahan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "puca",
+      "name": "Púca",
+      "aliases": [
+        "pooka",
+        "puca"
+      ],
+      "wikiTitle": "Púca",
+      "manualPopularity": 1
+    },
+    {
+      "id": "changeling",
+      "name": "Changeling",
+      "aliases": [],
+      "wikiTitle": "Changeling",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tikbalang",
+      "name": "Tikbalang",
+      "aliases": [],
+      "wikiTitle": "Tikbalang",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aswang",
+      "name": "Aswang",
+      "aliases": [],
+      "wikiTitle": "Aswang",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mokele-mbembe",
+      "name": "Mokele-mbembe",
+      "aliases": [
+        "mokele mbembe"
+      ],
+      "wikiTitle": "Mokele-mbembe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sea-serpent",
+      "name": "Sea Serpent",
+      "aliases": [],
+      "wikiTitle": "Sea Serpent",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fenrir",
+      "name": "Fenrir",
+      "aliases": [],
+      "wikiTitle": "Fenrir",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cerberus",
+      "name": "Cerberus",
+      "aliases": [],
+      "wikiTitle": "Cerberus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sleipnir",
+      "name": "Sleipnir",
+      "aliases": [],
+      "wikiTitle": "Sleipnir",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bogeyman",
+      "name": "Bogeyman",
+      "aliases": [
+        "boogeyman"
+      ],
+      "wikiTitle": "Bogeyman",
+      "manualPopularity": 3
+    }
+  ]
+}

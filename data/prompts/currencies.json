@@ -1,0 +1,666 @@
+{
+  "id": "currencies",
+  "text": "Name a currency",
+  "category": "geography",
+  "notes": "A national currency, current or historical.",
+  "answers": [
+    {
+      "id": "us-dollar",
+      "name": "US Dollar",
+      "aliases": [
+        "dollar",
+        "american dollar",
+        "usd",
+        "united states dollar"
+      ],
+      "wikiTitle": "United States dollar",
+      "manualPopularity": 5
+    },
+    {
+      "id": "euro",
+      "name": "Euro",
+      "aliases": [],
+      "wikiTitle": "Euro",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pound-sterling",
+      "name": "Pound Sterling",
+      "aliases": [
+        "pound",
+        "sterling",
+        "british pound",
+        "gbp"
+      ],
+      "wikiTitle": "Pound Sterling",
+      "manualPopularity": 5
+    },
+    {
+      "id": "japanese-yen",
+      "name": "Japanese Yen",
+      "aliases": [
+        "yen"
+      ],
+      "wikiTitle": "Japanese Yen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chinese-yuan",
+      "name": "Chinese Yuan",
+      "aliases": [
+        "yuan",
+        "renminbi",
+        "rmb"
+      ],
+      "wikiTitle": "Renminbi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swiss-franc",
+      "name": "Swiss Franc",
+      "aliases": [
+        "franc"
+      ],
+      "wikiTitle": "Swiss Franc",
+      "manualPopularity": 4
+    },
+    {
+      "id": "canadian-dollar",
+      "name": "Canadian Dollar",
+      "aliases": [
+        "loonie"
+      ],
+      "wikiTitle": "Canadian Dollar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "australian-dollar",
+      "name": "Australian Dollar",
+      "aliases": [],
+      "wikiTitle": "Australian Dollar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "new-zealand-dollar",
+      "name": "New Zealand Dollar",
+      "aliases": [],
+      "wikiTitle": "New Zealand Dollar",
+      "manualPopularity": 3
+    },
+    {
+      "id": "indian-rupee",
+      "name": "Indian Rupee",
+      "aliases": [
+        "rupee"
+      ],
+      "wikiTitle": "Indian Rupee",
+      "manualPopularity": 4
+    },
+    {
+      "id": "russian-ruble",
+      "name": "Russian Ruble",
+      "aliases": [
+        "ruble",
+        "rouble"
+      ],
+      "wikiTitle": "Russian Ruble",
+      "manualPopularity": 4
+    },
+    {
+      "id": "brazilian-real",
+      "name": "Brazilian Real",
+      "aliases": [
+        "real"
+      ],
+      "wikiTitle": "Brazilian Real",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mexican-peso",
+      "name": "Mexican Peso",
+      "aliases": [
+        "peso"
+      ],
+      "wikiTitle": "Mexican Peso",
+      "manualPopularity": 4
+    },
+    {
+      "id": "south-african-rand",
+      "name": "South African Rand",
+      "aliases": [
+        "rand"
+      ],
+      "wikiTitle": "South African Rand",
+      "manualPopularity": 3
+    },
+    {
+      "id": "south-korean-won",
+      "name": "South Korean Won",
+      "aliases": [
+        "won",
+        "korean won"
+      ],
+      "wikiTitle": "South Korean Won",
+      "manualPopularity": 3
+    },
+    {
+      "id": "turkish-lira",
+      "name": "Turkish Lira",
+      "aliases": [
+        "lira"
+      ],
+      "wikiTitle": "Turkish Lira",
+      "manualPopularity": 3
+    },
+    {
+      "id": "swedish-krona",
+      "name": "Swedish Krona",
+      "aliases": [
+        "krona"
+      ],
+      "wikiTitle": "Swedish Krona",
+      "manualPopularity": 3
+    },
+    {
+      "id": "norwegian-krone",
+      "name": "Norwegian Krone",
+      "aliases": [
+        "krone"
+      ],
+      "wikiTitle": "Norwegian Krone",
+      "manualPopularity": 3
+    },
+    {
+      "id": "danish-krone",
+      "name": "Danish Krone",
+      "aliases": [],
+      "wikiTitle": "Danish Krone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "polish-z-oty",
+      "name": "Polish Złoty",
+      "aliases": [
+        "zloty",
+        "złoty"
+      ],
+      "wikiTitle": "Polish Złoty",
+      "manualPopularity": 3
+    },
+    {
+      "id": "czech-koruna",
+      "name": "Czech Koruna",
+      "aliases": [
+        "koruna"
+      ],
+      "wikiTitle": "Czech Koruna",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hungarian-forint",
+      "name": "Hungarian Forint",
+      "aliases": [
+        "forint"
+      ],
+      "wikiTitle": "Hungarian Forint",
+      "manualPopularity": 2
+    },
+    {
+      "id": "romanian-leu",
+      "name": "Romanian Leu",
+      "aliases": [
+        "leu"
+      ],
+      "wikiTitle": "Romanian Leu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bulgarian-lev",
+      "name": "Bulgarian Lev",
+      "aliases": [
+        "lev"
+      ],
+      "wikiTitle": "Bulgarian Lev",
+      "manualPopularity": 2
+    },
+    {
+      "id": "israeli-shekel",
+      "name": "Israeli Shekel",
+      "aliases": [
+        "shekel",
+        "sheqel",
+        "new shekel"
+      ],
+      "wikiTitle": "Israeli new shekel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "saudi-riyal",
+      "name": "Saudi Riyal",
+      "aliases": [
+        "riyal"
+      ],
+      "wikiTitle": "Saudi Riyal",
+      "manualPopularity": 3
+    },
+    {
+      "id": "uae-dirham",
+      "name": "UAE Dirham",
+      "aliases": [
+        "dirham",
+        "emirati dirham"
+      ],
+      "wikiTitle": "United Arab Emirates dirham",
+      "manualPopularity": 3
+    },
+    {
+      "id": "egyptian-pound",
+      "name": "Egyptian Pound",
+      "aliases": [],
+      "wikiTitle": "Egyptian Pound",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nigerian-naira",
+      "name": "Nigerian Naira",
+      "aliases": [
+        "naira"
+      ],
+      "wikiTitle": "Nigerian Naira",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kenyan-shilling",
+      "name": "Kenyan Shilling",
+      "aliases": [
+        "shilling"
+      ],
+      "wikiTitle": "Kenyan Shilling",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ghanaian-cedi",
+      "name": "Ghanaian Cedi",
+      "aliases": [
+        "cedi"
+      ],
+      "wikiTitle": "Ghanaian Cedi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "moroccan-dirham",
+      "name": "Moroccan Dirham",
+      "aliases": [],
+      "wikiTitle": "Moroccan Dirham",
+      "manualPopularity": 2
+    },
+    {
+      "id": "thai-baht",
+      "name": "Thai Baht",
+      "aliases": [
+        "baht"
+      ],
+      "wikiTitle": "Thai Baht",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vietnamese-dong",
+      "name": "Vietnamese Dong",
+      "aliases": [
+        "dong",
+        "đồng"
+      ],
+      "wikiTitle": "Vietnamese Dong",
+      "manualPopularity": 2
+    },
+    {
+      "id": "indonesian-rupiah",
+      "name": "Indonesian Rupiah",
+      "aliases": [
+        "rupiah"
+      ],
+      "wikiTitle": "Indonesian Rupiah",
+      "manualPopularity": 2
+    },
+    {
+      "id": "philippine-peso",
+      "name": "Philippine Peso",
+      "aliases": [],
+      "wikiTitle": "Philippine Peso",
+      "manualPopularity": 2
+    },
+    {
+      "id": "malaysian-ringgit",
+      "name": "Malaysian Ringgit",
+      "aliases": [
+        "ringgit"
+      ],
+      "wikiTitle": "Malaysian Ringgit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "singapore-dollar",
+      "name": "Singapore Dollar",
+      "aliases": [],
+      "wikiTitle": "Singapore Dollar",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hong-kong-dollar",
+      "name": "Hong Kong Dollar",
+      "aliases": [],
+      "wikiTitle": "Hong Kong Dollar",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pakistani-rupee",
+      "name": "Pakistani Rupee",
+      "aliases": [],
+      "wikiTitle": "Pakistani Rupee",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bangladeshi-taka",
+      "name": "Bangladeshi Taka",
+      "aliases": [
+        "taka"
+      ],
+      "wikiTitle": "Bangladeshi Taka",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iranian-rial",
+      "name": "Iranian Rial",
+      "aliases": [
+        "rial"
+      ],
+      "wikiTitle": "Iranian Rial",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iraqi-dinar",
+      "name": "Iraqi Dinar",
+      "aliases": [],
+      "wikiTitle": "Iraqi Dinar",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kuwaiti-dinar",
+      "name": "Kuwaiti Dinar",
+      "aliases": [
+        "dinar"
+      ],
+      "wikiTitle": "Kuwaiti Dinar",
+      "manualPopularity": 2
+    },
+    {
+      "id": "argentine-peso",
+      "name": "Argentine Peso",
+      "aliases": [],
+      "wikiTitle": "Argentine Peso",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chilean-peso",
+      "name": "Chilean Peso",
+      "aliases": [],
+      "wikiTitle": "Chilean Peso",
+      "manualPopularity": 1
+    },
+    {
+      "id": "colombian-peso",
+      "name": "Colombian Peso",
+      "aliases": [],
+      "wikiTitle": "Colombian Peso",
+      "manualPopularity": 1
+    },
+    {
+      "id": "peruvian-sol",
+      "name": "Peruvian Sol",
+      "aliases": [
+        "sol",
+        "nuevo sol"
+      ],
+      "wikiTitle": "Peruvian Sol",
+      "manualPopularity": 1
+    },
+    {
+      "id": "venezuelan-bolivar",
+      "name": "Venezuelan Bolívar",
+      "aliases": [
+        "bolivar",
+        "bolívar"
+      ],
+      "wikiTitle": "Venezuelan Bolívar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ukrainian-hryvnia",
+      "name": "Ukrainian Hryvnia",
+      "aliases": [
+        "hryvnia"
+      ],
+      "wikiTitle": "Ukrainian Hryvnia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kazakhstani-tenge",
+      "name": "Kazakhstani Tenge",
+      "aliases": [
+        "tenge"
+      ],
+      "wikiTitle": "Kazakhstani Tenge",
+      "manualPopularity": 1
+    },
+    {
+      "id": "georgian-lari",
+      "name": "Georgian Lari",
+      "aliases": [
+        "lari"
+      ],
+      "wikiTitle": "Georgian Lari",
+      "manualPopularity": 1
+    },
+    {
+      "id": "armenian-dram",
+      "name": "Armenian Dram",
+      "aliases": [
+        "dram"
+      ],
+      "wikiTitle": "Armenian Dram",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mongolian-togrog",
+      "name": "Mongolian Tögrög",
+      "aliases": [
+        "tugrik",
+        "togrog"
+      ],
+      "wikiTitle": "Mongolian Tögrög",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cambodian-riel",
+      "name": "Cambodian Riel",
+      "aliases": [
+        "riel"
+      ],
+      "wikiTitle": "Cambodian Riel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lao-kip",
+      "name": "Lao Kip",
+      "aliases": [
+        "kip"
+      ],
+      "wikiTitle": "Lao Kip",
+      "manualPopularity": 1
+    },
+    {
+      "id": "myanmar-kyat",
+      "name": "Myanmar Kyat",
+      "aliases": [
+        "kyat"
+      ],
+      "wikiTitle": "Burmese kyat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ethiopian-birr",
+      "name": "Ethiopian Birr",
+      "aliases": [
+        "birr"
+      ],
+      "wikiTitle": "Ethiopian Birr",
+      "manualPopularity": 1
+    },
+    {
+      "id": "botswana-pula",
+      "name": "Botswana Pula",
+      "aliases": [
+        "pula"
+      ],
+      "wikiTitle": "Botswana Pula",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zambian-kwacha",
+      "name": "Zambian Kwacha",
+      "aliases": [
+        "kwacha"
+      ],
+      "wikiTitle": "Zambian Kwacha",
+      "manualPopularity": 1
+    },
+    {
+      "id": "angolan-kwanza",
+      "name": "Angolan Kwanza",
+      "aliases": [
+        "kwanza"
+      ],
+      "wikiTitle": "Angolan Kwanza",
+      "manualPopularity": 1
+    },
+    {
+      "id": "icelandic-krona",
+      "name": "Icelandic Króna",
+      "aliases": [
+        "icelandic krona"
+      ],
+      "wikiTitle": "Icelandic Króna",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bhutanese-ngultrum",
+      "name": "Bhutanese Ngultrum",
+      "aliases": [
+        "ngultrum"
+      ],
+      "wikiTitle": "Bhutanese Ngultrum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tongan-pa-anga",
+      "name": "Tongan Paʻanga",
+      "aliases": [
+        "paanga",
+        "pa'anga"
+      ],
+      "wikiTitle": "Tongan Paʻanga",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mauritanian-ouguiya",
+      "name": "Mauritanian Ouguiya",
+      "aliases": [
+        "ouguiya"
+      ],
+      "wikiTitle": "Mauritanian ouguiya",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "deutsche-mark",
+      "name": "Deutsche Mark",
+      "aliases": [
+        "deutschmark",
+        "mark",
+        "german mark"
+      ],
+      "wikiTitle": "Deutsche Mark",
+      "manualPopularity": 3
+    },
+    {
+      "id": "french-franc",
+      "name": "French Franc",
+      "aliases": [],
+      "wikiTitle": "French Franc",
+      "manualPopularity": 3
+    },
+    {
+      "id": "italian-lira",
+      "name": "Italian Lira",
+      "aliases": [],
+      "wikiTitle": "Italian Lira",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spanish-peseta",
+      "name": "Spanish Peseta",
+      "aliases": [
+        "peseta"
+      ],
+      "wikiTitle": "Spanish Peseta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "greek-drachma",
+      "name": "Greek Drachma",
+      "aliases": [
+        "drachma"
+      ],
+      "wikiTitle": "Greek Drachma",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dutch-guilder",
+      "name": "Dutch Guilder",
+      "aliases": [
+        "guilder",
+        "gulden"
+      ],
+      "wikiTitle": "Dutch Guilder",
+      "manualPopularity": 2
+    },
+    {
+      "id": "portuguese-escudo",
+      "name": "Portuguese Escudo",
+      "aliases": [
+        "escudo"
+      ],
+      "wikiTitle": "Portuguese Escudo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "austrian-schilling",
+      "name": "Austrian Schilling",
+      "aliases": [
+        "schilling"
+      ],
+      "wikiTitle": "Austrian Schilling",
+      "manualPopularity": 1
+    },
+    {
+      "id": "irish-pound",
+      "name": "Irish Pound",
+      "aliases": [
+        "punt",
+        "irish punt"
+      ],
+      "wikiTitle": "Irish Pound",
+      "manualPopularity": 1
+    }
+  ]
+}

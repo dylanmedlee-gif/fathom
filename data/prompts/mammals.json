@@ -1,0 +1,1318 @@
+{
+  "id": "mammals",
+  "text": "Name a mammal",
+  "category": "animals",
+  "answers": [
+    {
+      "id": "lion",
+      "name": "Lion",
+      "aliases": [],
+      "wikiTitle": "Lion",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "aliases": [],
+      "wikiTitle": "Tiger",
+      "manualPopularity": 5
+    },
+    {
+      "id": "leopard",
+      "name": "Leopard",
+      "aliases": [],
+      "wikiTitle": "Leopard",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "aliases": [],
+      "wikiTitle": "Jaguar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cheetah",
+      "name": "Cheetah",
+      "aliases": [],
+      "wikiTitle": "Cheetah",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cougar",
+      "name": "Cougar",
+      "aliases": [
+        "puma",
+        "mountain lion"
+      ],
+      "wikiTitle": "Cougar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lynx",
+      "name": "Lynx",
+      "aliases": [
+        "eurasian lynx"
+      ],
+      "wikiTitle": "Lynx",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bobcat",
+      "name": "Bobcat",
+      "aliases": [],
+      "wikiTitle": "Bobcat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ocelot",
+      "name": "Ocelot",
+      "aliases": [],
+      "wikiTitle": "Ocelot",
+      "manualPopularity": 2
+    },
+    {
+      "id": "serval",
+      "name": "Serval",
+      "aliases": [],
+      "wikiTitle": "Serval",
+      "manualPopularity": 2
+    },
+    {
+      "id": "caracal",
+      "name": "Caracal",
+      "aliases": [],
+      "wikiTitle": "Caracal",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snow-leopard",
+      "name": "Snow Leopard",
+      "aliases": [],
+      "wikiTitle": "Snow Leopard",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "aliases": [
+        "grey wolf",
+        "gray wolf"
+      ],
+      "wikiTitle": "Wolf",
+      "manualPopularity": 5
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "aliases": [
+        "red fox"
+      ],
+      "wikiTitle": "Red fox",
+      "manualPopularity": 5
+    },
+    {
+      "id": "arctic-fox",
+      "name": "Arctic Fox",
+      "aliases": [],
+      "wikiTitle": "Arctic Fox",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fennec-fox",
+      "name": "Fennec Fox",
+      "aliases": [
+        "fennec"
+      ],
+      "wikiTitle": "Fennec Fox",
+      "manualPopularity": 3
+    },
+    {
+      "id": "coyote",
+      "name": "Coyote",
+      "aliases": [],
+      "wikiTitle": "Coyote",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jackal",
+      "name": "Jackal",
+      "aliases": [],
+      "wikiTitle": "Jackal",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hyena",
+      "name": "Hyena",
+      "aliases": [
+        "hyaena",
+        "spotted hyena"
+      ],
+      "wikiTitle": "Hyena",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "aliases": [
+        "brown bear"
+      ],
+      "wikiTitle": "Brown bear",
+      "manualPopularity": 5
+    },
+    {
+      "id": "grizzly-bear",
+      "name": "Grizzly Bear",
+      "aliases": [
+        "grizzly"
+      ],
+      "wikiTitle": "Grizzly Bear",
+      "manualPopularity": 4
+    },
+    {
+      "id": "polar-bear",
+      "name": "Polar Bear",
+      "aliases": [],
+      "wikiTitle": "Polar Bear",
+      "manualPopularity": 5
+    },
+    {
+      "id": "black-bear",
+      "name": "Black Bear",
+      "aliases": [
+        "american black bear"
+      ],
+      "wikiTitle": "American black bear",
+      "manualPopularity": 3
+    },
+    {
+      "id": "giant-panda",
+      "name": "Giant Panda",
+      "aliases": [
+        "panda",
+        "panda bear"
+      ],
+      "wikiTitle": "Giant Panda",
+      "manualPopularity": 5
+    },
+    {
+      "id": "red-panda",
+      "name": "Red Panda",
+      "aliases": [],
+      "wikiTitle": "Red Panda",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sloth-bear",
+      "name": "Sloth Bear",
+      "aliases": [],
+      "wikiTitle": "Sloth Bear",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sun-bear",
+      "name": "Sun Bear",
+      "aliases": [],
+      "wikiTitle": "Sun Bear",
+      "manualPopularity": 1
+    },
+    {
+      "id": "raccoon",
+      "name": "Raccoon",
+      "aliases": [
+        "racoon"
+      ],
+      "wikiTitle": "Raccoon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "badger",
+      "name": "Badger",
+      "aliases": [],
+      "wikiTitle": "Badger",
+      "manualPopularity": 4
+    },
+    {
+      "id": "otter",
+      "name": "Otter",
+      "aliases": [
+        "sea otter",
+        "river otter"
+      ],
+      "wikiTitle": "Otter",
+      "manualPopularity": 4
+    },
+    {
+      "id": "weasel",
+      "name": "Weasel",
+      "aliases": [],
+      "wikiTitle": "Weasel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "stoat",
+      "name": "Stoat",
+      "aliases": [
+        "ermine"
+      ],
+      "wikiTitle": "Stoat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ferret",
+      "name": "Ferret",
+      "aliases": [],
+      "wikiTitle": "Ferret",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mink",
+      "name": "Mink",
+      "aliases": [],
+      "wikiTitle": "Mink",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "aliases": [],
+      "wikiTitle": "Wolverine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "skunk",
+      "name": "Skunk",
+      "aliases": [],
+      "wikiTitle": "Skunk",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mongoose",
+      "name": "Mongoose",
+      "aliases": [],
+      "wikiTitle": "Mongoose",
+      "manualPopularity": 3
+    },
+    {
+      "id": "meerkat",
+      "name": "Meerkat",
+      "aliases": [],
+      "wikiTitle": "Meerkat",
+      "manualPopularity": 4
+    },
+    {
+      "id": "elephant",
+      "name": "Elephant",
+      "aliases": [
+        "african elephant",
+        "asian elephant"
+      ],
+      "wikiTitle": "Elephant",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rhinoceros",
+      "name": "Rhinoceros",
+      "aliases": [
+        "rhino"
+      ],
+      "wikiTitle": "Rhinoceros",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hippopotamus",
+      "name": "Hippopotamus",
+      "aliases": [
+        "hippo"
+      ],
+      "wikiTitle": "Hippopotamus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "giraffe",
+      "name": "Giraffe",
+      "aliases": [],
+      "wikiTitle": "Giraffe",
+      "manualPopularity": 5
+    },
+    {
+      "id": "okapi",
+      "name": "Okapi",
+      "aliases": [],
+      "wikiTitle": "Okapi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zebra",
+      "name": "Zebra",
+      "aliases": [],
+      "wikiTitle": "Zebra",
+      "manualPopularity": 5
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "aliases": [],
+      "wikiTitle": "Horse",
+      "manualPopularity": 5
+    },
+    {
+      "id": "donkey",
+      "name": "Donkey",
+      "aliases": [
+        "ass",
+        "burro"
+      ],
+      "wikiTitle": "Donkey",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mule",
+      "name": "Mule",
+      "aliases": [],
+      "wikiTitle": "Mule",
+      "manualPopularity": 3
+    },
+    {
+      "id": "camel",
+      "name": "Camel",
+      "aliases": [
+        "dromedary",
+        "bactrian camel"
+      ],
+      "wikiTitle": "Camel",
+      "manualPopularity": 5
+    },
+    {
+      "id": "llama",
+      "name": "Llama",
+      "aliases": [],
+      "wikiTitle": "Llama",
+      "manualPopularity": 4
+    },
+    {
+      "id": "alpaca",
+      "name": "Alpaca",
+      "aliases": [],
+      "wikiTitle": "Alpaca",
+      "manualPopularity": 4
+    },
+    {
+      "id": "vicuna",
+      "name": "Vicuña",
+      "aliases": [
+        "vicuna"
+      ],
+      "wikiTitle": "Vicuña",
+      "manualPopularity": 1
+    },
+    {
+      "id": "guanaco",
+      "name": "Guanaco",
+      "aliases": [],
+      "wikiTitle": "Guanaco",
+      "manualPopularity": 1
+    },
+    {
+      "id": "deer",
+      "name": "Deer",
+      "aliases": [
+        "red deer",
+        "white-tailed deer"
+      ],
+      "wikiTitle": "Deer",
+      "manualPopularity": 5
+    },
+    {
+      "id": "moose",
+      "name": "Moose",
+      "aliases": [],
+      "wikiTitle": "Moose",
+      "manualPopularity": 4
+    },
+    {
+      "id": "elk",
+      "name": "Elk",
+      "aliases": [
+        "wapiti"
+      ],
+      "wikiTitle": "Elk",
+      "manualPopularity": 3
+    },
+    {
+      "id": "reindeer",
+      "name": "Reindeer",
+      "aliases": [
+        "caribou"
+      ],
+      "wikiTitle": "Reindeer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "antelope",
+      "name": "Antelope",
+      "aliases": [],
+      "wikiTitle": "Antelope",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gazelle",
+      "name": "Gazelle",
+      "aliases": [],
+      "wikiTitle": "Gazelle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "impala",
+      "name": "Impala",
+      "aliases": [],
+      "wikiTitle": "Impala",
+      "manualPopularity": 3
+    },
+    {
+      "id": "springbok",
+      "name": "Springbok",
+      "aliases": [],
+      "wikiTitle": "Springbok",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wildebeest",
+      "name": "Wildebeest",
+      "aliases": [
+        "gnu"
+      ],
+      "wikiTitle": "Wildebeest",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oryx",
+      "name": "Oryx",
+      "aliases": [],
+      "wikiTitle": "Oryx",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kudu",
+      "name": "Kudu",
+      "aliases": [],
+      "wikiTitle": "Kudu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "eland",
+      "name": "Eland",
+      "aliases": [],
+      "wikiTitle": "Eland",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bison",
+      "name": "Bison",
+      "aliases": [
+        "american buffalo"
+      ],
+      "wikiTitle": "Bison",
+      "manualPopularity": 4
+    },
+    {
+      "id": "water-buffalo",
+      "name": "Water Buffalo",
+      "aliases": [
+        "buffalo",
+        "asian water buffalo"
+      ],
+      "wikiTitle": "Water Buffalo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "african-buffalo",
+      "name": "African Buffalo",
+      "aliases": [
+        "cape buffalo"
+      ],
+      "wikiTitle": "African Buffalo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yak",
+      "name": "Yak",
+      "aliases": [],
+      "wikiTitle": "Yak",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cow",
+      "name": "Cow",
+      "aliases": [
+        "cattle",
+        "ox",
+        "bull"
+      ],
+      "wikiTitle": "Cow",
+      "manualPopularity": 5
+    },
+    {
+      "id": "goat",
+      "name": "Goat",
+      "aliases": [],
+      "wikiTitle": "Goat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sheep",
+      "name": "Sheep",
+      "aliases": [
+        "ram",
+        "ewe",
+        "lamb"
+      ],
+      "wikiTitle": "Sheep",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pig",
+      "name": "Pig",
+      "aliases": [
+        "hog",
+        "swine"
+      ],
+      "wikiTitle": "Pig",
+      "manualPopularity": 5
+    },
+    {
+      "id": "wild-boar",
+      "name": "Wild Boar",
+      "aliases": [
+        "boar"
+      ],
+      "wikiTitle": "Wild Boar",
+      "manualPopularity": 3
+    },
+    {
+      "id": "warthog",
+      "name": "Warthog",
+      "aliases": [],
+      "wikiTitle": "Warthog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tapir",
+      "name": "Tapir",
+      "aliases": [],
+      "wikiTitle": "Tapir",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kangaroo",
+      "name": "Kangaroo",
+      "aliases": [],
+      "wikiTitle": "Kangaroo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "wallaby",
+      "name": "Wallaby",
+      "aliases": [],
+      "wikiTitle": "Wallaby",
+      "manualPopularity": 3
+    },
+    {
+      "id": "koala",
+      "name": "Koala",
+      "aliases": [],
+      "wikiTitle": "Koala",
+      "manualPopularity": 5
+    },
+    {
+      "id": "wombat",
+      "name": "Wombat",
+      "aliases": [],
+      "wikiTitle": "Wombat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "platypus",
+      "name": "Platypus",
+      "aliases": [],
+      "wikiTitle": "Platypus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "echidna",
+      "name": "Echidna",
+      "aliases": [],
+      "wikiTitle": "Echidna",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tasmanian-devil",
+      "name": "Tasmanian Devil",
+      "aliases": [],
+      "wikiTitle": "Tasmanian Devil",
+      "manualPopularity": 3
+    },
+    {
+      "id": "opossum",
+      "name": "Opossum",
+      "aliases": [
+        "possum"
+      ],
+      "wikiTitle": "Opossum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sugar-glider",
+      "name": "Sugar Glider",
+      "aliases": [],
+      "wikiTitle": "Sugar Glider",
+      "manualPopularity": 2
+    },
+    {
+      "id": "quokka",
+      "name": "Quokka",
+      "aliases": [],
+      "wikiTitle": "Quokka",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bat",
+      "name": "Bat",
+      "aliases": [
+        "fruit bat",
+        "vampire bat"
+      ],
+      "wikiTitle": "Bat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blue-whale",
+      "name": "Blue Whale",
+      "aliases": [],
+      "wikiTitle": "Blue Whale",
+      "manualPopularity": 5
+    },
+    {
+      "id": "humpback-whale",
+      "name": "Humpback Whale",
+      "aliases": [
+        "humpback"
+      ],
+      "wikiTitle": "Humpback Whale",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sperm-whale",
+      "name": "Sperm Whale",
+      "aliases": [],
+      "wikiTitle": "Sperm Whale",
+      "manualPopularity": 3
+    },
+    {
+      "id": "whale",
+      "name": "Whale",
+      "aliases": [],
+      "wikiTitle": "Whale",
+      "manualPopularity": 5
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "aliases": [
+        "killer whale"
+      ],
+      "wikiTitle": "Orca",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "aliases": [
+        "bottlenose dolphin"
+      ],
+      "wikiTitle": "Dolphin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "porpoise",
+      "name": "Porpoise",
+      "aliases": [],
+      "wikiTitle": "Porpoise",
+      "manualPopularity": 3
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal",
+      "aliases": [],
+      "wikiTitle": "Narwhal",
+      "manualPopularity": 3
+    },
+    {
+      "id": "beluga",
+      "name": "Beluga",
+      "aliases": [
+        "beluga whale",
+        "white whale"
+      ],
+      "wikiTitle": "Beluga whale",
+      "manualPopularity": 3
+    },
+    {
+      "id": "seal",
+      "name": "Seal",
+      "aliases": [],
+      "wikiTitle": "Seal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sea-lion",
+      "name": "Sea Lion",
+      "aliases": [],
+      "wikiTitle": "Sea Lion",
+      "manualPopularity": 4
+    },
+    {
+      "id": "walrus",
+      "name": "Walrus",
+      "aliases": [],
+      "wikiTitle": "Walrus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "manatee",
+      "name": "Manatee",
+      "aliases": [
+        "sea cow"
+      ],
+      "wikiTitle": "Manatee",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dugong",
+      "name": "Dugong",
+      "aliases": [],
+      "wikiTitle": "Dugong",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gorilla",
+      "name": "Gorilla",
+      "aliases": [],
+      "wikiTitle": "Gorilla",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chimpanzee",
+      "name": "Chimpanzee",
+      "aliases": [
+        "chimp"
+      ],
+      "wikiTitle": "Chimpanzee",
+      "manualPopularity": 5
+    },
+    {
+      "id": "orangutan",
+      "name": "Orangutan",
+      "aliases": [],
+      "wikiTitle": "Orangutan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bonobo",
+      "name": "Bonobo",
+      "aliases": [],
+      "wikiTitle": "Bonobo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gibbon",
+      "name": "Gibbon",
+      "aliases": [],
+      "wikiTitle": "Gibbon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "baboon",
+      "name": "Baboon",
+      "aliases": [],
+      "wikiTitle": "Baboon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mandrill",
+      "name": "Mandrill",
+      "aliases": [],
+      "wikiTitle": "Mandrill",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemur",
+      "name": "Lemur",
+      "aliases": [
+        "ring-tailed lemur"
+      ],
+      "wikiTitle": "Lemur",
+      "manualPopularity": 3
+    },
+    {
+      "id": "aye-aye",
+      "name": "Aye-aye",
+      "aliases": [
+        "aye aye"
+      ],
+      "wikiTitle": "Aye-aye",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "tarsier",
+      "name": "Tarsier",
+      "aliases": [],
+      "wikiTitle": "Tarsier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "slow-loris",
+      "name": "Slow Loris",
+      "aliases": [
+        "loris"
+      ],
+      "wikiTitle": "Slow Loris",
+      "manualPopularity": 2
+    },
+    {
+      "id": "capuchin-monkey",
+      "name": "Capuchin Monkey",
+      "aliases": [
+        "capuchin"
+      ],
+      "wikiTitle": "Capuchin Monkey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "howler-monkey",
+      "name": "Howler Monkey",
+      "aliases": [],
+      "wikiTitle": "Howler Monkey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "marmoset",
+      "name": "Marmoset",
+      "aliases": [],
+      "wikiTitle": "Marmoset",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tamarin",
+      "name": "Tamarin",
+      "aliases": [
+        "golden lion tamarin"
+      ],
+      "wikiTitle": "Tamarin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "monkey",
+      "name": "Monkey",
+      "aliases": [],
+      "wikiTitle": "Monkey",
+      "manualPopularity": 4
+    },
+    {
+      "id": "human",
+      "name": "Human",
+      "aliases": [
+        "homo sapiens",
+        "person",
+        "people"
+      ],
+      "wikiTitle": "Human",
+      "manualPopularity": 4,
+      "redHerring": true
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "aliases": [
+        "bunny"
+      ],
+      "wikiTitle": "Rabbit",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hare",
+      "name": "Hare",
+      "aliases": [],
+      "wikiTitle": "Hare",
+      "manualPopularity": 3
+    },
+    {
+      "id": "squirrel",
+      "name": "Squirrel",
+      "aliases": [],
+      "wikiTitle": "Squirrel",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chipmunk",
+      "name": "Chipmunk",
+      "aliases": [],
+      "wikiTitle": "Chipmunk",
+      "manualPopularity": 3
+    },
+    {
+      "id": "beaver",
+      "name": "Beaver",
+      "aliases": [],
+      "wikiTitle": "Beaver",
+      "manualPopularity": 4
+    },
+    {
+      "id": "porcupine",
+      "name": "Porcupine",
+      "aliases": [],
+      "wikiTitle": "Porcupine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hedgehog",
+      "name": "Hedgehog",
+      "aliases": [],
+      "wikiTitle": "Hedgehog",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mole",
+      "name": "Mole",
+      "aliases": [],
+      "wikiTitle": "Mole (animal)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shrew",
+      "name": "Shrew",
+      "aliases": [],
+      "wikiTitle": "Shrew",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mouse",
+      "name": "Mouse",
+      "aliases": [],
+      "wikiTitle": "Mouse",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rat",
+      "name": "Rat",
+      "aliases": [],
+      "wikiTitle": "Rat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hamster",
+      "name": "Hamster",
+      "aliases": [],
+      "wikiTitle": "Hamster",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gerbil",
+      "name": "Gerbil",
+      "aliases": [],
+      "wikiTitle": "Gerbil",
+      "manualPopularity": 3
+    },
+    {
+      "id": "guinea-pig",
+      "name": "Guinea Pig",
+      "aliases": [
+        "cavy"
+      ],
+      "wikiTitle": "Guinea Pig",
+      "manualPopularity": 4
+    },
+    {
+      "id": "capybara",
+      "name": "Capybara",
+      "aliases": [],
+      "wikiTitle": "Capybara",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chinchilla",
+      "name": "Chinchilla",
+      "aliases": [],
+      "wikiTitle": "Chinchilla",
+      "manualPopularity": 2
+    },
+    {
+      "id": "prairie-dog",
+      "name": "Prairie Dog",
+      "aliases": [],
+      "wikiTitle": "Prairie Dog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "groundhog",
+      "name": "Groundhog",
+      "aliases": [
+        "woodchuck"
+      ],
+      "wikiTitle": "Groundhog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "marmot",
+      "name": "Marmot",
+      "aliases": [],
+      "wikiTitle": "Marmot",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemming",
+      "name": "Lemming",
+      "aliases": [],
+      "wikiTitle": "Lemming",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vole",
+      "name": "Vole",
+      "aliases": [],
+      "wikiTitle": "Vole",
+      "manualPopularity": 2
+    },
+    {
+      "id": "armadillo",
+      "name": "Armadillo",
+      "aliases": [],
+      "wikiTitle": "Armadillo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sloth",
+      "name": "Sloth",
+      "aliases": [],
+      "wikiTitle": "Sloth",
+      "manualPopularity": 4
+    },
+    {
+      "id": "anteater",
+      "name": "Anteater",
+      "aliases": [
+        "giant anteater"
+      ],
+      "wikiTitle": "Anteater",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pangolin",
+      "name": "Pangolin",
+      "aliases": [],
+      "wikiTitle": "Pangolin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "aardvark",
+      "name": "Aardvark",
+      "aliases": [],
+      "wikiTitle": "Aardvark",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "hyrax",
+      "name": "Hyrax",
+      "aliases": [
+        "rock hyrax"
+      ],
+      "wikiTitle": "Hyrax",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saiga",
+      "name": "Saiga",
+      "aliases": [
+        "saiga antelope"
+      ],
+      "wikiTitle": "Saiga antelope",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "aliases": [],
+      "wikiTitle": "Pika",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dormouse",
+      "name": "Dormouse",
+      "aliases": [],
+      "wikiTitle": "Dormouse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jerboa",
+      "name": "Jerboa",
+      "aliases": [],
+      "wikiTitle": "Jerboa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "naked-mole-rat",
+      "name": "Naked Mole-rat",
+      "aliases": [
+        "naked mole rat"
+      ],
+      "wikiTitle": "Naked Mole-rat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fossa",
+      "name": "Fossa",
+      "aliases": [],
+      "wikiTitle": "Fossa (animal)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "binturong",
+      "name": "Binturong",
+      "aliases": [
+        "bearcat"
+      ],
+      "wikiTitle": "Binturong",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kinkajou",
+      "name": "Kinkajou",
+      "aliases": [],
+      "wikiTitle": "Kinkajou",
+      "manualPopularity": 1
+    },
+    {
+      "id": "coati",
+      "name": "Coati",
+      "aliases": [
+        "coatimundi"
+      ],
+      "wikiTitle": "Coati",
+      "manualPopularity": 1
+    },
+    {
+      "id": "numbat",
+      "name": "Numbat",
+      "aliases": [],
+      "wikiTitle": "Numbat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "quoll",
+      "name": "Quoll",
+      "aliases": [],
+      "wikiTitle": "Quoll",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bandicoot",
+      "name": "Bandicoot",
+      "aliases": [],
+      "wikiTitle": "Bandicoot",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bilby",
+      "name": "Bilby",
+      "aliases": [],
+      "wikiTitle": "Bilby",
+      "manualPopularity": 1
+    },
+    {
+      "id": "solenodon",
+      "name": "Solenodon",
+      "aliases": [],
+      "wikiTitle": "Solenodon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dik-dik",
+      "name": "Dik-dik",
+      "aliases": [
+        "dik dik",
+        "dikdik"
+      ],
+      "wikiTitle": "Dik-dik",
+      "manualPopularity": 1
+    },
+    {
+      "id": "takin",
+      "name": "Takin",
+      "aliases": [],
+      "wikiTitle": "Takin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "markhor",
+      "name": "Markhor",
+      "aliases": [],
+      "wikiTitle": "Markhor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ibex",
+      "name": "Ibex",
+      "aliases": [],
+      "wikiTitle": "Ibex",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chamois",
+      "name": "Chamois",
+      "aliases": [],
+      "wikiTitle": "Chamois",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mouflon",
+      "name": "Mouflon",
+      "aliases": [],
+      "wikiTitle": "Mouflon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "muskox",
+      "name": "Muskox",
+      "aliases": [
+        "musk ox"
+      ],
+      "wikiTitle": "Muskox",
+      "manualPopularity": 2
+    },
+    {
+      "id": "star-nosed-mole",
+      "name": "Star-nosed Mole",
+      "aliases": [
+        "star nosed mole"
+      ],
+      "wikiTitle": "Star-nosed Mole",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "aliases": [],
+      "wikiTitle": "Dog",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cat",
+      "name": "Cat",
+      "aliases": [],
+      "wikiTitle": "Cat",
+      "manualPopularity": 5
+    }
+  ]
+}

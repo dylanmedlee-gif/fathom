@@ -1,0 +1,436 @@
+{
+  "id": "us-presidents",
+  "text": "Name a US president",
+  "category": "history",
+  "notes": "Anyone who has served as President of the United States.",
+  "answers": [
+    {
+      "id": "george-washington",
+      "name": "George Washington",
+      "aliases": [
+        "washington"
+      ],
+      "wikiTitle": "George Washington",
+      "manualPopularity": 5
+    },
+    {
+      "id": "john-adams",
+      "name": "John Adams",
+      "aliases": [
+        "adams"
+      ],
+      "wikiTitle": "John Adams",
+      "manualPopularity": 4
+    },
+    {
+      "id": "thomas-jefferson",
+      "name": "Thomas Jefferson",
+      "aliases": [
+        "jefferson"
+      ],
+      "wikiTitle": "Thomas Jefferson",
+      "manualPopularity": 5
+    },
+    {
+      "id": "james-madison",
+      "name": "James Madison",
+      "aliases": [
+        "madison"
+      ],
+      "wikiTitle": "James Madison",
+      "manualPopularity": 4
+    },
+    {
+      "id": "james-monroe",
+      "name": "James Monroe",
+      "aliases": [
+        "monroe"
+      ],
+      "wikiTitle": "James Monroe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "john-quincy-adams",
+      "name": "John Quincy Adams",
+      "aliases": [
+        "jqa"
+      ],
+      "wikiTitle": "John Quincy Adams",
+      "manualPopularity": 3
+    },
+    {
+      "id": "andrew-jackson",
+      "name": "Andrew Jackson",
+      "aliases": [
+        "jackson"
+      ],
+      "wikiTitle": "Andrew Jackson",
+      "manualPopularity": 4
+    },
+    {
+      "id": "martin-van-buren",
+      "name": "Martin Van Buren",
+      "aliases": [
+        "van buren"
+      ],
+      "wikiTitle": "Martin Van Buren",
+      "manualPopularity": 2
+    },
+    {
+      "id": "william-henry-harrison",
+      "name": "William Henry Harrison",
+      "aliases": [
+        "harrison"
+      ],
+      "wikiTitle": "William Henry Harrison",
+      "manualPopularity": 2
+    },
+    {
+      "id": "john-tyler",
+      "name": "John Tyler",
+      "aliases": [
+        "tyler"
+      ],
+      "wikiTitle": "John Tyler",
+      "manualPopularity": 2
+    },
+    {
+      "id": "james-k-polk",
+      "name": "James K. Polk",
+      "aliases": [
+        "polk",
+        "james polk"
+      ],
+      "wikiTitle": "James K. Polk",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zachary-taylor",
+      "name": "Zachary Taylor",
+      "aliases": [
+        "taylor"
+      ],
+      "wikiTitle": "Zachary Taylor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "millard-fillmore",
+      "name": "Millard Fillmore",
+      "aliases": [
+        "fillmore"
+      ],
+      "wikiTitle": "Millard Fillmore",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "franklin-pierce",
+      "name": "Franklin Pierce",
+      "aliases": [
+        "pierce"
+      ],
+      "wikiTitle": "Franklin Pierce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "james-buchanan",
+      "name": "James Buchanan",
+      "aliases": [
+        "buchanan"
+      ],
+      "wikiTitle": "James Buchanan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "abraham-lincoln",
+      "name": "Abraham Lincoln",
+      "aliases": [
+        "lincoln",
+        "abe lincoln",
+        "honest abe"
+      ],
+      "wikiTitle": "Abraham Lincoln",
+      "manualPopularity": 5
+    },
+    {
+      "id": "andrew-johnson",
+      "name": "Andrew Johnson",
+      "aliases": [],
+      "wikiTitle": "Andrew Johnson",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ulysses-s-grant",
+      "name": "Ulysses S. Grant",
+      "aliases": [
+        "grant",
+        "ulysses grant"
+      ],
+      "wikiTitle": "Ulysses S. Grant",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rutherford-b-hayes",
+      "name": "Rutherford B. Hayes",
+      "aliases": [
+        "hayes",
+        "rutherford hayes"
+      ],
+      "wikiTitle": "Rutherford B. Hayes",
+      "manualPopularity": 2
+    },
+    {
+      "id": "james-a-garfield",
+      "name": "James A. Garfield",
+      "aliases": [
+        "garfield",
+        "james garfield"
+      ],
+      "wikiTitle": "James A. Garfield",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chester-a-arthur",
+      "name": "Chester A. Arthur",
+      "aliases": [
+        "arthur",
+        "chester arthur"
+      ],
+      "wikiTitle": "Chester A. Arthur",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "grover-cleveland",
+      "name": "Grover Cleveland",
+      "aliases": [
+        "cleveland"
+      ],
+      "wikiTitle": "Grover Cleveland",
+      "manualPopularity": 2
+    },
+    {
+      "id": "benjamin-harrison",
+      "name": "Benjamin Harrison",
+      "aliases": [],
+      "wikiTitle": "Benjamin Harrison",
+      "manualPopularity": 2
+    },
+    {
+      "id": "william-mckinley",
+      "name": "William McKinley",
+      "aliases": [
+        "mckinley"
+      ],
+      "wikiTitle": "William McKinley",
+      "manualPopularity": 3
+    },
+    {
+      "id": "theodore-roosevelt",
+      "name": "Theodore Roosevelt",
+      "aliases": [
+        "teddy roosevelt",
+        "teddy",
+        "tr"
+      ],
+      "wikiTitle": "Theodore Roosevelt",
+      "manualPopularity": 5
+    },
+    {
+      "id": "william-howard-taft",
+      "name": "William Howard Taft",
+      "aliases": [
+        "taft"
+      ],
+      "wikiTitle": "William Howard Taft",
+      "manualPopularity": 3
+    },
+    {
+      "id": "woodrow-wilson",
+      "name": "Woodrow Wilson",
+      "aliases": [
+        "wilson"
+      ],
+      "wikiTitle": "Woodrow Wilson",
+      "manualPopularity": 4
+    },
+    {
+      "id": "warren-g-harding",
+      "name": "Warren G. Harding",
+      "aliases": [
+        "harding",
+        "warren harding"
+      ],
+      "wikiTitle": "Warren G. Harding",
+      "manualPopularity": 2
+    },
+    {
+      "id": "calvin-coolidge",
+      "name": "Calvin Coolidge",
+      "aliases": [
+        "coolidge"
+      ],
+      "wikiTitle": "Calvin Coolidge",
+      "manualPopularity": 3
+    },
+    {
+      "id": "herbert-hoover",
+      "name": "Herbert Hoover",
+      "aliases": [
+        "hoover"
+      ],
+      "wikiTitle": "Herbert Hoover",
+      "manualPopularity": 3
+    },
+    {
+      "id": "franklin-d-roosevelt",
+      "name": "Franklin D. Roosevelt",
+      "aliases": [
+        "fdr",
+        "roosevelt",
+        "franklin roosevelt"
+      ],
+      "wikiTitle": "Franklin D. Roosevelt",
+      "manualPopularity": 5
+    },
+    {
+      "id": "harry-s-truman",
+      "name": "Harry S. Truman",
+      "aliases": [
+        "truman",
+        "harry truman"
+      ],
+      "wikiTitle": "Harry S. Truman",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dwight-d-eisenhower",
+      "name": "Dwight D. Eisenhower",
+      "aliases": [
+        "eisenhower",
+        "ike",
+        "dwight eisenhower"
+      ],
+      "wikiTitle": "Dwight D. Eisenhower",
+      "manualPopularity": 4
+    },
+    {
+      "id": "john-f-kennedy",
+      "name": "John F. Kennedy",
+      "aliases": [
+        "jfk",
+        "kennedy",
+        "john kennedy"
+      ],
+      "wikiTitle": "John F. Kennedy",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lyndon-b-johnson",
+      "name": "Lyndon B. Johnson",
+      "aliases": [
+        "lbj",
+        "johnson",
+        "lyndon johnson"
+      ],
+      "wikiTitle": "Lyndon B. Johnson",
+      "manualPopularity": 4
+    },
+    {
+      "id": "richard-nixon",
+      "name": "Richard Nixon",
+      "aliases": [
+        "nixon"
+      ],
+      "wikiTitle": "Richard Nixon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "gerald-ford",
+      "name": "Gerald Ford",
+      "aliases": [
+        "ford"
+      ],
+      "wikiTitle": "Gerald Ford",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jimmy-carter",
+      "name": "Jimmy Carter",
+      "aliases": [
+        "carter"
+      ],
+      "wikiTitle": "Jimmy Carter",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ronald-reagan",
+      "name": "Ronald Reagan",
+      "aliases": [
+        "reagan"
+      ],
+      "wikiTitle": "Ronald Reagan",
+      "manualPopularity": 5
+    },
+    {
+      "id": "george-h-w-bush",
+      "name": "George H. W. Bush",
+      "aliases": [
+        "george hw bush",
+        "bush senior",
+        "bush sr",
+        "george bush senior"
+      ],
+      "wikiTitle": "George H. W. Bush",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bill-clinton",
+      "name": "Bill Clinton",
+      "aliases": [
+        "clinton"
+      ],
+      "wikiTitle": "Bill Clinton",
+      "manualPopularity": 5
+    },
+    {
+      "id": "george-w-bush",
+      "name": "George W. Bush",
+      "aliases": [
+        "bush",
+        "w bush",
+        "dubya",
+        "george bush"
+      ],
+      "wikiTitle": "George W. Bush",
+      "manualPopularity": 5
+    },
+    {
+      "id": "barack-obama",
+      "name": "Barack Obama",
+      "aliases": [
+        "obama"
+      ],
+      "wikiTitle": "Barack Obama",
+      "manualPopularity": 5
+    },
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "aliases": [
+        "trump"
+      ],
+      "wikiTitle": "Donald Trump",
+      "manualPopularity": 5
+    },
+    {
+      "id": "joe-biden",
+      "name": "Joe Biden",
+      "aliases": [
+        "biden"
+      ],
+      "wikiTitle": "Joe Biden",
+      "manualPopularity": 5
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "id": "vegetables",
+  "text": "Name a vegetable",
+  "category": "food",
+  "notes": "Culinary vegetables (including fungi like mushrooms).",
+  "answers": [
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "aliases": [],
+      "wikiTitle": "Carrot",
+      "manualPopularity": 5
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "aliases": [],
+      "wikiTitle": "Potato",
+      "manualPopularity": 5
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "aliases": [],
+      "wikiTitle": "Onion",
+      "manualPopularity": 5
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "aliases": [],
+      "wikiTitle": "Garlic",
+      "manualPopularity": 5
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "aliases": [],
+      "wikiTitle": "Broccoli",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "aliases": [],
+      "wikiTitle": "Cauliflower",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "aliases": [],
+      "wikiTitle": "Cabbage",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "aliases": [],
+      "wikiTitle": "Lettuce",
+      "manualPopularity": 5
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "aliases": [],
+      "wikiTitle": "Spinach",
+      "manualPopularity": 5
+    },
+    {
+      "id": "kale",
+      "name": "Kale",
+      "aliases": [],
+      "wikiTitle": "Kale",
+      "manualPopularity": 4
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "aliases": [],
+      "wikiTitle": "Celery",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "aliases": [],
+      "wikiTitle": "Cucumber",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "aliases": [],
+      "wikiTitle": "Tomato",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bell-pepper",
+      "name": "Bell Pepper",
+      "aliases": [
+        "pepper",
+        "capsicum",
+        "sweet pepper"
+      ],
+      "wikiTitle": "Bell Pepper",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chili-pepper",
+      "name": "Chili Pepper",
+      "aliases": [
+        "chilli",
+        "chili",
+        "chile",
+        "chilli pepper"
+      ],
+      "wikiTitle": "Chili Pepper",
+      "manualPopularity": 4
+    },
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "aliases": [
+        "aubergine",
+        "brinjal"
+      ],
+      "wikiTitle": "Eggplant",
+      "manualPopularity": 4
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "aliases": [
+        "courgette"
+      ],
+      "wikiTitle": "Zucchini",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "aliases": [],
+      "wikiTitle": "Pumpkin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "butternut-squash",
+      "name": "Butternut Squash",
+      "aliases": [
+        "squash"
+      ],
+      "wikiTitle": "Butternut Squash",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sweet-potato",
+      "name": "Sweet Potato",
+      "aliases": [],
+      "wikiTitle": "Sweet Potato",
+      "manualPopularity": 5
+    },
+    {
+      "id": "yam",
+      "name": "Yam",
+      "aliases": [],
+      "wikiTitle": "Yam (vegetable)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "beetroot",
+      "name": "Beetroot",
+      "aliases": [
+        "beet"
+      ],
+      "wikiTitle": "Beetroot",
+      "manualPopularity": 4
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "aliases": [],
+      "wikiTitle": "Radish",
+      "manualPopularity": 4
+    },
+    {
+      "id": "turnip",
+      "name": "Turnip",
+      "aliases": [],
+      "wikiTitle": "Turnip",
+      "manualPopularity": 3
+    },
+    {
+      "id": "parsnip",
+      "name": "Parsnip",
+      "aliases": [],
+      "wikiTitle": "Parsnip",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rutabaga",
+      "name": "Rutabaga",
+      "aliases": [
+        "swede"
+      ],
+      "wikiTitle": "Rutabaga",
+      "manualPopularity": 2
+    },
+    {
+      "id": "leek",
+      "name": "Leek",
+      "aliases": [],
+      "wikiTitle": "Leek",
+      "manualPopularity": 4
+    },
+    {
+      "id": "shallot",
+      "name": "Shallot",
+      "aliases": [],
+      "wikiTitle": "Shallot",
+      "manualPopularity": 3
+    },
+    {
+      "id": "spring-onion",
+      "name": "Spring Onion",
+      "aliases": [
+        "scallion",
+        "green onion"
+      ],
+      "wikiTitle": "Spring Onion",
+      "manualPopularity": 3
+    },
+    {
+      "id": "asparagus",
+      "name": "Asparagus",
+      "aliases": [],
+      "wikiTitle": "Asparagus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "artichoke",
+      "name": "Artichoke",
+      "aliases": [
+        "globe artichoke"
+      ],
+      "wikiTitle": "Artichoke",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jerusalem-artichoke",
+      "name": "Jerusalem Artichoke",
+      "aliases": [
+        "sunchoke"
+      ],
+      "wikiTitle": "Jerusalem Artichoke",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brussels-sprout",
+      "name": "Brussels Sprout",
+      "aliases": [
+        "brussel sprout",
+        "sprout"
+      ],
+      "wikiTitle": "Brussels Sprout",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pea",
+      "name": "Pea",
+      "aliases": [
+        "garden pea"
+      ],
+      "wikiTitle": "Pea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "green-bean",
+      "name": "Green Bean",
+      "aliases": [
+        "string bean",
+        "french bean"
+      ],
+      "wikiTitle": "Green Bean",
+      "manualPopularity": 4
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "aliases": [
+        "sweetcorn",
+        "sweet corn",
+        "maize"
+      ],
+      "wikiTitle": "Maize",
+      "manualPopularity": 5
+    },
+    {
+      "id": "okra",
+      "name": "Okra",
+      "aliases": [
+        "ladies fingers",
+        "lady's finger"
+      ],
+      "wikiTitle": "Okra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "aliases": [],
+      "wikiTitle": "Mushroom",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bok-choy",
+      "name": "Bok Choy",
+      "aliases": [
+        "pak choi",
+        "pak choy"
+      ],
+      "wikiTitle": "Bok Choy",
+      "manualPopularity": 3
+    },
+    {
+      "id": "napa-cabbage",
+      "name": "Napa Cabbage",
+      "aliases": [
+        "chinese cabbage",
+        "chinese leaf"
+      ],
+      "wikiTitle": "Napa Cabbage",
+      "manualPopularity": 2
+    },
+    {
+      "id": "watercress",
+      "name": "Watercress",
+      "aliases": [
+        "cress"
+      ],
+      "wikiTitle": "Watercress",
+      "manualPopularity": 3
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula",
+      "aliases": [
+        "rocket",
+        "rucola"
+      ],
+      "wikiTitle": "Eruca vesicaria",
+      "manualPopularity": 3
+    },
+    {
+      "id": "endive",
+      "name": "Endive",
+      "aliases": [],
+      "wikiTitle": "Endive",
+      "manualPopularity": 2
+    },
+    {
+      "id": "radicchio",
+      "name": "Radicchio",
+      "aliases": [],
+      "wikiTitle": "Radicchio",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fennel",
+      "name": "Fennel",
+      "aliases": [],
+      "wikiTitle": "Fennel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi",
+      "aliases": [],
+      "wikiTitle": "Kohlrabi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "celeriac",
+      "name": "Celeriac",
+      "aliases": [
+        "celery root"
+      ],
+      "wikiTitle": "Celeriac",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rhubarb",
+      "name": "Rhubarb",
+      "aliases": [],
+      "wikiTitle": "Rhubarb",
+      "manualPopularity": 3
+    },
+    {
+      "id": "horseradish",
+      "name": "Horseradish",
+      "aliases": [],
+      "wikiTitle": "Horseradish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "taro",
+      "name": "Taro",
+      "aliases": [],
+      "wikiTitle": "Taro",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cassava",
+      "name": "Cassava",
+      "aliases": [
+        "yuca",
+        "manioc"
+      ],
+      "wikiTitle": "Cassava",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jicama",
+      "name": "Jicama",
+      "aliases": [],
+      "wikiTitle": "Jicama",
+      "manualPopularity": 1
+    },
+    {
+      "id": "daikon",
+      "name": "Daikon",
+      "aliases": [
+        "mooli",
+        "white radish"
+      ],
+      "wikiTitle": "Daikon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lotus-root",
+      "name": "Lotus Root",
+      "aliases": [
+        "lotus"
+      ],
+      "wikiTitle": "Nelumbo nucifera",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bamboo-shoot",
+      "name": "Bamboo Shoot",
+      "aliases": [
+        "bamboo shoots"
+      ],
+      "wikiTitle": "Bamboo Shoot",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bean-sprout",
+      "name": "Bean Sprout",
+      "aliases": [
+        "beansprout",
+        "beansprouts"
+      ],
+      "wikiTitle": "Bean Sprout",
+      "manualPopularity": 2
+    },
+    {
+      "id": "swiss-chard",
+      "name": "Swiss Chard",
+      "aliases": [
+        "chard",
+        "silverbeet"
+      ],
+      "wikiTitle": "Swiss Chard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "collard-greens",
+      "name": "Collard Greens",
+      "aliases": [
+        "collards",
+        "collard"
+      ],
+      "wikiTitle": "Collard Greens",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mustard-greens",
+      "name": "Mustard Greens",
+      "aliases": [],
+      "wikiTitle": "Mustard Greens",
+      "manualPopularity": 1
+    },
+    {
+      "id": "romanesco",
+      "name": "Romanesco",
+      "aliases": [
+        "romanesco broccoli"
+      ],
+      "wikiTitle": "Romanesco broccoli",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "salsify",
+      "name": "Salsify",
+      "aliases": [],
+      "wikiTitle": "Salsify",
+      "manualPopularity": 1
+    },
+    {
+      "id": "samphire",
+      "name": "Samphire",
+      "aliases": [
+        "sea asparagus"
+      ],
+      "wikiTitle": "Samphire",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sorrel",
+      "name": "Sorrel",
+      "aliases": [],
+      "wikiTitle": "Sorrel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "edamame",
+      "name": "Edamame",
+      "aliases": [],
+      "wikiTitle": "Edamame",
+      "manualPopularity": 3
+    },
+    {
+      "id": "snow-pea",
+      "name": "Snow Pea",
+      "aliases": [
+        "mangetout",
+        "mange tout"
+      ],
+      "wikiTitle": "Snow Pea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "broad-bean",
+      "name": "Broad Bean",
+      "aliases": [
+        "fava bean",
+        "fava"
+      ],
+      "wikiTitle": "Broad Bean",
+      "manualPopularity": 2
+    },
+    {
+      "id": "water-chestnut",
+      "name": "Water Chestnut",
+      "aliases": [],
+      "wikiTitle": "Eleocharis dulcis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "courgette-flower",
+      "name": "Courgette Flower",
+      "aliases": [
+        "squash blossom",
+        "zucchini flower"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cardoon",
+      "name": "Cardoon",
+      "aliases": [],
+      "wikiTitle": "Cardoon",
+      "manualPopularity": 1
+    }
+  ]
+}

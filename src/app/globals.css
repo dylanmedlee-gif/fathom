@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Press Start 2P", ui-monospace, monospace;
+  --color-pearl: #eef6f4;
+  --color-cyan: #3be8d0;
+  --color-coral: #ff7a59;
+  --color-muted: #7fa3a8;
+  --color-deep: #021219;
+  --color-abyss-bg: #000307;
+  --color-sea: #06303a;
+}
+
+:root {
+  --tier-surface: #9fd8ff;
+  --tier-red_herring: #ff5d73;
+  --tier-shoal: #5fd38d;
+  --tier-reef: #ffb347;
+  --tier-abyss: #b48cff;
+  --tier-pearl: #fff4c2;
+  --tier-miss: #7fa3a8;
+  color-scheme: dark;
+}
+
+html[data-colorblind="true"] {
+  --tier-surface: #0072b2;
+  --tier-red_herring: #d55e00;
+  --tier-shoal: #009e73;
+  --tier-reef: #e69f00;
+  --tier-abyss: #cc79a7;
+  --tier-pearl: #f0e442;
+}
+
+html,
+body {
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+html {
+  background: #000307;
+}
+
+body::before {
+  /* fixed backdrop layer: works where background-attachment: fixed doesn't (iOS Safari) */
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -20;
+  background: linear-gradient(180deg, #06303a 0%, #021219 55%, #000307 100%);
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  color: var(--color-pearl);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-cyan);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  border: 2px solid rgb(59 232 208 / 0.45);
+  background: rgb(2 18 25 / 0.7);
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  color: var(--color-pearl);
+  transition:
+    background 120ms ease,
+    border-color 120ms ease,
+    transform 120ms ease;
+}
+.btn:hover {
+  background: rgb(59 232 208 / 0.12);
+  border-color: var(--color-cyan);
+}
+.btn:active {
+  transform: translateY(1px);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--color-cyan);
+  color: #021219;
+  border-color: var(--color-cyan);
+}
+.btn-primary:hover {
+  background: #6ff0de;
+}
+.btn-danger {
+  border-color: rgb(255 122 89 / 0.6);
+}
+.btn-danger:hover {
+  background: rgb(255 122 89 / 0.15);
+  border-color: var(--color-coral);
+}
+
+.panel {
+  background: rgb(2 18 25 / 0.72);
+  border: 1px solid rgb(127 163 168 / 0.25);
+  border-radius: 0.9rem;
+  backdrop-filter: blur(4px);
+}
+
+.tier-pearl-glow {
+  box-shadow:
+    0 0 12px rgb(255 244 194 / 0.6),
+    0 0 28px rgb(255 244 194 / 0.25);
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6%);
+  }
+}
+.animate-bob {
+  animation: bob 2.8s ease-in-out infinite;
+}
+
+@keyframes shake {
+  10%,
+  90% {
+    transform: translateX(-2px);
+  }
+  20%,
+  80% {
+    transform: translateX(4px);
+  }
+  30%,
+  50%,
+  70% {
+    transform: translateX(-6px);
+  }
+  40%,
+  60% {
+    transform: translateX(6px);
+  }
+}
+.animate-shake {
+  animation: shake 0.45s both;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(0, -10vh, 0);
+  }
+  to {
+    transform: translate3d(2vw, 110vh, 0);
+  }
+}
+.snow-dot {
+  position: absolute;
+  top: 0;
+  border-radius: 9999px;
+  background: rgb(238 246 244 / 0.35);
+  animation-name: drift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-rise {
+  animation: rise-in 0.35s ease-out both;
+}
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}

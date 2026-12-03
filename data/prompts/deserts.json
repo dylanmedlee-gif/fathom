@@ -1,0 +1,514 @@
+{
+  "id": "deserts",
+  "text": "Name a desert",
+  "category": "geography",
+  "notes": "Hot or cold deserts, including polar deserts.",
+  "answers": [
+    {
+      "id": "sahara",
+      "name": "Sahara",
+      "aliases": [
+        "sahara desert"
+      ],
+      "wikiTitle": "Sahara",
+      "manualPopularity": 5
+    },
+    {
+      "id": "gobi",
+      "name": "Gobi",
+      "aliases": [
+        "gobi desert"
+      ],
+      "wikiTitle": "Gobi Desert",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kalahari",
+      "name": "Kalahari",
+      "aliases": [
+        "kalahari desert"
+      ],
+      "wikiTitle": "Kalahari Desert",
+      "manualPopularity": 4
+    },
+    {
+      "id": "namib",
+      "name": "Namib",
+      "aliases": [
+        "namib desert"
+      ],
+      "wikiTitle": "Namib",
+      "manualPopularity": 3
+    },
+    {
+      "id": "atacama",
+      "name": "Atacama",
+      "aliases": [
+        "atacama desert"
+      ],
+      "wikiTitle": "Atacama Desert",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mojave",
+      "name": "Mojave",
+      "aliases": [
+        "mohave",
+        "mojave desert",
+        "mohave desert"
+      ],
+      "wikiTitle": "Mojave Desert",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sonoran",
+      "name": "Sonoran",
+      "aliases": [
+        "sonoran desert"
+      ],
+      "wikiTitle": "Sonoran Desert",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chihuahuan",
+      "name": "Chihuahuan",
+      "aliases": [
+        "chihuahuan desert"
+      ],
+      "wikiTitle": "Chihuahuan Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-basin",
+      "name": "Great Basin",
+      "aliases": [
+        "great basin desert"
+      ],
+      "wikiTitle": "Great Basin Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-victoria",
+      "name": "Great Victoria",
+      "aliases": [
+        "great victoria desert"
+      ],
+      "wikiTitle": "Great Victoria Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-sandy",
+      "name": "Great Sandy",
+      "aliases": [
+        "great sandy desert"
+      ],
+      "wikiTitle": "Great Sandy Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gibson",
+      "name": "Gibson",
+      "aliases": [
+        "gibson desert"
+      ],
+      "wikiTitle": "Gibson Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "simpson",
+      "name": "Simpson",
+      "aliases": [
+        "simpson desert"
+      ],
+      "wikiTitle": "Simpson Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tanami",
+      "name": "Tanami",
+      "aliases": [
+        "tanami desert"
+      ],
+      "wikiTitle": "Tanami Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arabian",
+      "name": "Arabian",
+      "aliases": [
+        "arabian desert"
+      ],
+      "wikiTitle": "Arabian Desert",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rub-al-khali",
+      "name": "Rub' al Khali",
+      "aliases": [
+        "empty quarter",
+        "rub al khali",
+        "rub' al khali desert",
+        "empty quarter desert",
+        "rub al khali desert"
+      ],
+      "wikiTitle": "Rub' al Khali",
+      "manualPopularity": 3
+    },
+    {
+      "id": "syrian",
+      "name": "Syrian",
+      "aliases": [
+        "syrian desert"
+      ],
+      "wikiTitle": "Syrian Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "negev",
+      "name": "Negev",
+      "aliases": [
+        "negev desert"
+      ],
+      "wikiTitle": "Negev",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sinai",
+      "name": "Sinai",
+      "aliases": [
+        "sinai desert"
+      ],
+      "wikiTitle": "Sinai Peninsula",
+      "manualPopularity": 2
+    },
+    {
+      "id": "thar",
+      "name": "Thar",
+      "aliases": [
+        "great indian desert",
+        "thar desert"
+      ],
+      "wikiTitle": "Thar Desert",
+      "manualPopularity": 3
+    },
+    {
+      "id": "taklamakan",
+      "name": "Taklamakan",
+      "aliases": [
+        "taklimakan",
+        "taklamakan desert",
+        "taklimakan desert"
+      ],
+      "wikiTitle": "Taklamakan Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "karakum",
+      "name": "Karakum",
+      "aliases": [
+        "kara kum",
+        "garagum",
+        "karakum desert",
+        "kara kum desert",
+        "garagum desert"
+      ],
+      "wikiTitle": "Karakum Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kyzylkum",
+      "name": "Kyzylkum",
+      "aliases": [
+        "kyzyl kum",
+        "qizilqum",
+        "kyzylkum desert",
+        "kyzyl kum desert",
+        "qizilqum desert"
+      ],
+      "wikiTitle": "Kyzylkum Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dasht-e-kavir",
+      "name": "Dasht-e Kavir",
+      "aliases": [
+        "dasht e kavir",
+        "great salt desert",
+        "dasht-e kavir desert",
+        "dasht e kavir desert"
+      ],
+      "wikiTitle": "Dasht-e Kavir",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dasht-e-lut",
+      "name": "Dasht-e Lut",
+      "aliases": [
+        "dasht e lut",
+        "lut",
+        "dasht-e lut desert",
+        "dasht e lut desert",
+        "lut desert"
+      ],
+      "wikiTitle": "Dasht-e Lut",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "libyan",
+      "name": "Libyan",
+      "aliases": [
+        "libyan desert"
+      ],
+      "wikiTitle": "Libyan Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "western-desert",
+      "name": "Western Desert",
+      "aliases": [
+        "western desert of egypt"
+      ],
+      "wikiTitle": "Western Desert (Egypt)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "eastern-desert",
+      "name": "Eastern Desert",
+      "aliases": [
+        "eastern desert of egypt"
+      ],
+      "wikiTitle": "Eastern Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nubian",
+      "name": "Nubian",
+      "aliases": [
+        "nubian desert"
+      ],
+      "wikiTitle": "Nubian Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "danakil",
+      "name": "Danakil",
+      "aliases": [
+        "danakil desert"
+      ],
+      "wikiTitle": "Danakil Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ogaden",
+      "name": "Ogaden",
+      "aliases": [
+        "ogaden desert"
+      ],
+      "wikiTitle": "Ogaden",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tenere",
+      "name": "Ténéré",
+      "aliases": [
+        "tenere",
+        "ténéré desert",
+        "tenere desert"
+      ],
+      "wikiTitle": "Ténéré",
+      "manualPopularity": 1
+    },
+    {
+      "id": "patagonian",
+      "name": "Patagonian",
+      "aliases": [
+        "patagonia",
+        "patagonian desert",
+        "patagonia desert"
+      ],
+      "wikiTitle": "Patagonian Desert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "monte",
+      "name": "Monte",
+      "aliases": [
+        "monte desert"
+      ],
+      "wikiTitle": "Monte Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sechura",
+      "name": "Sechura",
+      "aliases": [
+        "sechura desert"
+      ],
+      "wikiTitle": "Sechura Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "painted",
+      "name": "Painted",
+      "aliases": [
+        "painted desert"
+      ],
+      "wikiTitle": "Painted Desert (Arizona)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "black-rock",
+      "name": "Black Rock",
+      "aliases": [
+        "black rock desert"
+      ],
+      "wikiTitle": "Black Rock Desert",
+      "manualPopularity": 3
+    },
+    {
+      "id": "death-valley",
+      "name": "Death Valley",
+      "aliases": [
+        "death valley desert"
+      ],
+      "wikiTitle": "Death Valley",
+      "manualPopularity": 4
+    },
+    {
+      "id": "colorado",
+      "name": "Colorado",
+      "aliases": [
+        "colorado desert"
+      ],
+      "wikiTitle": "Colorado Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "antarctic",
+      "name": "Antarctic",
+      "aliases": [
+        "antarctica",
+        "antarctic polar desert",
+        "antarctic desert",
+        "antarctica desert"
+      ],
+      "wikiTitle": "Antarctic Desert",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "arctic",
+      "name": "Arctic",
+      "aliases": [
+        "arctic polar desert",
+        "arctic desert"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "wadi-rum",
+      "name": "Wadi Rum",
+      "aliases": [
+        "wadi rum desert"
+      ],
+      "wikiTitle": "Wadi Rum",
+      "manualPopularity": 2
+    },
+    {
+      "id": "accona",
+      "name": "Accona",
+      "aliases": [
+        "accona desert"
+      ],
+      "wikiTitle": "Accona Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "strzelecki",
+      "name": "Strzelecki",
+      "aliases": [
+        "strzelecki desert"
+      ],
+      "wikiTitle": "Strzelecki Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "little-sandy",
+      "name": "Little Sandy",
+      "aliases": [
+        "little sandy desert"
+      ],
+      "wikiTitle": "Little Sandy Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tabernas",
+      "name": "Tabernas",
+      "aliases": [
+        "tabernas desert"
+      ],
+      "wikiTitle": "Tabernas Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bardenas-reales",
+      "name": "Bardenas Reales",
+      "aliases": [
+        "bardenas",
+        "bardenas reales desert",
+        "bardenas desert"
+      ],
+      "wikiTitle": "Bardenas Reales",
+      "manualPopularity": 1
+    },
+    {
+      "id": "white-desert",
+      "name": "White Desert",
+      "aliases": [
+        "sahara el beyda",
+        "sahara el beyda desert"
+      ],
+      "wikiTitle": "White Desert National Park",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dzungarian",
+      "name": "Dzungarian",
+      "aliases": [
+        "junggar",
+        "dzungarian desert",
+        "junggar desert"
+      ],
+      "wikiTitle": "Dzungarian Basin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ordos",
+      "name": "Ordos",
+      "aliases": [
+        "ordos desert"
+      ],
+      "wikiTitle": "Ordos Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "badain-jaran",
+      "name": "Badain Jaran",
+      "aliases": [
+        "badain jaran desert"
+      ],
+      "wikiTitle": "Badain Jaran Desert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "registan",
+      "name": "Registan",
+      "aliases": [
+        "registan desert"
+      ],
+      "wikiTitle": "Registan Desert",
+      "manualPopularity": 1
+    }
+  ]
+}

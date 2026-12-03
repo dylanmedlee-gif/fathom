@@ -1,0 +1,594 @@
+{
+  "id": "olympic-sports",
+  "text": "Name an Olympic sport",
+  "category": "sports",
+  "notes": "A sport or discipline that has been on the Summer or Winter Olympic programme (1896–2026).",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "athletics",
+      "name": "Athletics",
+      "aliases": [
+        "track and field",
+        "track"
+      ],
+      "wikiTitle": "Athletics",
+      "manualPopularity": 5
+    },
+    {
+      "id": "swimming",
+      "name": "Swimming",
+      "aliases": [],
+      "wikiTitle": "Swimming",
+      "manualPopularity": 5
+    },
+    {
+      "id": "gymnastics",
+      "name": "Gymnastics",
+      "aliases": [],
+      "wikiTitle": "Gymnastics",
+      "manualPopularity": 5
+    },
+    {
+      "id": "diving",
+      "name": "Diving",
+      "aliases": [],
+      "wikiTitle": "Diving",
+      "manualPopularity": 4
+    },
+    {
+      "id": "water-polo",
+      "name": "Water Polo",
+      "aliases": [],
+      "wikiTitle": "Water Polo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "artistic-swimming",
+      "name": "Artistic Swimming",
+      "aliases": [
+        "synchronized swimming",
+        "synchronised swimming",
+        "synchro"
+      ],
+      "wikiTitle": "Artistic Swimming",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rowing",
+      "name": "Rowing",
+      "aliases": [],
+      "wikiTitle": "Rowing",
+      "manualPopularity": 4
+    },
+    {
+      "id": "canoeing",
+      "name": "Canoeing",
+      "aliases": [
+        "kayaking",
+        "canoe",
+        "kayak"
+      ],
+      "wikiTitle": "Canoeing at the Summer Olympics",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sailing",
+      "name": "Sailing",
+      "aliases": [],
+      "wikiTitle": "Sailing",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cycling",
+      "name": "Cycling",
+      "aliases": [],
+      "wikiTitle": "Cycling",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bmx",
+      "name": "BMX",
+      "aliases": [
+        "bmx racing"
+      ],
+      "wikiTitle": "BMX",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mountain-biking",
+      "name": "Mountain Biking",
+      "aliases": [
+        "mountain bike"
+      ],
+      "wikiTitle": "Mountain Biking",
+      "manualPopularity": 2
+    },
+    {
+      "id": "equestrian",
+      "name": "Equestrian",
+      "aliases": [
+        "dressage",
+        "show jumping",
+        "eventing",
+        "horse riding"
+      ],
+      "wikiTitle": "Equestrian",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fencing",
+      "name": "Fencing",
+      "aliases": [],
+      "wikiTitle": "Fencing",
+      "manualPopularity": 4
+    },
+    {
+      "id": "archery",
+      "name": "Archery",
+      "aliases": [],
+      "wikiTitle": "Archery",
+      "manualPopularity": 4
+    },
+    {
+      "id": "shooting",
+      "name": "Shooting",
+      "aliases": [
+        "sport shooting"
+      ],
+      "wikiTitle": "Shooting",
+      "manualPopularity": 3
+    },
+    {
+      "id": "boxing",
+      "name": "Boxing",
+      "aliases": [],
+      "wikiTitle": "Boxing",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wrestling",
+      "name": "Wrestling",
+      "aliases": [],
+      "wikiTitle": "Wrestling",
+      "manualPopularity": 4
+    },
+    {
+      "id": "judo",
+      "name": "Judo",
+      "aliases": [],
+      "wikiTitle": "Judo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "taekwondo",
+      "name": "Taekwondo",
+      "aliases": [
+        "tae kwon do"
+      ],
+      "wikiTitle": "Taekwondo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "karate",
+      "name": "Karate",
+      "aliases": [],
+      "wikiTitle": "Karate",
+      "manualPopularity": 3
+    },
+    {
+      "id": "weightlifting",
+      "name": "Weightlifting",
+      "aliases": [],
+      "wikiTitle": "Weightlifting",
+      "manualPopularity": 4
+    },
+    {
+      "id": "modern-pentathlon",
+      "name": "Modern Pentathlon",
+      "aliases": [
+        "pentathlon"
+      ],
+      "wikiTitle": "Modern Pentathlon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "triathlon",
+      "name": "Triathlon",
+      "aliases": [],
+      "wikiTitle": "Triathlon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "aliases": [],
+      "wikiTitle": "Basketball",
+      "manualPopularity": 5
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "aliases": [
+        "soccer"
+      ],
+      "wikiTitle": "Association football",
+      "manualPopularity": 5
+    },
+    {
+      "id": "volleyball",
+      "name": "Volleyball",
+      "aliases": [],
+      "wikiTitle": "Volleyball",
+      "manualPopularity": 5
+    },
+    {
+      "id": "beach-volleyball",
+      "name": "Beach Volleyball",
+      "aliases": [],
+      "wikiTitle": "Beach Volleyball",
+      "manualPopularity": 4
+    },
+    {
+      "id": "handball",
+      "name": "Handball",
+      "aliases": [],
+      "wikiTitle": "Handball",
+      "manualPopularity": 3
+    },
+    {
+      "id": "field-hockey",
+      "name": "Field Hockey",
+      "aliases": [
+        "hockey"
+      ],
+      "wikiTitle": "Field Hockey",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rugby-sevens",
+      "name": "Rugby Sevens",
+      "aliases": [
+        "rugby",
+        "rugby union",
+        "rugby 7s"
+      ],
+      "wikiTitle": "Rugby Sevens",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tennis",
+      "name": "Tennis",
+      "aliases": [],
+      "wikiTitle": "Tennis",
+      "manualPopularity": 5
+    },
+    {
+      "id": "table-tennis",
+      "name": "Table Tennis",
+      "aliases": [
+        "ping pong"
+      ],
+      "wikiTitle": "Table Tennis",
+      "manualPopularity": 4
+    },
+    {
+      "id": "badminton",
+      "name": "Badminton",
+      "aliases": [],
+      "wikiTitle": "Badminton",
+      "manualPopularity": 4
+    },
+    {
+      "id": "golf",
+      "name": "Golf",
+      "aliases": [],
+      "wikiTitle": "Golf",
+      "manualPopularity": 4
+    },
+    {
+      "id": "baseball",
+      "name": "Baseball",
+      "aliases": [],
+      "wikiTitle": "Baseball",
+      "manualPopularity": 4
+    },
+    {
+      "id": "softball",
+      "name": "Softball",
+      "aliases": [],
+      "wikiTitle": "Softball",
+      "manualPopularity": 3
+    },
+    {
+      "id": "skateboarding",
+      "name": "Skateboarding",
+      "aliases": [],
+      "wikiTitle": "Skateboarding",
+      "manualPopularity": 3
+    },
+    {
+      "id": "surfing",
+      "name": "Surfing",
+      "aliases": [],
+      "wikiTitle": "Surfing",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sport-climbing",
+      "name": "Sport Climbing",
+      "aliases": [
+        "climbing",
+        "rock climbing",
+        "bouldering"
+      ],
+      "wikiTitle": "Sport Climbing",
+      "manualPopularity": 3
+    },
+    {
+      "id": "breaking",
+      "name": "Breaking",
+      "aliases": [
+        "breakdancing",
+        "breakdance"
+      ],
+      "wikiTitle": "Breaking at the 2024 Summer Olympics",
+      "manualPopularity": 2
+    },
+    {
+      "id": "marathon",
+      "name": "Marathon",
+      "aliases": [],
+      "wikiTitle": "Marathon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "aliases": [],
+      "wikiTitle": "Decathlon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "heptathlon",
+      "name": "Heptathlon",
+      "aliases": [],
+      "wikiTitle": "Heptathlon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "trampoline",
+      "name": "Trampoline",
+      "aliases": [
+        "trampolining"
+      ],
+      "wikiTitle": "Trampoline",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rhythmic-gymnastics",
+      "name": "Rhythmic Gymnastics",
+      "aliases": [],
+      "wikiTitle": "Rhythmic Gymnastics",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alpine-skiing",
+      "name": "Alpine Skiing",
+      "aliases": [
+        "downhill skiing",
+        "slalom",
+        "skiing"
+      ],
+      "wikiTitle": "Alpine Skiing",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cross-country-skiing",
+      "name": "Cross-country Skiing",
+      "aliases": [
+        "cross country skiing"
+      ],
+      "wikiTitle": "Cross-country Skiing",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ski-jumping",
+      "name": "Ski Jumping",
+      "aliases": [],
+      "wikiTitle": "Ski Jumping",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nordic-combined",
+      "name": "Nordic Combined",
+      "aliases": [],
+      "wikiTitle": "Nordic Combined",
+      "manualPopularity": 1
+    },
+    {
+      "id": "biathlon",
+      "name": "Biathlon",
+      "aliases": [],
+      "wikiTitle": "Biathlon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "freestyle-skiing",
+      "name": "Freestyle Skiing",
+      "aliases": [
+        "moguls",
+        "aerials"
+      ],
+      "wikiTitle": "Freestyle Skiing",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snowboarding",
+      "name": "Snowboarding",
+      "aliases": [
+        "snowboard"
+      ],
+      "wikiTitle": "Snowboarding",
+      "manualPopularity": 3
+    },
+    {
+      "id": "figure-skating",
+      "name": "Figure Skating",
+      "aliases": [
+        "ice skating"
+      ],
+      "wikiTitle": "Figure Skating",
+      "manualPopularity": 4
+    },
+    {
+      "id": "speed-skating",
+      "name": "Speed Skating",
+      "aliases": [],
+      "wikiTitle": "Speed Skating",
+      "manualPopularity": 3
+    },
+    {
+      "id": "short-track-speed-skating",
+      "name": "Short Track Speed Skating",
+      "aliases": [
+        "short track"
+      ],
+      "wikiTitle": "Short Track Speed Skating",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ice-hockey",
+      "name": "Ice Hockey",
+      "aliases": [],
+      "wikiTitle": "Ice Hockey",
+      "manualPopularity": 5
+    },
+    {
+      "id": "curling",
+      "name": "Curling",
+      "aliases": [],
+      "wikiTitle": "Curling",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bobsleigh",
+      "name": "Bobsleigh",
+      "aliases": [
+        "bobsled"
+      ],
+      "wikiTitle": "Bobsleigh",
+      "manualPopularity": 3
+    },
+    {
+      "id": "luge",
+      "name": "Luge",
+      "aliases": [],
+      "wikiTitle": "Luge",
+      "manualPopularity": 3
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "aliases": [],
+      "wikiTitle": "Skeleton (sport)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ski-mountaineering",
+      "name": "Ski Mountaineering",
+      "aliases": [
+        "skimo"
+      ],
+      "wikiTitle": "Ski Mountaineering",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tug-of-war",
+      "name": "Tug of War",
+      "aliases": [
+        "tug-of-war"
+      ],
+      "wikiTitle": "Tug of war at the Olympics",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "polo",
+      "name": "Polo",
+      "aliases": [],
+      "wikiTitle": "Polo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "aliases": [],
+      "wikiTitle": "Cricket",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lacrosse",
+      "name": "Lacrosse",
+      "aliases": [],
+      "wikiTitle": "Lacrosse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "croquet",
+      "name": "Croquet",
+      "aliases": [],
+      "wikiTitle": "Croquet",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jeu-de-paume",
+      "name": "Jeu de Paume",
+      "aliases": [
+        "real tennis"
+      ],
+      "wikiTitle": "Jeu de Paume",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rackets",
+      "name": "Rackets",
+      "aliases": [],
+      "wikiTitle": "Rackets (sport)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "basque-pelota",
+      "name": "Basque Pelota",
+      "aliases": [
+        "pelota"
+      ],
+      "wikiTitle": "Basque Pelota",
+      "manualPopularity": 1
+    },
+    {
+      "id": "roque",
+      "name": "Roque",
+      "aliases": [],
+      "wikiTitle": "Roque",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "motorboating",
+      "name": "Motorboating",
+      "aliases": [
+        "powerboating"
+      ],
+      "wikiTitle": "Motorboating at the 1908 Summer Olympics",
+      "manualPopularity": 1
+    },
+    {
+      "id": "military-patrol",
+      "name": "Military Patrol",
+      "aliases": [],
+      "wikiTitle": "Military Patrol",
+      "manualPopularity": 1
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "id": "fish",
+  "text": "Name a fish",
+  "category": "animals",
+  "notes": "Any kind of fish, including sharks and rays. Whales and dolphins are mammals.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "aliases": [],
+      "wikiTitle": "Salmon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "trout",
+      "name": "Trout",
+      "aliases": [],
+      "wikiTitle": "Trout",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna",
+      "aliases": [],
+      "wikiTitle": "Tuna",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cod",
+      "name": "Cod",
+      "aliases": [],
+      "wikiTitle": "Cod",
+      "manualPopularity": 5
+    },
+    {
+      "id": "haddock",
+      "name": "Haddock",
+      "aliases": [],
+      "wikiTitle": "Haddock",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mackerel",
+      "name": "Mackerel",
+      "aliases": [],
+      "wikiTitle": "Mackerel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sardine",
+      "name": "Sardine",
+      "aliases": [
+        "pilchard"
+      ],
+      "wikiTitle": "Sardine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "anchovy",
+      "name": "Anchovy",
+      "aliases": [],
+      "wikiTitle": "Anchovy",
+      "manualPopularity": 4
+    },
+    {
+      "id": "herring",
+      "name": "Herring",
+      "aliases": [],
+      "wikiTitle": "Herring",
+      "manualPopularity": 4
+    },
+    {
+      "id": "halibut",
+      "name": "Halibut",
+      "aliases": [],
+      "wikiTitle": "Halibut",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sole",
+      "name": "Sole",
+      "aliases": [],
+      "wikiTitle": "Sole (fish)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "plaice",
+      "name": "Plaice",
+      "aliases": [
+        "european plaice"
+      ],
+      "wikiTitle": "Plaice",
+      "manualPopularity": 2
+    },
+    {
+      "id": "flounder",
+      "name": "Flounder",
+      "aliases": [],
+      "wikiTitle": "Flounder",
+      "manualPopularity": 3
+    },
+    {
+      "id": "turbot",
+      "name": "Turbot",
+      "aliases": [],
+      "wikiTitle": "Turbot",
+      "manualPopularity": 2
+    },
+    {
+      "id": "catfish",
+      "name": "Catfish",
+      "aliases": [],
+      "wikiTitle": "Catfish",
+      "manualPopularity": 4
+    },
+    {
+      "id": "carp",
+      "name": "Carp",
+      "aliases": [
+        "common carp"
+      ],
+      "wikiTitle": "Carp",
+      "manualPopularity": 4
+    },
+    {
+      "id": "goldfish",
+      "name": "Goldfish",
+      "aliases": [],
+      "wikiTitle": "Goldfish",
+      "manualPopularity": 5
+    },
+    {
+      "id": "koi",
+      "name": "Koi",
+      "aliases": [],
+      "wikiTitle": "Koi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "aliases": [
+        "northern pike"
+      ],
+      "wikiTitle": "Northern pike",
+      "manualPopularity": 3
+    },
+    {
+      "id": "perch",
+      "name": "Perch",
+      "aliases": [],
+      "wikiTitle": "Perch",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "aliases": [
+        "sea bass",
+        "largemouth bass",
+        "striped bass"
+      ],
+      "wikiTitle": "Bass (fish)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tilapia",
+      "name": "Tilapia",
+      "aliases": [],
+      "wikiTitle": "Tilapia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "swordfish",
+      "name": "Swordfish",
+      "aliases": [],
+      "wikiTitle": "Swordfish",
+      "manualPopularity": 4
+    },
+    {
+      "id": "marlin",
+      "name": "Marlin",
+      "aliases": [],
+      "wikiTitle": "Marlin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sailfish",
+      "name": "Sailfish",
+      "aliases": [],
+      "wikiTitle": "Sailfish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barracuda",
+      "name": "Barracuda",
+      "aliases": [],
+      "wikiTitle": "Barracuda",
+      "manualPopularity": 3
+    },
+    {
+      "id": "grouper",
+      "name": "Grouper",
+      "aliases": [],
+      "wikiTitle": "Grouper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snapper",
+      "name": "Snapper",
+      "aliases": [
+        "red snapper"
+      ],
+      "wikiTitle": "Snapper",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mahi-mahi",
+      "name": "Mahi-mahi",
+      "aliases": [
+        "mahi mahi",
+        "dorado",
+        "dolphinfish"
+      ],
+      "wikiTitle": "Mahi-mahi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shark",
+      "name": "Shark",
+      "aliases": [],
+      "wikiTitle": "Shark",
+      "manualPopularity": 5
+    },
+    {
+      "id": "great-white-shark",
+      "name": "Great White Shark",
+      "aliases": [
+        "great white",
+        "white shark"
+      ],
+      "wikiTitle": "Great White Shark",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hammerhead-shark",
+      "name": "Hammerhead Shark",
+      "aliases": [
+        "hammerhead"
+      ],
+      "wikiTitle": "Hammerhead Shark",
+      "manualPopularity": 4
+    },
+    {
+      "id": "whale-shark",
+      "name": "Whale Shark",
+      "aliases": [],
+      "wikiTitle": "Whale Shark",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tiger-shark",
+      "name": "Tiger Shark",
+      "aliases": [],
+      "wikiTitle": "Tiger Shark",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bull-shark",
+      "name": "Bull Shark",
+      "aliases": [],
+      "wikiTitle": "Bull Shark",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mako-shark",
+      "name": "Mako Shark",
+      "aliases": [
+        "mako",
+        "shortfin mako"
+      ],
+      "wikiTitle": "Shortfin mako shark",
+      "manualPopularity": 2
+    },
+    {
+      "id": "stingray",
+      "name": "Stingray",
+      "aliases": [
+        "ray",
+        "sting ray"
+      ],
+      "wikiTitle": "Stingray",
+      "manualPopularity": 4
+    },
+    {
+      "id": "manta-ray",
+      "name": "Manta Ray",
+      "aliases": [
+        "manta"
+      ],
+      "wikiTitle": "Manta Ray",
+      "manualPopularity": 3
+    },
+    {
+      "id": "eel",
+      "name": "Eel",
+      "aliases": [],
+      "wikiTitle": "Eel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "moray-eel",
+      "name": "Moray Eel",
+      "aliases": [
+        "moray"
+      ],
+      "wikiTitle": "Moray Eel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "clownfish",
+      "name": "Clownfish",
+      "aliases": [
+        "clown fish",
+        "anemonefish"
+      ],
+      "wikiTitle": "Clownfish",
+      "manualPopularity": 5
+    },
+    {
+      "id": "angelfish",
+      "name": "Angelfish",
+      "aliases": [
+        "angel fish"
+      ],
+      "wikiTitle": "Angelfish",
+      "manualPopularity": 3
+    },
+    {
+      "id": "guppy",
+      "name": "Guppy",
+      "aliases": [],
+      "wikiTitle": "Guppy",
+      "manualPopularity": 3
+    },
+    {
+      "id": "betta",
+      "name": "Betta",
+      "aliases": [
+        "siamese fighting fish",
+        "fighting fish"
+      ],
+      "wikiTitle": "Siamese fighting fish",
+      "manualPopularity": 3
+    },
+    {
+      "id": "neon-tetra",
+      "name": "Neon Tetra",
+      "aliases": [
+        "tetra"
+      ],
+      "wikiTitle": "Neon Tetra",
+      "manualPopularity": 2
+    },
+    {
+      "id": "piranha",
+      "name": "Piranha",
+      "aliases": [],
+      "wikiTitle": "Piranha",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pufferfish",
+      "name": "Pufferfish",
+      "aliases": [
+        "puffer fish",
+        "blowfish",
+        "fugu"
+      ],
+      "wikiTitle": "Tetraodontidae",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lionfish",
+      "name": "Lionfish",
+      "aliases": [],
+      "wikiTitle": "Lionfish",
+      "manualPopularity": 3
+    },
+    {
+      "id": "seahorse",
+      "name": "Seahorse",
+      "aliases": [
+        "sea horse"
+      ],
+      "wikiTitle": "Seahorse",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ocean-sunfish",
+      "name": "Ocean Sunfish",
+      "aliases": [
+        "mola",
+        "mola mola",
+        "sunfish"
+      ],
+      "wikiTitle": "Ocean sunfish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "anglerfish",
+      "name": "Anglerfish",
+      "aliases": [
+        "angler fish",
+        "angler"
+      ],
+      "wikiTitle": "Anglerfish",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gar",
+      "name": "Gar",
+      "aliases": [
+        "garfish"
+      ],
+      "wikiTitle": "Gar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sturgeon",
+      "name": "Sturgeon",
+      "aliases": [],
+      "wikiTitle": "Sturgeon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "paddlefish",
+      "name": "Paddlefish",
+      "aliases": [],
+      "wikiTitle": "Paddlefish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lamprey",
+      "name": "Lamprey",
+      "aliases": [],
+      "wikiTitle": "Lamprey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hagfish",
+      "name": "Hagfish",
+      "aliases": [],
+      "wikiTitle": "Hagfish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bluegill",
+      "name": "Bluegill",
+      "aliases": [],
+      "wikiTitle": "Bluegill",
+      "manualPopularity": 2
+    },
+    {
+      "id": "crappie",
+      "name": "Crappie",
+      "aliases": [],
+      "wikiTitle": "Crappie",
+      "manualPopularity": 1
+    },
+    {
+      "id": "walleye",
+      "name": "Walleye",
+      "aliases": [],
+      "wikiTitle": "Walleye",
+      "manualPopularity": 2
+    },
+    {
+      "id": "minnow",
+      "name": "Minnow",
+      "aliases": [],
+      "wikiTitle": "Minnow",
+      "manualPopularity": 2
+    },
+    {
+      "id": "loach",
+      "name": "Loach",
+      "aliases": [],
+      "wikiTitle": "Loach",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mullet",
+      "name": "Mullet",
+      "aliases": [],
+      "wikiTitle": "Mullet (fish)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bream",
+      "name": "Bream",
+      "aliases": [],
+      "wikiTitle": "Bream",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pollock",
+      "name": "Pollock",
+      "aliases": [
+        "pollack"
+      ],
+      "wikiTitle": "Pollock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hake",
+      "name": "Hake",
+      "aliases": [],
+      "wikiTitle": "Hake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "whiting",
+      "name": "Whiting",
+      "aliases": [],
+      "wikiTitle": "Merlangius merlangus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "monkfish",
+      "name": "Monkfish",
+      "aliases": [],
+      "wikiTitle": "Monkfish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "john-dory",
+      "name": "John Dory",
+      "aliases": [],
+      "wikiTitle": "John Dory",
+      "manualPopularity": 2
+    },
+    {
+      "id": "skate",
+      "name": "Skate",
+      "aliases": [],
+      "wikiTitle": "Skate (fish)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tarpon",
+      "name": "Tarpon",
+      "aliases": [],
+      "wikiTitle": "Tarpon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bonefish",
+      "name": "Bonefish",
+      "aliases": [],
+      "wikiTitle": "Bonefish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "wahoo",
+      "name": "Wahoo",
+      "aliases": [],
+      "wikiTitle": "Wahoo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oarfish",
+      "name": "Oarfish",
+      "aliases": [],
+      "wikiTitle": "Oarfish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coelacanth",
+      "name": "Coelacanth",
+      "aliases": [],
+      "wikiTitle": "Coelacanth",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "lungfish",
+      "name": "Lungfish",
+      "aliases": [],
+      "wikiTitle": "Lungfish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mudskipper",
+      "name": "Mudskipper",
+      "aliases": [],
+      "wikiTitle": "Mudskipper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "archerfish",
+      "name": "Archerfish",
+      "aliases": [
+        "archer fish"
+      ],
+      "wikiTitle": "Archerfish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "flying-fish",
+      "name": "Flying Fish",
+      "aliases": [
+        "flyingfish"
+      ],
+      "wikiTitle": "Flying fish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blobfish",
+      "name": "Blobfish",
+      "aliases": [],
+      "wikiTitle": "Blobfish",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "wrasse",
+      "name": "Wrasse",
+      "aliases": [],
+      "wikiTitle": "Wrasse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "parrotfish",
+      "name": "Parrotfish",
+      "aliases": [
+        "parrot fish"
+      ],
+      "wikiTitle": "Parrotfish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "butterflyfish",
+      "name": "Butterflyfish",
+      "aliases": [
+        "butterfly fish"
+      ],
+      "wikiTitle": "Butterflyfish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "blue-tang",
+      "name": "Blue Tang",
+      "aliases": [
+        "tang",
+        "regal tang",
+        "dory"
+      ],
+      "wikiTitle": "Paracanthurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "triggerfish",
+      "name": "Triggerfish",
+      "aliases": [],
+      "wikiTitle": "Triggerfish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "goby",
+      "name": "Goby",
+      "aliases": [],
+      "wikiTitle": "Goby",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zebrafish",
+      "name": "Zebrafish",
+      "aliases": [
+        "zebra danio"
+      ],
+      "wikiTitle": "Zebrafish",
+      "manualPopularity": 1
+    },
+    {
+      "id": "molly",
+      "name": "Molly",
+      "aliases": [
+        "molly fish"
+      ],
+      "wikiTitle": "Molly (fish)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "platy",
+      "name": "Platy",
+      "aliases": [
+        "platyfish"
+      ],
+      "wikiTitle": "Platy",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arowana",
+      "name": "Arowana",
+      "aliases": [],
+      "wikiTitle": "Arowana",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arapaima",
+      "name": "Arapaima",
+      "aliases": [
+        "pirarucu"
+      ],
+      "wikiTitle": "Arapaima",
+      "manualPopularity": 1
+    },
+    {
+      "id": "snakehead",
+      "name": "Snakehead",
+      "aliases": [],
+      "wikiTitle": "Snakehead (fish)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arctic-char",
+      "name": "Arctic Char",
+      "aliases": [
+        "char"
+      ],
+      "wikiTitle": "Arctic Char",
+      "manualPopularity": 1
+    },
+    {
+      "id": "grayling",
+      "name": "Grayling",
+      "aliases": [],
+      "wikiTitle": "Grayling (species)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sprat",
+      "name": "Sprat",
+      "aliases": [],
+      "wikiTitle": "Sprat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shad",
+      "name": "Shad",
+      "aliases": [],
+      "wikiTitle": "Shad",
+      "manualPopularity": 1
+    },
+    {
+      "id": "smelt",
+      "name": "Smelt",
+      "aliases": [],
+      "wikiTitle": "Smelt (fish)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "capelin",
+      "name": "Capelin",
+      "aliases": [],
+      "wikiTitle": "Capelin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lanternfish",
+      "name": "Lanternfish",
+      "aliases": [],
+      "wikiTitle": "Lanternfish",
+      "manualPopularity": 1
+    }
+  ]
+}

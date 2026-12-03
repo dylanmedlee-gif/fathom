@@ -1,0 +1,502 @@
+{
+  "id": "hats",
+  "text": "Name a type of hat",
+  "category": "clothing",
+  "answers": [
+    {
+      "id": "baseball-cap",
+      "name": "Baseball Cap",
+      "aliases": [
+        "cap",
+        "ball cap"
+      ],
+      "wikiTitle": "Baseball Cap",
+      "manualPopularity": 5
+    },
+    {
+      "id": "beanie",
+      "name": "Beanie",
+      "aliases": [
+        "bobble hat",
+        "woolly hat",
+        "tuque",
+        "toque"
+      ],
+      "wikiTitle": "Knit cap",
+      "manualPopularity": 5
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "aliases": [],
+      "wikiTitle": "Fedora",
+      "manualPopularity": 4
+    },
+    {
+      "id": "top-hat",
+      "name": "Top Hat",
+      "aliases": [],
+      "wikiTitle": "Top Hat",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bowler-hat",
+      "name": "Bowler Hat",
+      "aliases": [
+        "bowler",
+        "derby"
+      ],
+      "wikiTitle": "Bowler hat",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cowboy-hat",
+      "name": "Cowboy Hat",
+      "aliases": [
+        "stetson",
+        "ten-gallon hat",
+        "ten gallon hat"
+      ],
+      "wikiTitle": "Cowboy Hat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sombrero",
+      "name": "Sombrero",
+      "aliases": [],
+      "wikiTitle": "Sombrero",
+      "manualPopularity": 4
+    },
+    {
+      "id": "beret",
+      "name": "Beret",
+      "aliases": [],
+      "wikiTitle": "Beret",
+      "manualPopularity": 4
+    },
+    {
+      "id": "trilby",
+      "name": "Trilby",
+      "aliases": [],
+      "wikiTitle": "Trilby",
+      "manualPopularity": 3
+    },
+    {
+      "id": "panama-hat",
+      "name": "Panama Hat",
+      "aliases": [
+        "panama"
+      ],
+      "wikiTitle": "Panama Hat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sun-hat",
+      "name": "Sun Hat",
+      "aliases": [
+        "sunhat"
+      ],
+      "wikiTitle": "Sun hat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bucket-hat",
+      "name": "Bucket Hat",
+      "aliases": [
+        "bucket"
+      ],
+      "wikiTitle": "Bucket Hat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fez",
+      "name": "Fez",
+      "aliases": [],
+      "wikiTitle": "Fez (hat)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "turban",
+      "name": "Turban",
+      "aliases": [],
+      "wikiTitle": "Turban",
+      "manualPopularity": 3
+    },
+    {
+      "id": "flat-cap",
+      "name": "Flat Cap",
+      "aliases": [
+        "cabbie hat",
+        "scally cap"
+      ],
+      "wikiTitle": "Flat Cap",
+      "manualPopularity": 3
+    },
+    {
+      "id": "deerstalker",
+      "name": "Deerstalker",
+      "aliases": [],
+      "wikiTitle": "Deerstalker",
+      "manualPopularity": 3
+    },
+    {
+      "id": "boater",
+      "name": "Boater",
+      "aliases": [
+        "straw boater"
+      ],
+      "wikiTitle": "Boater",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pork-pie-hat",
+      "name": "Pork Pie Hat",
+      "aliases": [
+        "porkpie"
+      ],
+      "wikiTitle": "Pork Pie Hat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tricorne",
+      "name": "Tricorne",
+      "aliases": [
+        "tricorn",
+        "tricorn hat"
+      ],
+      "wikiTitle": "Tricorne",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bicorne",
+      "name": "Bicorne",
+      "aliases": [
+        "bicorn"
+      ],
+      "wikiTitle": "Bicorne",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bonnet",
+      "name": "Bonnet",
+      "aliases": [],
+      "wikiTitle": "Bonnet (headgear)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cloche-hat",
+      "name": "Cloche Hat",
+      "aliases": [
+        "cloche"
+      ],
+      "wikiTitle": "Cloche Hat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fascinator",
+      "name": "Fascinator",
+      "aliases": [],
+      "wikiTitle": "Fascinator",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pillbox-hat",
+      "name": "Pillbox Hat",
+      "aliases": [
+        "pillbox"
+      ],
+      "wikiTitle": "Pillbox Hat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "visor",
+      "name": "Visor",
+      "aliases": [
+        "sun visor"
+      ],
+      "wikiTitle": "Visor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "balaclava",
+      "name": "Balaclava",
+      "aliases": [
+        "ski mask"
+      ],
+      "wikiTitle": "Balaclava",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ushanka",
+      "name": "Ushanka",
+      "aliases": [
+        "trapper hat",
+        "russian hat"
+      ],
+      "wikiTitle": "Ushanka",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tam-o-shanter",
+      "name": "Tam o' Shanter",
+      "aliases": [
+        "tam",
+        "tam o shanter"
+      ],
+      "wikiTitle": "Tam o' Shanter",
+      "manualPopularity": 1
+    },
+    {
+      "id": "glengarry",
+      "name": "Glengarry",
+      "aliases": [],
+      "wikiTitle": "Glengarry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "busby",
+      "name": "Busby",
+      "aliases": [],
+      "wikiTitle": "Busby",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bearskin",
+      "name": "Bearskin",
+      "aliases": [],
+      "wikiTitle": "Bearskin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "helmet",
+      "name": "Helmet",
+      "aliases": [],
+      "wikiTitle": "Helmet",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hard-hat",
+      "name": "Hard Hat",
+      "aliases": [],
+      "wikiTitle": "Hard Hat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "aliases": [],
+      "wikiTitle": "Crown",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tiara",
+      "name": "Tiara",
+      "aliases": [],
+      "wikiTitle": "Tiara",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mitre",
+      "name": "Mitre",
+      "aliases": [
+        "miter"
+      ],
+      "wikiTitle": "Mitre",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kippah",
+      "name": "Kippah",
+      "aliases": [
+        "yarmulke",
+        "kippa"
+      ],
+      "wikiTitle": "Kippah",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kufi",
+      "name": "Kufi",
+      "aliases": [],
+      "wikiTitle": "Kufi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "conical-hat",
+      "name": "Conical Hat",
+      "aliases": [
+        "rice hat",
+        "coolie hat",
+        "non la",
+        "nón lá",
+        "asian conical hat"
+      ],
+      "wikiTitle": "Asian conical hat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snapback",
+      "name": "Snapback",
+      "aliases": [],
+      "wikiTitle": "Snapback",
+      "manualPopularity": 2
+    },
+    {
+      "id": "trucker-hat",
+      "name": "Trucker Hat",
+      "aliases": [
+        "trucker cap",
+        "mesh cap"
+      ],
+      "wikiTitle": "Trucker Hat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "newsboy-cap",
+      "name": "Newsboy Cap",
+      "aliases": [
+        "newsboy",
+        "baker boy hat"
+      ],
+      "wikiTitle": "Newsboy Cap",
+      "manualPopularity": 2
+    },
+    {
+      "id": "homburg",
+      "name": "Homburg",
+      "aliases": [],
+      "wikiTitle": "Homburg (hat)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "akubra",
+      "name": "Akubra",
+      "aliases": [],
+      "wikiTitle": "Akubra",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chullo",
+      "name": "Chullo",
+      "aliases": [],
+      "wikiTitle": "Chullo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kepi",
+      "name": "Kepi",
+      "aliases": [
+        "képi"
+      ],
+      "wikiTitle": "Kepi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pith-helmet",
+      "name": "Pith Helmet",
+      "aliases": [
+        "sun helmet"
+      ],
+      "wikiTitle": "Pith Helmet",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sou-wester",
+      "name": "Sou'wester",
+      "aliases": [
+        "souwester"
+      ],
+      "wikiTitle": "Sou'wester (hat)",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "coonskin-cap",
+      "name": "Coonskin Cap",
+      "aliases": [
+        "davy crockett hat"
+      ],
+      "wikiTitle": "Coonskin Cap",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mortarboard",
+      "name": "Mortarboard",
+      "aliases": [
+        "graduation cap",
+        "square academic cap"
+      ],
+      "wikiTitle": "Square academic cap",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dunce-cap",
+      "name": "Dunce Cap",
+      "aliases": [
+        "dunce hat"
+      ],
+      "wikiTitle": "Dunce Cap",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jester-hat",
+      "name": "Jester Hat",
+      "aliases": [
+        "cap and bells",
+        "jester's cap"
+      ],
+      "wikiTitle": "Cap and bells",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chef-s-hat",
+      "name": "Chef's Hat",
+      "aliases": [
+        "chefs hat"
+      ],
+      "wikiTitle": "Toque",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shower-cap",
+      "name": "Shower Cap",
+      "aliases": [],
+      "wikiTitle": "Shower Cap",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nightcap",
+      "name": "Nightcap",
+      "aliases": [
+        "sleeping cap"
+      ],
+      "wikiTitle": "Nightcap (garment)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "party-hat",
+      "name": "Party Hat",
+      "aliases": [],
+      "wikiTitle": "Party Hat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "boonie-hat",
+      "name": "Boonie Hat",
+      "aliases": [
+        "boonie"
+      ],
+      "wikiTitle": "Boonie Hat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stovepipe-hat",
+      "name": "Stovepipe Hat",
+      "aliases": [
+        "stovepipe"
+      ],
+      "wikiTitle": "Stovepipe Hat",
+      "manualPopularity": 1
+    }
+  ]
+}

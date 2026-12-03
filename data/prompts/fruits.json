@@ -1,0 +1,671 @@
+{
+  "id": "fruits",
+  "text": "Name a fruit",
+  "category": "food",
+  "notes": "Culinary fruits. Tomatoes and avocados count, botanically.",
+  "answers": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "aliases": [],
+      "wikiTitle": "Apple",
+      "manualPopularity": 5
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "aliases": [],
+      "wikiTitle": "Banana",
+      "manualPopularity": 5
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "aliases": [],
+      "wikiTitle": "Orange (fruit)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "grape",
+      "name": "Grape",
+      "aliases": [],
+      "wikiTitle": "Grape",
+      "manualPopularity": 5
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "aliases": [],
+      "wikiTitle": "Strawberry",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "aliases": [],
+      "wikiTitle": "Blueberry",
+      "manualPopularity": 5
+    },
+    {
+      "id": "raspberry",
+      "name": "Raspberry",
+      "aliases": [],
+      "wikiTitle": "Raspberry",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blackberry",
+      "name": "Blackberry",
+      "aliases": [],
+      "wikiTitle": "Blackberry",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "aliases": [],
+      "wikiTitle": "Cherry",
+      "manualPopularity": 5
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "aliases": [],
+      "wikiTitle": "Peach",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pear",
+      "name": "Pear",
+      "aliases": [],
+      "wikiTitle": "Pear",
+      "manualPopularity": 5
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "aliases": [],
+      "wikiTitle": "Plum",
+      "manualPopularity": 4
+    },
+    {
+      "id": "apricot",
+      "name": "Apricot",
+      "aliases": [],
+      "wikiTitle": "Apricot",
+      "manualPopularity": 4
+    },
+    {
+      "id": "nectarine",
+      "name": "Nectarine",
+      "aliases": [],
+      "wikiTitle": "Nectarine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "aliases": [],
+      "wikiTitle": "Mango",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "aliases": [],
+      "wikiTitle": "Pineapple",
+      "manualPopularity": 5
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "aliases": [],
+      "wikiTitle": "Watermelon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cantaloupe",
+      "name": "Cantaloupe",
+      "aliases": [
+        "rockmelon"
+      ],
+      "wikiTitle": "Cantaloupe",
+      "manualPopularity": 4
+    },
+    {
+      "id": "honeydew",
+      "name": "Honeydew",
+      "aliases": [
+        "honeydew melon"
+      ],
+      "wikiTitle": "Honeydew",
+      "manualPopularity": 3
+    },
+    {
+      "id": "melon",
+      "name": "Melon",
+      "aliases": [],
+      "wikiTitle": "Melon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "aliases": [
+        "kiwifruit",
+        "kiwi fruit"
+      ],
+      "wikiTitle": "Kiwifruit",
+      "manualPopularity": 5
+    },
+    {
+      "id": "papaya",
+      "name": "Papaya",
+      "aliases": [
+        "pawpaw"
+      ],
+      "wikiTitle": "Papaya",
+      "manualPopularity": 4
+    },
+    {
+      "id": "guava",
+      "name": "Guava",
+      "aliases": [],
+      "wikiTitle": "Guava",
+      "manualPopularity": 3
+    },
+    {
+      "id": "passion-fruit",
+      "name": "Passion Fruit",
+      "aliases": [
+        "passionfruit",
+        "maracuja"
+      ],
+      "wikiTitle": "Passiflora edulis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate",
+      "aliases": [],
+      "wikiTitle": "Pomegranate",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fig",
+      "name": "Fig",
+      "aliases": [],
+      "wikiTitle": "Common fig",
+      "manualPopularity": 4
+    },
+    {
+      "id": "date",
+      "name": "Date",
+      "aliases": [],
+      "wikiTitle": "Date palm",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "aliases": [],
+      "wikiTitle": "Lemon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "aliases": [],
+      "wikiTitle": "Lime (fruit)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grapefruit",
+      "name": "Grapefruit",
+      "aliases": [],
+      "wikiTitle": "Grapefruit",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tangerine",
+      "name": "Tangerine",
+      "aliases": [],
+      "wikiTitle": "Tangerine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "clementine",
+      "name": "Clementine",
+      "aliases": [],
+      "wikiTitle": "Clementine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mandarin",
+      "name": "Mandarin",
+      "aliases": [
+        "mandarin orange"
+      ],
+      "wikiTitle": "Mandarin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "satsuma",
+      "name": "Satsuma",
+      "aliases": [],
+      "wikiTitle": "Satsuma mandarin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kumquat",
+      "name": "Kumquat",
+      "aliases": [],
+      "wikiTitle": "Kumquat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut",
+      "aliases": [],
+      "wikiTitle": "Coconut",
+      "manualPopularity": 4
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "aliases": [],
+      "wikiTitle": "Avocado",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "aliases": [],
+      "wikiTitle": "Tomato",
+      "manualPopularity": 4,
+      "redHerring": true
+    },
+    {
+      "id": "lychee",
+      "name": "Lychee",
+      "aliases": [
+        "litchi",
+        "lichee"
+      ],
+      "wikiTitle": "Lychee",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rambutan",
+      "name": "Rambutan",
+      "aliases": [],
+      "wikiTitle": "Rambutan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "longan",
+      "name": "Longan",
+      "aliases": [],
+      "wikiTitle": "Longan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mangosteen",
+      "name": "Mangosteen",
+      "aliases": [
+        "purple mangosteen"
+      ],
+      "wikiTitle": "Mangosteen",
+      "manualPopularity": 2
+    },
+    {
+      "id": "durian",
+      "name": "Durian",
+      "aliases": [],
+      "wikiTitle": "Durian",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jackfruit",
+      "name": "Jackfruit",
+      "aliases": [],
+      "wikiTitle": "Jackfruit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dragon-fruit",
+      "name": "Dragon Fruit",
+      "aliases": [
+        "pitaya",
+        "pitahaya"
+      ],
+      "wikiTitle": "Dragon Fruit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "starfruit",
+      "name": "Starfruit",
+      "aliases": [
+        "star fruit",
+        "carambola"
+      ],
+      "wikiTitle": "Carambola",
+      "manualPopularity": 2
+    },
+    {
+      "id": "persimmon",
+      "name": "Persimmon",
+      "aliases": [
+        "sharon fruit"
+      ],
+      "wikiTitle": "Persimmon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "quince",
+      "name": "Quince",
+      "aliases": [],
+      "wikiTitle": "Quince",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cranberry",
+      "name": "Cranberry",
+      "aliases": [],
+      "wikiTitle": "Cranberry",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gooseberry",
+      "name": "Gooseberry",
+      "aliases": [],
+      "wikiTitle": "Gooseberry",
+      "manualPopularity": 3
+    },
+    {
+      "id": "elderberry",
+      "name": "Elderberry",
+      "aliases": [
+        "elder berry"
+      ],
+      "wikiTitle": "Sambucus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blackcurrant",
+      "name": "Blackcurrant",
+      "aliases": [
+        "black currant",
+        "currant"
+      ],
+      "wikiTitle": "Blackcurrant",
+      "manualPopularity": 3
+    },
+    {
+      "id": "redcurrant",
+      "name": "Redcurrant",
+      "aliases": [
+        "red currant"
+      ],
+      "wikiTitle": "Redcurrant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mulberry",
+      "name": "Mulberry",
+      "aliases": [],
+      "wikiTitle": "Mulberry",
+      "manualPopularity": 2
+    },
+    {
+      "id": "boysenberry",
+      "name": "Boysenberry",
+      "aliases": [],
+      "wikiTitle": "Boysenberry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "loganberry",
+      "name": "Loganberry",
+      "aliases": [],
+      "wikiTitle": "Loganberry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cloudberry",
+      "name": "Cloudberry",
+      "aliases": [],
+      "wikiTitle": "Cloudberry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lingonberry",
+      "name": "Lingonberry",
+      "aliases": [
+        "cowberry"
+      ],
+      "wikiTitle": "Lingonberry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "huckleberry",
+      "name": "Huckleberry",
+      "aliases": [],
+      "wikiTitle": "Huckleberry",
+      "manualPopularity": 2
+    },
+    {
+      "id": "acai",
+      "name": "Açaí",
+      "aliases": [
+        "acai",
+        "acai berry"
+      ],
+      "wikiTitle": "Açaí palm",
+      "manualPopularity": 2
+    },
+    {
+      "id": "goji-berry",
+      "name": "Goji Berry",
+      "aliases": [
+        "goji",
+        "wolfberry"
+      ],
+      "wikiTitle": "Goji",
+      "manualPopularity": 2
+    },
+    {
+      "id": "plantain",
+      "name": "Plantain",
+      "aliases": [],
+      "wikiTitle": "Cooking banana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tamarind",
+      "name": "Tamarind",
+      "aliases": [],
+      "wikiTitle": "Tamarind",
+      "manualPopularity": 2
+    },
+    {
+      "id": "feijoa",
+      "name": "Feijoa",
+      "aliases": [
+        "pineapple guava"
+      ],
+      "wikiTitle": "Feijoa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cherimoya",
+      "name": "Cherimoya",
+      "aliases": [
+        "custard apple"
+      ],
+      "wikiTitle": "Cherimoya",
+      "manualPopularity": 1
+    },
+    {
+      "id": "soursop",
+      "name": "Soursop",
+      "aliases": [
+        "guanabana"
+      ],
+      "wikiTitle": "Soursop",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sapodilla",
+      "name": "Sapodilla",
+      "aliases": [],
+      "wikiTitle": "Sapodilla",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jabuticaba",
+      "name": "Jabuticaba",
+      "aliases": [],
+      "wikiTitle": "Jabuticaba",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "ugli-fruit",
+      "name": "Ugli Fruit",
+      "aliases": [
+        "ugli"
+      ],
+      "wikiTitle": "Ugli fruit",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yuzu",
+      "name": "Yuzu",
+      "aliases": [],
+      "wikiTitle": "Yuzu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pomelo",
+      "name": "Pomelo",
+      "aliases": [],
+      "wikiTitle": "Pomelo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blood-orange",
+      "name": "Blood Orange",
+      "aliases": [],
+      "wikiTitle": "Blood Orange",
+      "manualPopularity": 2
+    },
+    {
+      "id": "medlar",
+      "name": "Medlar",
+      "aliases": [],
+      "wikiTitle": "Medlar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "loquat",
+      "name": "Loquat",
+      "aliases": [],
+      "wikiTitle": "Loquat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "salak",
+      "name": "Salak",
+      "aliases": [
+        "snake fruit"
+      ],
+      "wikiTitle": "Salak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "miracle-fruit",
+      "name": "Miracle Fruit",
+      "aliases": [
+        "miracle berry"
+      ],
+      "wikiTitle": "Synsepalum dulcificum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kiwano",
+      "name": "Kiwano",
+      "aliases": [
+        "horned melon"
+      ],
+      "wikiTitle": "Kiwano",
+      "manualPopularity": 1
+    },
+    {
+      "id": "physalis",
+      "name": "Physalis",
+      "aliases": [
+        "cape gooseberry",
+        "golden berry"
+      ],
+      "wikiTitle": "Physalis peruviana",
+      "manualPopularity": 1
+    },
+    {
+      "id": "prickly-pear",
+      "name": "Prickly Pear",
+      "aliases": [
+        "cactus pear",
+        "tuna fruit"
+      ],
+      "wikiTitle": "Opuntia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "breadfruit",
+      "name": "Breadfruit",
+      "aliases": [],
+      "wikiTitle": "Breadfruit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ackee",
+      "name": "Ackee",
+      "aliases": [
+        "akee"
+      ],
+      "wikiTitle": "Ackee",
+      "manualPopularity": 1
+    },
+    {
+      "id": "damson",
+      "name": "Damson",
+      "aliases": [],
+      "wikiTitle": "Damson",
+      "manualPopularity": 1
+    },
+    {
+      "id": "greengage",
+      "name": "Greengage",
+      "aliases": [],
+      "wikiTitle": "Greengage",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sloe",
+      "name": "Sloe",
+      "aliases": [
+        "blackthorn"
+      ],
+      "wikiTitle": "Prunus spinosa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "aliases": [],
+      "wikiTitle": "Olive",
+      "manualPopularity": 2
+    }
+  ]
+}

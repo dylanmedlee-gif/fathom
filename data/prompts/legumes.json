@@ -1,0 +1,423 @@
+{
+  "id": "legumes",
+  "text": "Name a bean or legume",
+  "category": "food",
+  "notes": "Edible beans, peas, lentils and other members of the legume family.",
+  "answers": [
+    {
+      "id": "chickpea",
+      "name": "Chickpea",
+      "aliases": [
+        "garbanzo",
+        "garbanzo bean",
+        "chick pea",
+        "chana"
+      ],
+      "wikiTitle": "Chickpea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lentil",
+      "name": "Lentil",
+      "aliases": [
+        "red lentil",
+        "green lentil",
+        "puy lentil"
+      ],
+      "wikiTitle": "Lentil",
+      "manualPopularity": 5
+    },
+    {
+      "id": "black-bean",
+      "name": "Black Bean",
+      "aliases": [
+        "turtle bean"
+      ],
+      "wikiTitle": "Black Bean",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kidney-bean",
+      "name": "Kidney Bean",
+      "aliases": [
+        "red kidney bean"
+      ],
+      "wikiTitle": "Kidney Bean",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pinto-bean",
+      "name": "Pinto Bean",
+      "aliases": [
+        "pinto"
+      ],
+      "wikiTitle": "Pinto Bean",
+      "manualPopularity": 4
+    },
+    {
+      "id": "navy-bean",
+      "name": "Navy Bean",
+      "aliases": [
+        "haricot bean",
+        "haricot"
+      ],
+      "wikiTitle": "Navy Bean",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cannellini-bean",
+      "name": "Cannellini Bean",
+      "aliases": [
+        "cannellini",
+        "white kidney bean"
+      ],
+      "wikiTitle": "Cannellini Bean",
+      "manualPopularity": 3
+    },
+    {
+      "id": "butter-bean",
+      "name": "Butter Bean",
+      "aliases": [
+        "lima bean",
+        "lima"
+      ],
+      "wikiTitle": "Lima bean",
+      "manualPopularity": 3
+    },
+    {
+      "id": "broad-bean",
+      "name": "Broad Bean",
+      "aliases": [
+        "fava bean",
+        "fava",
+        "faba bean"
+      ],
+      "wikiTitle": "Vicia faba",
+      "manualPopularity": 3
+    },
+    {
+      "id": "soybean",
+      "name": "Soybean",
+      "aliases": [
+        "soya bean",
+        "soy bean",
+        "soya",
+        "soy",
+        "edamame"
+      ],
+      "wikiTitle": "Soybean",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mung-bean",
+      "name": "Mung Bean",
+      "aliases": [
+        "mung",
+        "moong"
+      ],
+      "wikiTitle": "Mung Bean",
+      "manualPopularity": 3
+    },
+    {
+      "id": "adzuki-bean",
+      "name": "Adzuki Bean",
+      "aliases": [
+        "azuki bean",
+        "aduki bean",
+        "red bean"
+      ],
+      "wikiTitle": "Adzuki Bean",
+      "manualPopularity": 2
+    },
+    {
+      "id": "black-eyed-pea",
+      "name": "Black-eyed Pea",
+      "aliases": [
+        "black eyed pea",
+        "black eyed bean",
+        "cowpea"
+      ],
+      "wikiTitle": "Black-eyed Pea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "split-pea",
+      "name": "Split Pea",
+      "aliases": [],
+      "wikiTitle": "Split Pea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pea",
+      "name": "Pea",
+      "aliases": [
+        "garden pea",
+        "green pea"
+      ],
+      "wikiTitle": "Pea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "green-bean",
+      "name": "Green Bean",
+      "aliases": [
+        "string bean",
+        "french bean"
+      ],
+      "wikiTitle": "Green Bean",
+      "manualPopularity": 4
+    },
+    {
+      "id": "runner-bean",
+      "name": "Runner Bean",
+      "aliases": [
+        "scarlet runner bean"
+      ],
+      "wikiTitle": "Runner Bean",
+      "manualPopularity": 2
+    },
+    {
+      "id": "peanut",
+      "name": "Peanut",
+      "aliases": [
+        "groundnut",
+        "monkey nut"
+      ],
+      "wikiTitle": "Peanut",
+      "manualPopularity": 5,
+      "redHerring": true
+    },
+    {
+      "id": "borlotti-bean",
+      "name": "Borlotti Bean",
+      "aliases": [
+        "borlotti",
+        "cranberry bean"
+      ],
+      "wikiTitle": "Borlotti Bean",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-northern-bean",
+      "name": "Great Northern Bean",
+      "aliases": [
+        "great northern"
+      ],
+      "wikiTitle": "Great Northern Bean",
+      "manualPopularity": 2
+    },
+    {
+      "id": "flageolet-bean",
+      "name": "Flageolet Bean",
+      "aliases": [
+        "flageolet"
+      ],
+      "wikiTitle": "Flageolet bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lupin-bean",
+      "name": "Lupin Bean",
+      "aliases": [
+        "lupini",
+        "lupini bean",
+        "lupin"
+      ],
+      "wikiTitle": "Lupinus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tamarind",
+      "name": "Tamarind",
+      "aliases": [],
+      "wikiTitle": "Tamarind",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "carob",
+      "name": "Carob",
+      "aliases": [],
+      "wikiTitle": "Carob",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alfalfa",
+      "name": "Alfalfa",
+      "aliases": [
+        "lucerne"
+      ],
+      "wikiTitle": "Alfalfa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "urad-bean",
+      "name": "Urad Bean",
+      "aliases": [
+        "urad",
+        "urad dal",
+        "black gram"
+      ],
+      "wikiTitle": "Vigna mungo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "moth-bean",
+      "name": "Moth Bean",
+      "aliases": [],
+      "wikiTitle": "Moth Bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "horse-gram",
+      "name": "Horse Gram",
+      "aliases": [],
+      "wikiTitle": "Horse Gram",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pigeon-pea",
+      "name": "Pigeon Pea",
+      "aliases": [
+        "toor dal",
+        "arhar",
+        "gungo pea"
+      ],
+      "wikiTitle": "Pigeon Pea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "winged-bean",
+      "name": "Winged Bean",
+      "aliases": [],
+      "wikiTitle": "Winged Bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yardlong-bean",
+      "name": "Yardlong Bean",
+      "aliases": [
+        "long bean",
+        "asparagus bean",
+        "snake bean"
+      ],
+      "wikiTitle": "Yardlong Bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "snow-pea",
+      "name": "Snow Pea",
+      "aliases": [
+        "mangetout",
+        "mange tout"
+      ],
+      "wikiTitle": "Snow Pea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sugar-snap-pea",
+      "name": "Sugar Snap Pea",
+      "aliases": [
+        "snap pea",
+        "sugar snap"
+      ],
+      "wikiTitle": "Sugar Snap Pea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "anasazi-bean",
+      "name": "Anasazi Bean",
+      "aliases": [],
+      "wikiTitle": "Anasazi Bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tepary-bean",
+      "name": "Tepary Bean",
+      "aliases": [],
+      "wikiTitle": "Tepary Bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "velvet-bean",
+      "name": "Velvet Bean",
+      "aliases": [],
+      "wikiTitle": "Velvet Bean",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hyacinth-bean",
+      "name": "Hyacinth Bean",
+      "aliases": [
+        "lablab",
+        "lablab bean"
+      ],
+      "wikiTitle": "Lablab",
+      "manualPopularity": 1
+    },
+    {
+      "id": "guar",
+      "name": "Guar",
+      "aliases": [
+        "cluster bean"
+      ],
+      "wikiTitle": "Guar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jicama",
+      "name": "Jicama",
+      "aliases": [],
+      "wikiTitle": "Pachyrhizus erosus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chana-dal",
+      "name": "Chana Dal",
+      "aliases": [
+        "split chickpea"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "masoor-dal",
+      "name": "Masoor Dal",
+      "aliases": [
+        "masoor"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "rice-bean",
+      "name": "Rice Bean",
+      "aliases": [],
+      "wikiTitle": "Vigna umbellata",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bambara-groundnut",
+      "name": "Bambara Groundnut",
+      "aliases": [
+        "bambara bean"
+      ],
+      "wikiTitle": "Bambara Groundnut",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fenugreek",
+      "name": "Fenugreek",
+      "aliases": [],
+      "wikiTitle": "Fenugreek",
+      "manualPopularity": 2
+    },
+    {
+      "id": "licorice",
+      "name": "Licorice",
+      "aliases": [
+        "liquorice"
+      ],
+      "wikiTitle": "Liquorice",
+      "manualPopularity": 1
+    }
+  ]
+}

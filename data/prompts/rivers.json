@@ -1,0 +1,747 @@
+{
+  "id": "rivers",
+  "text": "Name a river",
+  "category": "geography",
+  "answers": [
+    {
+      "id": "nile",
+      "name": "Nile",
+      "aliases": [
+        "river nile",
+        "nile river"
+      ],
+      "wikiTitle": "Nile",
+      "manualPopularity": 5
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "aliases": [
+        "river amazon",
+        "amazon river"
+      ],
+      "wikiTitle": "Amazon River",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi",
+      "aliases": [
+        "river mississippi",
+        "mississippi river"
+      ],
+      "wikiTitle": "Mississippi River",
+      "manualPopularity": 5
+    },
+    {
+      "id": "yangtze",
+      "name": "Yangtze",
+      "aliases": [
+        "chang jiang",
+        "yangtze kiang",
+        "river yangtze",
+        "yangtze river",
+        "river chang jiang",
+        "chang jiang river",
+        "river yangtze kiang",
+        "yangtze kiang river"
+      ],
+      "wikiTitle": "Yangtze",
+      "manualPopularity": 4
+    },
+    {
+      "id": "missouri",
+      "name": "Missouri",
+      "aliases": [
+        "river missouri",
+        "missouri river"
+      ],
+      "wikiTitle": "Missouri River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yellow-river",
+      "name": "Yellow River",
+      "aliases": [
+        "huang he",
+        "huang ho",
+        "river huang he",
+        "huang he river",
+        "river huang ho",
+        "huang ho river"
+      ],
+      "wikiTitle": "Yellow River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mekong",
+      "name": "Mekong",
+      "aliases": [
+        "river mekong",
+        "mekong river"
+      ],
+      "wikiTitle": "Mekong",
+      "manualPopularity": 3
+    },
+    {
+      "id": "congo",
+      "name": "Congo",
+      "aliases": [
+        "zaire river",
+        "river congo",
+        "congo river"
+      ],
+      "wikiTitle": "Congo River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "niger",
+      "name": "Niger",
+      "aliases": [
+        "river niger",
+        "niger river"
+      ],
+      "wikiTitle": "Niger River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zambezi",
+      "name": "Zambezi",
+      "aliases": [
+        "zambesi",
+        "river zambezi",
+        "zambezi river",
+        "river zambesi",
+        "zambesi river"
+      ],
+      "wikiTitle": "Zambezi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "danube",
+      "name": "Danube",
+      "aliases": [
+        "river danube",
+        "danube river"
+      ],
+      "wikiTitle": "Danube",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rhine",
+      "name": "Rhine",
+      "aliases": [
+        "river rhine",
+        "rhine river"
+      ],
+      "wikiTitle": "Rhine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "thames",
+      "name": "Thames",
+      "aliases": [
+        "river thames",
+        "thames river"
+      ],
+      "wikiTitle": "River Thames",
+      "manualPopularity": 5
+    },
+    {
+      "id": "seine",
+      "name": "Seine",
+      "aliases": [
+        "river seine",
+        "seine river"
+      ],
+      "wikiTitle": "Seine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "loire",
+      "name": "Loire",
+      "aliases": [
+        "river loire",
+        "loire river"
+      ],
+      "wikiTitle": "Loire",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "aliases": [
+        "rhone",
+        "river rhône",
+        "rhône river",
+        "river rhone",
+        "rhone river"
+      ],
+      "wikiTitle": "Rhône",
+      "manualPopularity": 3
+    },
+    {
+      "id": "volga",
+      "name": "Volga",
+      "aliases": [
+        "river volga",
+        "volga river"
+      ],
+      "wikiTitle": "Volga",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ganges",
+      "name": "Ganges",
+      "aliases": [
+        "ganga",
+        "river ganges",
+        "ganges river",
+        "river ganga",
+        "ganga river"
+      ],
+      "wikiTitle": "Ganges",
+      "manualPopularity": 4
+    },
+    {
+      "id": "indus",
+      "name": "Indus",
+      "aliases": [
+        "river indus",
+        "indus river"
+      ],
+      "wikiTitle": "Indus River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brahmaputra",
+      "name": "Brahmaputra",
+      "aliases": [
+        "river brahmaputra",
+        "brahmaputra river"
+      ],
+      "wikiTitle": "Brahmaputra River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "euphrates",
+      "name": "Euphrates",
+      "aliases": [
+        "river euphrates",
+        "euphrates river"
+      ],
+      "wikiTitle": "Euphrates",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tigris",
+      "name": "Tigris",
+      "aliases": [
+        "river tigris",
+        "tigris river"
+      ],
+      "wikiTitle": "Tigris",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "aliases": [
+        "river jordan",
+        "jordan river"
+      ],
+      "wikiTitle": "Jordan River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "colorado",
+      "name": "Colorado",
+      "aliases": [
+        "river colorado",
+        "colorado river"
+      ],
+      "wikiTitle": "Colorado River",
+      "manualPopularity": 4
+    },
+    {
+      "id": "columbia",
+      "name": "Columbia",
+      "aliases": [
+        "river columbia",
+        "columbia river"
+      ],
+      "wikiTitle": "Columbia River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rio-grande",
+      "name": "Rio Grande",
+      "aliases": [
+        "rio bravo",
+        "river rio grande",
+        "rio grande river",
+        "river rio bravo",
+        "rio bravo river"
+      ],
+      "wikiTitle": "Rio Grande",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hudson",
+      "name": "Hudson",
+      "aliases": [
+        "river hudson",
+        "hudson river"
+      ],
+      "wikiTitle": "Hudson River",
+      "manualPopularity": 4
+    },
+    {
+      "id": "potomac",
+      "name": "Potomac",
+      "aliases": [
+        "river potomac",
+        "potomac river"
+      ],
+      "wikiTitle": "Potomac River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ohio",
+      "name": "Ohio",
+      "aliases": [
+        "river ohio",
+        "ohio river"
+      ],
+      "wikiTitle": "Ohio River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tennessee",
+      "name": "Tennessee",
+      "aliases": [
+        "river tennessee",
+        "tennessee river"
+      ],
+      "wikiTitle": "Tennessee River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "yukon",
+      "name": "Yukon",
+      "aliases": [
+        "river yukon",
+        "yukon river"
+      ],
+      "wikiTitle": "Yukon River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mackenzie",
+      "name": "Mackenzie",
+      "aliases": [
+        "river mackenzie",
+        "mackenzie river"
+      ],
+      "wikiTitle": "Mackenzie River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "st-lawrence",
+      "name": "St. Lawrence",
+      "aliases": [
+        "saint lawrence",
+        "river st. lawrence",
+        "st. lawrence river",
+        "river saint lawrence",
+        "saint lawrence river"
+      ],
+      "wikiTitle": "Saint Lawrence River",
+      "manualPopularity": 3
+    },
+    {
+      "id": "orinoco",
+      "name": "Orinoco",
+      "aliases": [
+        "river orinoco",
+        "orinoco river"
+      ],
+      "wikiTitle": "Orinoco",
+      "manualPopularity": 2
+    },
+    {
+      "id": "parana",
+      "name": "Paraná",
+      "aliases": [
+        "parana",
+        "river paraná",
+        "paraná river",
+        "river parana",
+        "parana river"
+      ],
+      "wikiTitle": "Paraná River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "murray",
+      "name": "Murray",
+      "aliases": [
+        "river murray",
+        "murray river"
+      ],
+      "wikiTitle": "Murray River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "darling",
+      "name": "Darling",
+      "aliases": [
+        "river darling",
+        "darling river"
+      ],
+      "wikiTitle": "Darling River",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ob",
+      "name": "Ob",
+      "aliases": [
+        "river ob",
+        "ob river"
+      ],
+      "wikiTitle": "Ob River",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yenisei",
+      "name": "Yenisei",
+      "aliases": [
+        "yenisey",
+        "river yenisei",
+        "yenisei river",
+        "river yenisey",
+        "yenisey river"
+      ],
+      "wikiTitle": "Yenisei",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "aliases": [
+        "river lena",
+        "lena river"
+      ],
+      "wikiTitle": "Lena River",
+      "manualPopularity": 1
+    },
+    {
+      "id": "amur",
+      "name": "Amur",
+      "aliases": [
+        "river amur",
+        "amur river"
+      ],
+      "wikiTitle": "Amur River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "irrawaddy",
+      "name": "Irrawaddy",
+      "aliases": [
+        "ayeyarwady",
+        "river irrawaddy",
+        "irrawaddy river",
+        "river ayeyarwady",
+        "ayeyarwady river"
+      ],
+      "wikiTitle": "Irrawaddy River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "elbe",
+      "name": "Elbe",
+      "aliases": [
+        "river elbe",
+        "elbe river"
+      ],
+      "wikiTitle": "Elbe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oder",
+      "name": "Oder",
+      "aliases": [
+        "odra",
+        "river oder",
+        "oder river",
+        "river odra",
+        "odra river"
+      ],
+      "wikiTitle": "Oder",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vistula",
+      "name": "Vistula",
+      "aliases": [
+        "wisla",
+        "river vistula",
+        "vistula river",
+        "river wisla",
+        "wisla river"
+      ],
+      "wikiTitle": "Vistula",
+      "manualPopularity": 2
+    },
+    {
+      "id": "po",
+      "name": "Po",
+      "aliases": [
+        "river po",
+        "po river"
+      ],
+      "wikiTitle": "Po (river)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tiber",
+      "name": "Tiber",
+      "aliases": [
+        "tevere",
+        "river tiber",
+        "tiber river",
+        "river tevere",
+        "tevere river"
+      ],
+      "wikiTitle": "Tiber",
+      "manualPopularity": 3
+    },
+    {
+      "id": "arno",
+      "name": "Arno",
+      "aliases": [
+        "river arno",
+        "arno river"
+      ],
+      "wikiTitle": "Arno",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ebro",
+      "name": "Ebro",
+      "aliases": [
+        "river ebro",
+        "ebro river"
+      ],
+      "wikiTitle": "Ebro",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tagus",
+      "name": "Tagus",
+      "aliases": [
+        "tajo",
+        "tejo",
+        "river tagus",
+        "tagus river",
+        "river tajo",
+        "tajo river",
+        "river tejo",
+        "tejo river"
+      ],
+      "wikiTitle": "Tagus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "douro",
+      "name": "Douro",
+      "aliases": [
+        "duero",
+        "river douro",
+        "douro river",
+        "river duero",
+        "duero river"
+      ],
+      "wikiTitle": "Douro",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dnieper",
+      "name": "Dnieper",
+      "aliases": [
+        "dnipro",
+        "river dnieper",
+        "dnieper river",
+        "river dnipro",
+        "dnipro river"
+      ],
+      "wikiTitle": "Dnieper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "don",
+      "name": "Don",
+      "aliases": [
+        "river don",
+        "don river"
+      ],
+      "wikiTitle": "Don (river)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shannon",
+      "name": "Shannon",
+      "aliases": [
+        "river shannon",
+        "shannon river"
+      ],
+      "wikiTitle": "River Shannon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "severn",
+      "name": "Severn",
+      "aliases": [
+        "river severn",
+        "severn river"
+      ],
+      "wikiTitle": "River Severn",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trent",
+      "name": "Trent",
+      "aliases": [
+        "river trent",
+        "trent river"
+      ],
+      "wikiTitle": "River Trent",
+      "manualPopularity": 2
+    },
+    {
+      "id": "liffey",
+      "name": "Liffey",
+      "aliases": [
+        "river liffey",
+        "liffey river"
+      ],
+      "wikiTitle": "River Liffey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "clyde",
+      "name": "Clyde",
+      "aliases": [
+        "river clyde",
+        "clyde river"
+      ],
+      "wikiTitle": "River Clyde",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tyne",
+      "name": "Tyne",
+      "aliases": [
+        "river tyne",
+        "tyne river"
+      ],
+      "wikiTitle": "River Tyne",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mersey",
+      "name": "Mersey",
+      "aliases": [
+        "river mersey",
+        "mersey river"
+      ],
+      "wikiTitle": "River Mersey",
+      "manualPopularity": 3
+    },
+    {
+      "id": "limpopo",
+      "name": "Limpopo",
+      "aliases": [
+        "river limpopo",
+        "limpopo river"
+      ],
+      "wikiTitle": "Limpopo River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "aliases": [
+        "river orange",
+        "orange river"
+      ],
+      "wikiTitle": "Orange River",
+      "manualPopularity": 1
+    },
+    {
+      "id": "okavango",
+      "name": "Okavango",
+      "aliases": [
+        "river okavango",
+        "okavango river"
+      ],
+      "wikiTitle": "Okavango River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snake",
+      "name": "Snake",
+      "aliases": [
+        "river snake",
+        "snake river"
+      ],
+      "wikiTitle": "Snake River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "delaware",
+      "name": "Delaware",
+      "aliases": [
+        "river delaware",
+        "delaware river"
+      ],
+      "wikiTitle": "Delaware River",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chao-phraya",
+      "name": "Chao Phraya",
+      "aliases": [
+        "river chao phraya",
+        "chao phraya river"
+      ],
+      "wikiTitle": "Chao Phraya River",
+      "manualPopularity": 1
+    },
+    {
+      "id": "salween",
+      "name": "Salween",
+      "aliases": [
+        "thanlwin",
+        "river salween",
+        "salween river",
+        "river thanlwin",
+        "thanlwin river"
+      ],
+      "wikiTitle": "Salween River",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "volta",
+      "name": "Volta",
+      "aliases": [
+        "river volta",
+        "volta river"
+      ],
+      "wikiTitle": "Volta River",
+      "manualPopularity": 1
+    }
+  ]
+}

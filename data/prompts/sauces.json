@@ -1,0 +1,520 @@
+{
+  "id": "sauces",
+  "text": "Name a sauce",
+  "category": "food",
+  "answers": [
+    {
+      "id": "ketchup",
+      "name": "Ketchup",
+      "aliases": [
+        "tomato ketchup",
+        "catsup",
+        "tomato sauce"
+      ],
+      "wikiTitle": "Ketchup",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "aliases": [
+        "mayo"
+      ],
+      "wikiTitle": "Mayonnaise",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "aliases": [],
+      "wikiTitle": "Mustard (condiment)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "barbecue-sauce",
+      "name": "Barbecue Sauce",
+      "aliases": [
+        "bbq sauce",
+        "barbeque sauce"
+      ],
+      "wikiTitle": "Barbecue Sauce",
+      "manualPopularity": 5
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy Sauce",
+      "aliases": [
+        "soya sauce"
+      ],
+      "wikiTitle": "Soy Sauce",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hot-sauce",
+      "name": "Hot Sauce",
+      "aliases": [
+        "chilli sauce",
+        "chili sauce"
+      ],
+      "wikiTitle": "Hot Sauce",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tabasco",
+      "name": "Tabasco",
+      "aliases": [
+        "tabasco sauce"
+      ],
+      "wikiTitle": "Tabasco",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sriracha",
+      "name": "Sriracha",
+      "aliases": [],
+      "wikiTitle": "Sriracha",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pesto",
+      "name": "Pesto",
+      "aliases": [],
+      "wikiTitle": "Pesto",
+      "manualPopularity": 5
+    },
+    {
+      "id": "marinara",
+      "name": "Marinara",
+      "aliases": [
+        "marinara sauce"
+      ],
+      "wikiTitle": "Marinara",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bolognese",
+      "name": "Bolognese",
+      "aliases": [
+        "ragu",
+        "ragù",
+        "bolognese sauce"
+      ],
+      "wikiTitle": "Bolognese sauce",
+      "manualPopularity": 4
+    },
+    {
+      "id": "alfredo",
+      "name": "Alfredo",
+      "aliases": [
+        "alfredo sauce"
+      ],
+      "wikiTitle": "Fettuccine Alfredo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bechamel",
+      "name": "Béchamel",
+      "aliases": [
+        "bechamel",
+        "white sauce"
+      ],
+      "wikiTitle": "Béchamel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hollandaise",
+      "name": "Hollandaise",
+      "aliases": [
+        "hollandaise sauce"
+      ],
+      "wikiTitle": "Hollandaise",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bearnaise",
+      "name": "Béarnaise",
+      "aliases": [
+        "bearnaise"
+      ],
+      "wikiTitle": "Béarnaise",
+      "manualPopularity": 3
+    },
+    {
+      "id": "veloute",
+      "name": "Velouté",
+      "aliases": [
+        "veloute"
+      ],
+      "wikiTitle": "Velouté",
+      "manualPopularity": 2
+    },
+    {
+      "id": "espagnole",
+      "name": "Espagnole",
+      "aliases": [
+        "espagnole sauce"
+      ],
+      "wikiTitle": "Espagnole",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gravy",
+      "name": "Gravy",
+      "aliases": [],
+      "wikiTitle": "Gravy",
+      "manualPopularity": 5
+    },
+    {
+      "id": "salsa",
+      "name": "Salsa",
+      "aliases": [],
+      "wikiTitle": "Salsa (sauce)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "guacamole",
+      "name": "Guacamole",
+      "aliases": [],
+      "wikiTitle": "Guacamole",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tzatziki",
+      "name": "Tzatziki",
+      "aliases": [],
+      "wikiTitle": "Tzatziki",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ranch",
+      "name": "Ranch",
+      "aliases": [
+        "ranch dressing"
+      ],
+      "wikiTitle": "Ranch",
+      "manualPopularity": 4
+    },
+    {
+      "id": "thousand-island",
+      "name": "Thousand Island",
+      "aliases": [
+        "thousand island dressing"
+      ],
+      "wikiTitle": "Thousand Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "caesar-dressing",
+      "name": "Caesar Dressing",
+      "aliases": [],
+      "wikiTitle": "Caesar Dressing",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vinaigrette",
+      "name": "Vinaigrette",
+      "aliases": [],
+      "wikiTitle": "Vinaigrette",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tartar-sauce",
+      "name": "Tartar Sauce",
+      "aliases": [
+        "tartare sauce"
+      ],
+      "wikiTitle": "Tartar Sauce",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cocktail-sauce",
+      "name": "Cocktail Sauce",
+      "aliases": [
+        "marie rose sauce",
+        "marie rose"
+      ],
+      "wikiTitle": "Cocktail Sauce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "worcestershire-sauce",
+      "name": "Worcestershire Sauce",
+      "aliases": [
+        "worcester sauce",
+        "worcestershire"
+      ],
+      "wikiTitle": "Worcestershire Sauce",
+      "manualPopularity": 4
+    },
+    {
+      "id": "teriyaki",
+      "name": "Teriyaki",
+      "aliases": [
+        "teriyaki sauce"
+      ],
+      "wikiTitle": "Teriyaki",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hoisin",
+      "name": "Hoisin",
+      "aliases": [
+        "hoisin sauce"
+      ],
+      "wikiTitle": "Hoisin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oyster-sauce",
+      "name": "Oyster Sauce",
+      "aliases": [],
+      "wikiTitle": "Oyster Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fish-sauce",
+      "name": "Fish Sauce",
+      "aliases": [],
+      "wikiTitle": "Fish Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sweet-chili-sauce",
+      "name": "Sweet Chili Sauce",
+      "aliases": [
+        "sweet chilli sauce"
+      ],
+      "wikiTitle": "Sweet Chili Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chimichurri",
+      "name": "Chimichurri",
+      "aliases": [],
+      "wikiTitle": "Chimichurri",
+      "manualPopularity": 3
+    },
+    {
+      "id": "romesco",
+      "name": "Romesco",
+      "aliases": [],
+      "wikiTitle": "Romesco",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aioli",
+      "name": "Aioli",
+      "aliases": [
+        "aïoli"
+      ],
+      "wikiTitle": "Aioli",
+      "manualPopularity": 3
+    },
+    {
+      "id": "harissa",
+      "name": "Harissa",
+      "aliases": [],
+      "wikiTitle": "Harissa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mole",
+      "name": "Mole",
+      "aliases": [],
+      "wikiTitle": "Mole (sauce)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gochujang",
+      "name": "Gochujang",
+      "aliases": [],
+      "wikiTitle": "Gochujang",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ponzu",
+      "name": "Ponzu",
+      "aliases": [],
+      "wikiTitle": "Ponzu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tonkatsu-sauce",
+      "name": "Tonkatsu Sauce",
+      "aliases": [],
+      "wikiTitle": "Tonkatsu Sauce",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bread-sauce",
+      "name": "Bread Sauce",
+      "aliases": [],
+      "wikiTitle": "Bread Sauce",
+      "manualPopularity": 1
+    },
+    {
+      "id": "apple-sauce",
+      "name": "Apple Sauce",
+      "aliases": [
+        "applesauce"
+      ],
+      "wikiTitle": "Apple Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cranberry-sauce",
+      "name": "Cranberry Sauce",
+      "aliases": [],
+      "wikiTitle": "Cranberry Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mint-sauce",
+      "name": "Mint Sauce",
+      "aliases": [],
+      "wikiTitle": "Mint Sauce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "horseradish-sauce",
+      "name": "Horseradish Sauce",
+      "aliases": [],
+      "wikiTitle": "Horseradish Sauce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "peanut-sauce",
+      "name": "Peanut Sauce",
+      "aliases": [
+        "satay sauce",
+        "satay"
+      ],
+      "wikiTitle": "Peanut Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "salsa-verde",
+      "name": "Salsa Verde",
+      "aliases": [],
+      "wikiTitle": "Salsa Verde",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pico-de-gallo",
+      "name": "Pico de Gallo",
+      "aliases": [],
+      "wikiTitle": "Pico de Gallo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "puttanesca",
+      "name": "Puttanesca",
+      "aliases": [],
+      "wikiTitle": "Puttanesca",
+      "manualPopularity": 2
+    },
+    {
+      "id": "carbonara",
+      "name": "Carbonara",
+      "aliases": [],
+      "wikiTitle": "Carbonara",
+      "manualPopularity": 4
+    },
+    {
+      "id": "arrabbiata",
+      "name": "Arrabbiata",
+      "aliases": [
+        "arrabiata"
+      ],
+      "wikiTitle": "Arrabbiata",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vodka-sauce",
+      "name": "Vodka Sauce",
+      "aliases": [],
+      "wikiTitle": "Vodka Sauce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "beurre-blanc",
+      "name": "Beurre Blanc",
+      "aliases": [],
+      "wikiTitle": "Beurre Blanc",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bordelaise",
+      "name": "Bordelaise",
+      "aliases": [
+        "bordelaise sauce"
+      ],
+      "wikiTitle": "Bordelaise",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mornay",
+      "name": "Mornay",
+      "aliases": [
+        "mornay sauce"
+      ],
+      "wikiTitle": "Mornay",
+      "manualPopularity": 1
+    },
+    {
+      "id": "xo-sauce",
+      "name": "XO Sauce",
+      "aliases": [],
+      "wikiTitle": "XO Sauce",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "buffalo-sauce",
+      "name": "Buffalo Sauce",
+      "aliases": [
+        "buffalo"
+      ],
+      "wikiTitle": "Buffalo Sauce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brown-sauce",
+      "name": "Brown Sauce",
+      "aliases": [
+        "hp sauce"
+      ],
+      "wikiTitle": "Brown Sauce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "piri-piri",
+      "name": "Piri Piri",
+      "aliases": [
+        "peri peri",
+        "peri-peri",
+        "piri-piri"
+      ],
+      "wikiTitle": "Piri Piri",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sauce-gribiche",
+      "name": "Sauce Gribiche",
+      "aliases": [
+        "gribiche"
+      ],
+      "wikiTitle": "Sauce Gribiche",
+      "manualPopularity": 1
+    },
+    {
+      "id": "remoulade",
+      "name": "Remoulade",
+      "aliases": [
+        "rémoulade"
+      ],
+      "wikiTitle": "Remoulade",
+      "manualPopularity": 1
+    }
+  ]
+}

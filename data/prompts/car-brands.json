@@ -1,0 +1,668 @@
+{
+  "id": "car-brands",
+  "text": "Name a car brand",
+  "category": "vehicles",
+  "notes": "Car manufacturers and marques, current or defunct.",
+  "answers": [
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "aliases": [],
+      "wikiTitle": "Toyota",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "aliases": [],
+      "wikiTitle": "Ford Motor Company",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chevrolet",
+      "name": "Chevrolet",
+      "aliases": [
+        "chevy"
+      ],
+      "wikiTitle": "Chevrolet",
+      "manualPopularity": 5
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "aliases": [],
+      "wikiTitle": "Honda",
+      "manualPopularity": 5
+    },
+    {
+      "id": "nissan",
+      "name": "Nissan",
+      "aliases": [],
+      "wikiTitle": "Nissan",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "aliases": [],
+      "wikiTitle": "BMW",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mercedes-benz",
+      "name": "Mercedes-Benz",
+      "aliases": [
+        "mercedes",
+        "merc",
+        "benz"
+      ],
+      "wikiTitle": "Mercedes-Benz",
+      "manualPopularity": 5
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "aliases": [],
+      "wikiTitle": "Audi",
+      "manualPopularity": 5
+    },
+    {
+      "id": "volkswagen",
+      "name": "Volkswagen",
+      "aliases": [
+        "vw"
+      ],
+      "wikiTitle": "Volkswagen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "aliases": [],
+      "wikiTitle": "Porsche",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "aliases": [],
+      "wikiTitle": "Ferrari",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini",
+      "aliases": [
+        "lambo"
+      ],
+      "wikiTitle": "Lamborghini",
+      "manualPopularity": 5
+    },
+    {
+      "id": "maserati",
+      "name": "Maserati",
+      "aliases": [],
+      "wikiTitle": "Maserati",
+      "manualPopularity": 4
+    },
+    {
+      "id": "alfa-romeo",
+      "name": "Alfa Romeo",
+      "aliases": [],
+      "wikiTitle": "Alfa Romeo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fiat",
+      "name": "Fiat",
+      "aliases": [],
+      "wikiTitle": "Fiat",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lancia",
+      "name": "Lancia",
+      "aliases": [],
+      "wikiTitle": "Lancia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jeep",
+      "name": "Jeep",
+      "aliases": [],
+      "wikiTitle": "Jeep",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dodge",
+      "name": "Dodge",
+      "aliases": [],
+      "wikiTitle": "Dodge",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chrysler",
+      "name": "Chrysler",
+      "aliases": [],
+      "wikiTitle": "Chrysler",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ram",
+      "name": "Ram",
+      "aliases": [
+        "ram trucks"
+      ],
+      "wikiTitle": "Ram Trucks",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac",
+      "aliases": [],
+      "wikiTitle": "Cadillac",
+      "manualPopularity": 4
+    },
+    {
+      "id": "buick",
+      "name": "Buick",
+      "aliases": [],
+      "wikiTitle": "Buick",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gmc",
+      "name": "GMC",
+      "aliases": [],
+      "wikiTitle": "GMC (marque)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lincoln",
+      "name": "Lincoln",
+      "aliases": [],
+      "wikiTitle": "Lincoln Motor Company",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "aliases": [],
+      "wikiTitle": "Tesla, Inc.",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rivian",
+      "name": "Rivian",
+      "aliases": [],
+      "wikiTitle": "Rivian",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lucid",
+      "name": "Lucid",
+      "aliases": [
+        "lucid motors"
+      ],
+      "wikiTitle": "Lucid Motors",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hyundai",
+      "name": "Hyundai",
+      "aliases": [],
+      "wikiTitle": "Hyundai Motor Company",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kia",
+      "name": "Kia",
+      "aliases": [],
+      "wikiTitle": "Kia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "genesis",
+      "name": "Genesis",
+      "aliases": [],
+      "wikiTitle": "Genesis Motor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "aliases": [],
+      "wikiTitle": "Mazda",
+      "manualPopularity": 4
+    },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "aliases": [],
+      "wikiTitle": "Subaru",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mitsubishi",
+      "name": "Mitsubishi",
+      "aliases": [],
+      "wikiTitle": "Mitsubishi Motors",
+      "manualPopularity": 4
+    },
+    {
+      "id": "suzuki",
+      "name": "Suzuki",
+      "aliases": [],
+      "wikiTitle": "Suzuki",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "aliases": [],
+      "wikiTitle": "Lexus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "infiniti",
+      "name": "Infiniti",
+      "aliases": [],
+      "wikiTitle": "Infiniti",
+      "manualPopularity": 3
+    },
+    {
+      "id": "acura",
+      "name": "Acura",
+      "aliases": [],
+      "wikiTitle": "Acura",
+      "manualPopularity": 3
+    },
+    {
+      "id": "volvo",
+      "name": "Volvo",
+      "aliases": [],
+      "wikiTitle": "Volvo Cars",
+      "manualPopularity": 4
+    },
+    {
+      "id": "saab",
+      "name": "Saab",
+      "aliases": [],
+      "wikiTitle": "Saab Automobile",
+      "manualPopularity": 3
+    },
+    {
+      "id": "polestar",
+      "name": "Polestar",
+      "aliases": [],
+      "wikiTitle": "Polestar",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "aliases": [],
+      "wikiTitle": "Jaguar Cars",
+      "manualPopularity": 4
+    },
+    {
+      "id": "land-rover",
+      "name": "Land Rover",
+      "aliases": [
+        "range rover"
+      ],
+      "wikiTitle": "Land Rover",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mini",
+      "name": "Mini",
+      "aliases": [],
+      "wikiTitle": "Mini (marque)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rolls-royce",
+      "name": "Rolls-Royce",
+      "aliases": [
+        "rolls royce"
+      ],
+      "wikiTitle": "Rolls-Royce Motor Cars",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bentley",
+      "name": "Bentley",
+      "aliases": [],
+      "wikiTitle": "Bentley",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aston-martin",
+      "name": "Aston Martin",
+      "aliases": [],
+      "wikiTitle": "Aston Martin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "aliases": [],
+      "wikiTitle": "McLaren Automotive",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus",
+      "aliases": [],
+      "wikiTitle": "Lotus Cars",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bugatti",
+      "name": "Bugatti",
+      "aliases": [],
+      "wikiTitle": "Bugatti",
+      "manualPopularity": 4
+    },
+    {
+      "id": "peugeot",
+      "name": "Peugeot",
+      "aliases": [],
+      "wikiTitle": "Peugeot",
+      "manualPopularity": 3
+    },
+    {
+      "id": "renault",
+      "name": "Renault",
+      "aliases": [],
+      "wikiTitle": "Renault",
+      "manualPopularity": 3
+    },
+    {
+      "id": "citroen",
+      "name": "Citroën",
+      "aliases": [
+        "citroen"
+      ],
+      "wikiTitle": "Citroën",
+      "manualPopularity": 3
+    },
+    {
+      "id": "skoda",
+      "name": "Škoda",
+      "aliases": [
+        "skoda"
+      ],
+      "wikiTitle": "Škoda Auto",
+      "manualPopularity": 3
+    },
+    {
+      "id": "seat",
+      "name": "SEAT",
+      "aliases": [],
+      "wikiTitle": "SEAT",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cupra",
+      "name": "Cupra",
+      "aliases": [],
+      "wikiTitle": "Cupra",
+      "manualPopularity": 1
+    },
+    {
+      "id": "opel",
+      "name": "Opel",
+      "aliases": [],
+      "wikiTitle": "Opel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vauxhall",
+      "name": "Vauxhall",
+      "aliases": [],
+      "wikiTitle": "Vauxhall Motors",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dacia",
+      "name": "Dacia",
+      "aliases": [],
+      "wikiTitle": "Dacia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lada",
+      "name": "Lada",
+      "aliases": [],
+      "wikiTitle": "Lada",
+      "manualPopularity": 2
+    },
+    {
+      "id": "byd",
+      "name": "BYD",
+      "aliases": [],
+      "wikiTitle": "BYD Auto",
+      "manualPopularity": 3
+    },
+    {
+      "id": "geely",
+      "name": "Geely",
+      "aliases": [],
+      "wikiTitle": "Geely",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nio",
+      "name": "Nio",
+      "aliases": [],
+      "wikiTitle": "Nio Inc.",
+      "manualPopularity": 1
+    },
+    {
+      "id": "great-wall",
+      "name": "Great Wall",
+      "aliases": [
+        "great wall motor"
+      ],
+      "wikiTitle": "Great Wall Motor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chery",
+      "name": "Chery",
+      "aliases": [],
+      "wikiTitle": "Chery",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tata",
+      "name": "Tata",
+      "aliases": [
+        "tata motors"
+      ],
+      "wikiTitle": "Tata Motors",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mahindra",
+      "name": "Mahindra",
+      "aliases": [],
+      "wikiTitle": "Mahindra & Mahindra",
+      "manualPopularity": 2
+    },
+    {
+      "id": "proton",
+      "name": "Proton",
+      "aliases": [],
+      "wikiTitle": "Proton Holdings",
+      "manualPopularity": 1
+    },
+    {
+      "id": "holden",
+      "name": "Holden",
+      "aliases": [],
+      "wikiTitle": "Holden",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pontiac",
+      "name": "Pontiac",
+      "aliases": [],
+      "wikiTitle": "Pontiac",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oldsmobile",
+      "name": "Oldsmobile",
+      "aliases": [],
+      "wikiTitle": "Oldsmobile",
+      "manualPopularity": 2
+    },
+    {
+      "id": "plymouth",
+      "name": "Plymouth",
+      "aliases": [],
+      "wikiTitle": "Plymouth (automobile)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "aliases": [],
+      "wikiTitle": "Saturn Corporation",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hummer",
+      "name": "Hummer",
+      "aliases": [],
+      "wikiTitle": "Hummer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "delorean",
+      "name": "DeLorean",
+      "aliases": [],
+      "wikiTitle": "DeLorean Motor Company",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "koenigsegg",
+      "name": "Koenigsegg",
+      "aliases": [],
+      "wikiTitle": "Koenigsegg",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pagani",
+      "name": "Pagani",
+      "aliases": [],
+      "wikiTitle": "Pagani (company)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rimac",
+      "name": "Rimac",
+      "aliases": [],
+      "wikiTitle": "Rimac Automobili",
+      "manualPopularity": 1
+    },
+    {
+      "id": "smart",
+      "name": "Smart",
+      "aliases": [],
+      "wikiTitle": "Smart (marque)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "daihatsu",
+      "name": "Daihatsu",
+      "aliases": [],
+      "wikiTitle": "Daihatsu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "isuzu",
+      "name": "Isuzu",
+      "aliases": [],
+      "wikiTitle": "Isuzu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "scion",
+      "name": "Scion",
+      "aliases": [],
+      "wikiTitle": "Scion (automobile)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trabant",
+      "name": "Trabant",
+      "aliases": [],
+      "wikiTitle": "Trabant",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "morgan",
+      "name": "Morgan",
+      "aliases": [],
+      "wikiTitle": "Morgan Motor Company",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tvr",
+      "name": "TVR",
+      "aliases": [],
+      "wikiTitle": "TVR",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine",
+      "aliases": [],
+      "wikiTitle": "Alpine (automobile)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "abarth",
+      "name": "Abarth",
+      "aliases": [],
+      "wikiTitle": "Abarth",
+      "manualPopularity": 1
+    },
+    {
+      "id": "maybach",
+      "name": "Maybach",
+      "aliases": [],
+      "wikiTitle": "Maybach",
+      "manualPopularity": 2
+    },
+    {
+      "id": "studebaker",
+      "name": "Studebaker",
+      "aliases": [],
+      "wikiTitle": "Studebaker",
+      "manualPopularity": 1
+    },
+    {
+      "id": "amc",
+      "name": "AMC",
+      "aliases": [
+        "american motors"
+      ],
+      "wikiTitle": "American Motors Corporation",
+      "manualPopularity": 1
+    },
+    {
+      "id": "packard",
+      "name": "Packard",
+      "aliases": [],
+      "wikiTitle": "Packard",
+      "manualPopularity": 1
+    }
+  ]
+}

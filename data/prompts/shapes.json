@@ -1,0 +1,404 @@
+{
+  "id": "shapes",
+  "text": "Name a shape",
+  "category": "science",
+  "answers": [
+    {
+      "id": "circle",
+      "name": "Circle",
+      "aliases": [],
+      "wikiTitle": "Circle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "aliases": [],
+      "wikiTitle": "Square",
+      "manualPopularity": 5
+    },
+    {
+      "id": "triangle",
+      "name": "Triangle",
+      "aliases": [],
+      "wikiTitle": "Triangle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rectangle",
+      "name": "Rectangle",
+      "aliases": [],
+      "wikiTitle": "Rectangle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pentagon",
+      "name": "Pentagon",
+      "aliases": [],
+      "wikiTitle": "Pentagon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hexagon",
+      "name": "Hexagon",
+      "aliases": [],
+      "wikiTitle": "Hexagon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "heptagon",
+      "name": "Heptagon",
+      "aliases": [
+        "septagon"
+      ],
+      "wikiTitle": "Heptagon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "octagon",
+      "name": "Octagon",
+      "aliases": [],
+      "wikiTitle": "Octagon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "nonagon",
+      "name": "Nonagon",
+      "aliases": [
+        "enneagon"
+      ],
+      "wikiTitle": "Nonagon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "decagon",
+      "name": "Decagon",
+      "aliases": [],
+      "wikiTitle": "Decagon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dodecagon",
+      "name": "Dodecagon",
+      "aliases": [],
+      "wikiTitle": "Dodecagon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oval",
+      "name": "Oval",
+      "aliases": [],
+      "wikiTitle": "Oval",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ellipse",
+      "name": "Ellipse",
+      "aliases": [],
+      "wikiTitle": "Ellipse",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhombus",
+      "name": "Rhombus",
+      "aliases": [
+        "rhomb"
+      ],
+      "wikiTitle": "Rhombus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "parallelogram",
+      "name": "Parallelogram",
+      "aliases": [],
+      "wikiTitle": "Parallelogram",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trapezoid",
+      "name": "Trapezoid",
+      "aliases": [
+        "trapezium"
+      ],
+      "wikiTitle": "Trapezoid",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kite",
+      "name": "Kite",
+      "aliases": [],
+      "wikiTitle": "Kite (geometry)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "star",
+      "name": "Star",
+      "aliases": [],
+      "wikiTitle": "Star polygon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "aliases": [],
+      "wikiTitle": "Heart symbol",
+      "manualPopularity": 4
+    },
+    {
+      "id": "crescent",
+      "name": "Crescent",
+      "aliases": [],
+      "wikiTitle": "Crescent",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cross",
+      "name": "Cross",
+      "aliases": [],
+      "wikiTitle": "Cross",
+      "manualPopularity": 2
+    },
+    {
+      "id": "semicircle",
+      "name": "Semicircle",
+      "aliases": [],
+      "wikiTitle": "Semicircle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sphere",
+      "name": "Sphere",
+      "aliases": [],
+      "wikiTitle": "Sphere",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cube",
+      "name": "Cube",
+      "aliases": [],
+      "wikiTitle": "Cube",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cylinder",
+      "name": "Cylinder",
+      "aliases": [],
+      "wikiTitle": "Cylinder",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cone",
+      "name": "Cone",
+      "aliases": [],
+      "wikiTitle": "Cone",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pyramid",
+      "name": "Pyramid",
+      "aliases": [],
+      "wikiTitle": "Pyramid (geometry)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "prism",
+      "name": "Prism",
+      "aliases": [],
+      "wikiTitle": "Prism (geometry)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cuboid",
+      "name": "Cuboid",
+      "aliases": [],
+      "wikiTitle": "Cuboid",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tetrahedron",
+      "name": "Tetrahedron",
+      "aliases": [],
+      "wikiTitle": "Tetrahedron",
+      "manualPopularity": 2
+    },
+    {
+      "id": "octahedron",
+      "name": "Octahedron",
+      "aliases": [],
+      "wikiTitle": "Octahedron",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dodecahedron",
+      "name": "Dodecahedron",
+      "aliases": [],
+      "wikiTitle": "Dodecahedron",
+      "manualPopularity": 2
+    },
+    {
+      "id": "icosahedron",
+      "name": "Icosahedron",
+      "aliases": [],
+      "wikiTitle": "Icosahedron",
+      "manualPopularity": 1
+    },
+    {
+      "id": "torus",
+      "name": "Torus",
+      "aliases": [],
+      "wikiTitle": "Torus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hemisphere",
+      "name": "Hemisphere",
+      "aliases": [],
+      "wikiTitle": "Sphere",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ellipsoid",
+      "name": "Ellipsoid",
+      "aliases": [],
+      "wikiTitle": "Ellipsoid",
+      "manualPopularity": 1
+    },
+    {
+      "id": "spiral",
+      "name": "Spiral",
+      "aliases": [],
+      "wikiTitle": "Spiral",
+      "manualPopularity": 2
+    },
+    {
+      "id": "helix",
+      "name": "Helix",
+      "aliases": [],
+      "wikiTitle": "Helix",
+      "manualPopularity": 1
+    },
+    {
+      "id": "polygon",
+      "name": "Polygon",
+      "aliases": [],
+      "wikiTitle": "Polygon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "quadrilateral",
+      "name": "Quadrilateral",
+      "aliases": [],
+      "wikiTitle": "Quadrilateral",
+      "manualPopularity": 2
+    },
+    {
+      "id": "annulus",
+      "name": "Annulus",
+      "aliases": [
+        "ring"
+      ],
+      "wikiTitle": "Annulus (mathematics)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pentagram",
+      "name": "Pentagram",
+      "aliases": [],
+      "wikiTitle": "Pentagram",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hexagram",
+      "name": "Hexagram",
+      "aliases": [],
+      "wikiTitle": "Hexagram",
+      "manualPopularity": 1
+    },
+    {
+      "id": "reuleaux-triangle",
+      "name": "Reuleaux triangle",
+      "aliases": [],
+      "wikiTitle": "Reuleaux triangle",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "lune",
+      "name": "Lune",
+      "aliases": [],
+      "wikiTitle": "Lune (geometry)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rhomboid",
+      "name": "Rhomboid",
+      "aliases": [],
+      "wikiTitle": "Rhomboid",
+      "manualPopularity": 1
+    },
+    {
+      "id": "frustum",
+      "name": "Frustum",
+      "aliases": [],
+      "wikiTitle": "Frustum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "aliases": [],
+      "wikiTitle": "Rhombus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "arrow",
+      "name": "Arrow",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "trefoil",
+      "name": "Trefoil",
+      "aliases": [],
+      "wikiTitle": "Trefoil",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scalene-triangle",
+      "name": "Scalene triangle",
+      "aliases": [
+        "scalene"
+      ],
+      "wikiTitle": "Scalene triangle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "equilateral-triangle",
+      "name": "Equilateral triangle",
+      "aliases": [
+        "equilateral"
+      ],
+      "wikiTitle": "Equilateral triangle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "isosceles-triangle",
+      "name": "Isosceles triangle",
+      "aliases": [
+        "isosceles"
+      ],
+      "wikiTitle": "Isosceles triangle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "right-triangle",
+      "name": "Right triangle",
+      "aliases": [
+        "right angled triangle",
+        "right-angled triangle"
+      ],
+      "wikiTitle": "Right triangle",
+      "manualPopularity": 2
+    }
+  ]
+}

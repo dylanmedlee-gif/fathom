@@ -1,0 +1,415 @@
+{
+  "id": "cat-breeds",
+  "text": "Name a cat breed",
+  "category": "animals",
+  "notes": "Recognised breeds. Coat patterns like tabby or calico don't count.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "persian",
+      "name": "Persian",
+      "aliases": [],
+      "wikiTitle": "Persian cat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "siamese",
+      "name": "Siamese",
+      "aliases": [],
+      "wikiTitle": "Siamese cat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "maine-coon",
+      "name": "Maine Coon",
+      "aliases": [],
+      "wikiTitle": "Maine Coon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ragdoll",
+      "name": "Ragdoll",
+      "aliases": [],
+      "wikiTitle": "Ragdoll",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bengal",
+      "name": "Bengal",
+      "aliases": [],
+      "wikiTitle": "Bengal cat",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sphynx",
+      "name": "Sphynx",
+      "aliases": [
+        "sphinx"
+      ],
+      "wikiTitle": "Sphynx cat",
+      "manualPopularity": 4
+    },
+    {
+      "id": "british-shorthair",
+      "name": "British Shorthair",
+      "aliases": [],
+      "wikiTitle": "British Shorthair",
+      "manualPopularity": 4
+    },
+    {
+      "id": "american-shorthair",
+      "name": "American Shorthair",
+      "aliases": [],
+      "wikiTitle": "American Shorthair",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scottish-fold",
+      "name": "Scottish Fold",
+      "aliases": [],
+      "wikiTitle": "Scottish Fold",
+      "manualPopularity": 4
+    },
+    {
+      "id": "abyssinian",
+      "name": "Abyssinian",
+      "aliases": [],
+      "wikiTitle": "Abyssinian cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "russian-blue",
+      "name": "Russian Blue",
+      "aliases": [],
+      "wikiTitle": "Russian Blue",
+      "manualPopularity": 3
+    },
+    {
+      "id": "birman",
+      "name": "Birman",
+      "aliases": [],
+      "wikiTitle": "Birman",
+      "manualPopularity": 2
+    },
+    {
+      "id": "burmese",
+      "name": "Burmese",
+      "aliases": [],
+      "wikiTitle": "Burmese cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "norwegian-forest-cat",
+      "name": "Norwegian Forest Cat",
+      "aliases": [
+        "wegie"
+      ],
+      "wikiTitle": "Norwegian Forest Cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "siberian",
+      "name": "Siberian",
+      "aliases": [],
+      "wikiTitle": "Siberian cat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "devon-rex",
+      "name": "Devon Rex",
+      "aliases": [],
+      "wikiTitle": "Devon Rex",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cornish-rex",
+      "name": "Cornish Rex",
+      "aliases": [],
+      "wikiTitle": "Cornish Rex",
+      "manualPopularity": 2
+    },
+    {
+      "id": "selkirk-rex",
+      "name": "Selkirk Rex",
+      "aliases": [],
+      "wikiTitle": "Selkirk Rex",
+      "manualPopularity": 1
+    },
+    {
+      "id": "exotic-shorthair",
+      "name": "Exotic Shorthair",
+      "aliases": [],
+      "wikiTitle": "Exotic Shorthair",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oriental-shorthair",
+      "name": "Oriental Shorthair",
+      "aliases": [],
+      "wikiTitle": "Oriental Shorthair",
+      "manualPopularity": 2
+    },
+    {
+      "id": "himalayan",
+      "name": "Himalayan",
+      "aliases": [],
+      "wikiTitle": "Himalayan cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tonkinese",
+      "name": "Tonkinese",
+      "aliases": [],
+      "wikiTitle": "Tonkinese cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "balinese",
+      "name": "Balinese",
+      "aliases": [],
+      "wikiTitle": "Balinese cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "somali",
+      "name": "Somali",
+      "aliases": [],
+      "wikiTitle": "Somali cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "manx",
+      "name": "Manx",
+      "aliases": [],
+      "wikiTitle": "Manx cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "japanese-bobtail",
+      "name": "Japanese Bobtail",
+      "aliases": [],
+      "wikiTitle": "Japanese Bobtail",
+      "manualPopularity": 1
+    },
+    {
+      "id": "american-bobtail",
+      "name": "American Bobtail",
+      "aliases": [],
+      "wikiTitle": "American Bobtail",
+      "manualPopularity": 1
+    },
+    {
+      "id": "turkish-angora",
+      "name": "Turkish Angora",
+      "aliases": [],
+      "wikiTitle": "Turkish Angora",
+      "manualPopularity": 2
+    },
+    {
+      "id": "turkish-van",
+      "name": "Turkish Van",
+      "aliases": [],
+      "wikiTitle": "Turkish Van",
+      "manualPopularity": 2
+    },
+    {
+      "id": "egyptian-mau",
+      "name": "Egyptian Mau",
+      "aliases": [],
+      "wikiTitle": "Egyptian Mau",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ocicat",
+      "name": "Ocicat",
+      "aliases": [],
+      "wikiTitle": "Ocicat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "savannah",
+      "name": "Savannah",
+      "aliases": [],
+      "wikiTitle": "Savannah cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chartreux",
+      "name": "Chartreux",
+      "aliases": [],
+      "wikiTitle": "Chartreux",
+      "manualPopularity": 1
+    },
+    {
+      "id": "havana-brown",
+      "name": "Havana Brown",
+      "aliases": [],
+      "wikiTitle": "Havana Brown",
+      "manualPopularity": 1
+    },
+    {
+      "id": "korat",
+      "name": "Korat",
+      "aliases": [],
+      "wikiTitle": "Korat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "singapura",
+      "name": "Singapura",
+      "aliases": [],
+      "wikiTitle": "Singapura cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "laperm",
+      "name": "LaPerm",
+      "aliases": [
+        "la perm"
+      ],
+      "wikiTitle": "LaPerm",
+      "manualPopularity": 1
+    },
+    {
+      "id": "munchkin",
+      "name": "Munchkin",
+      "aliases": [],
+      "wikiTitle": "Munchkin cat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "american-curl",
+      "name": "American Curl",
+      "aliases": [],
+      "wikiTitle": "American Curl",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bombay",
+      "name": "Bombay",
+      "aliases": [],
+      "wikiTitle": "Bombay cat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nebelung",
+      "name": "Nebelung",
+      "aliases": [],
+      "wikiTitle": "Nebelung",
+      "manualPopularity": 1
+    },
+    {
+      "id": "peterbald",
+      "name": "Peterbald",
+      "aliases": [],
+      "wikiTitle": "Peterbald",
+      "manualPopularity": 1
+    },
+    {
+      "id": "donskoy",
+      "name": "Donskoy",
+      "aliases": [
+        "don sphynx"
+      ],
+      "wikiTitle": "Donskoy cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ragamuffin",
+      "name": "Ragamuffin",
+      "aliases": [],
+      "wikiTitle": "Ragamuffin cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "snowshoe",
+      "name": "Snowshoe",
+      "aliases": [],
+      "wikiTitle": "Snowshoe cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "toyger",
+      "name": "Toyger",
+      "aliases": [],
+      "wikiTitle": "Toyger",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lykoi",
+      "name": "Lykoi",
+      "aliases": [
+        "werewolf cat"
+      ],
+      "wikiTitle": "Lykoi",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "kurilian-bobtail",
+      "name": "Kurilian Bobtail",
+      "aliases": [],
+      "wikiTitle": "Kurilian Bobtail",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chausie",
+      "name": "Chausie",
+      "aliases": [],
+      "wikiTitle": "Chausie",
+      "manualPopularity": 1
+    },
+    {
+      "id": "khao-manee",
+      "name": "Khao Manee",
+      "aliases": [],
+      "wikiTitle": "Khao Manee",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sokoke",
+      "name": "Sokoke",
+      "aliases": [],
+      "wikiTitle": "Sokoke",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pixie-bob",
+      "name": "Pixie-bob",
+      "aliases": [
+        "pixiebob",
+        "pixie bob"
+      ],
+      "wikiTitle": "Pixie-bob",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cymric",
+      "name": "Cymric",
+      "aliases": [],
+      "wikiTitle": "Cymric cat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "burmilla",
+      "name": "Burmilla",
+      "aliases": [],
+      "wikiTitle": "Burmilla",
+      "manualPopularity": 1
+    },
+    {
+      "id": "australian-mist",
+      "name": "Australian Mist",
+      "aliases": [],
+      "wikiTitle": "Australian Mist",
+      "manualPopularity": 1
+    },
+    {
+      "id": "european-shorthair",
+      "name": "European Shorthair",
+      "aliases": [],
+      "wikiTitle": "European Shorthair",
+      "manualPopularity": 1
+    }
+  ]
+}

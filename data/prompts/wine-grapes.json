@@ -1,0 +1,471 @@
+{
+  "id": "wine-grapes",
+  "text": "Name a wine grape variety",
+  "category": "food",
+  "answers": [
+    {
+      "id": "chardonnay",
+      "name": "Chardonnay",
+      "aliases": [],
+      "wikiTitle": "Chardonnay",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cabernet-sauvignon",
+      "name": "Cabernet Sauvignon",
+      "aliases": [
+        "cabernet",
+        "cab sav",
+        "cab sauv"
+      ],
+      "wikiTitle": "Cabernet Sauvignon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "merlot",
+      "name": "Merlot",
+      "aliases": [],
+      "wikiTitle": "Merlot",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pinot-noir",
+      "name": "Pinot Noir",
+      "aliases": [],
+      "wikiTitle": "Pinot Noir",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sauvignon-blanc",
+      "name": "Sauvignon Blanc",
+      "aliases": [
+        "sauv blanc"
+      ],
+      "wikiTitle": "Sauvignon Blanc",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pinot-grigio",
+      "name": "Pinot Grigio",
+      "aliases": [
+        "pinot gris"
+      ],
+      "wikiTitle": "Pinot gris",
+      "manualPopularity": 4
+    },
+    {
+      "id": "riesling",
+      "name": "Riesling",
+      "aliases": [],
+      "wikiTitle": "Riesling",
+      "manualPopularity": 4
+    },
+    {
+      "id": "syrah",
+      "name": "Syrah",
+      "aliases": [
+        "shiraz"
+      ],
+      "wikiTitle": "Syrah",
+      "manualPopularity": 4
+    },
+    {
+      "id": "zinfandel",
+      "name": "Zinfandel",
+      "aliases": [
+        "primitivo",
+        "zin"
+      ],
+      "wikiTitle": "Zinfandel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "malbec",
+      "name": "Malbec",
+      "aliases": [],
+      "wikiTitle": "Malbec",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grenache",
+      "name": "Grenache",
+      "aliases": [
+        "garnacha"
+      ],
+      "wikiTitle": "Grenache",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tempranillo",
+      "name": "Tempranillo",
+      "aliases": [],
+      "wikiTitle": "Tempranillo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sangiovese",
+      "name": "Sangiovese",
+      "aliases": [],
+      "wikiTitle": "Sangiovese",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nebbiolo",
+      "name": "Nebbiolo",
+      "aliases": [],
+      "wikiTitle": "Nebbiolo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barbera",
+      "name": "Barbera",
+      "aliases": [],
+      "wikiTitle": "Barbera",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chenin-blanc",
+      "name": "Chenin Blanc",
+      "aliases": [],
+      "wikiTitle": "Chenin Blanc",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gewurztraminer",
+      "name": "Gewürztraminer",
+      "aliases": [
+        "gewurztraminer",
+        "traminer"
+      ],
+      "wikiTitle": "Gewürztraminer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "viognier",
+      "name": "Viognier",
+      "aliases": [],
+      "wikiTitle": "Viognier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "semillon",
+      "name": "Sémillon",
+      "aliases": [
+        "semillon"
+      ],
+      "wikiTitle": "Sémillon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "muscat",
+      "name": "Muscat",
+      "aliases": [
+        "moscato",
+        "muscat blanc",
+        "muscadel"
+      ],
+      "wikiTitle": "Muscat (grape)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gamay",
+      "name": "Gamay",
+      "aliases": [],
+      "wikiTitle": "Gamay",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cabernet-franc",
+      "name": "Cabernet Franc",
+      "aliases": [],
+      "wikiTitle": "Cabernet Franc",
+      "manualPopularity": 2
+    },
+    {
+      "id": "petit-verdot",
+      "name": "Petit Verdot",
+      "aliases": [],
+      "wikiTitle": "Petit Verdot",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carmenere",
+      "name": "Carménère",
+      "aliases": [
+        "carmenere"
+      ],
+      "wikiTitle": "Carménère",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mourvedre",
+      "name": "Mourvèdre",
+      "aliases": [
+        "mourvedre",
+        "monastrell",
+        "mataro"
+      ],
+      "wikiTitle": "Mourvèdre",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pinotage",
+      "name": "Pinotage",
+      "aliases": [],
+      "wikiTitle": "Pinotage",
+      "manualPopularity": 2
+    },
+    {
+      "id": "albarino",
+      "name": "Albariño",
+      "aliases": [
+        "albarino",
+        "alvarinho"
+      ],
+      "wikiTitle": "Albariño",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gruner-veltliner",
+      "name": "Grüner Veltliner",
+      "aliases": [
+        "gruner veltliner",
+        "gruner"
+      ],
+      "wikiTitle": "Grüner Veltliner",
+      "manualPopularity": 2
+    },
+    {
+      "id": "torrontes",
+      "name": "Torrontés",
+      "aliases": [
+        "torrontes"
+      ],
+      "wikiTitle": "Torrontés",
+      "manualPopularity": 1
+    },
+    {
+      "id": "verdejo",
+      "name": "Verdejo",
+      "aliases": [],
+      "wikiTitle": "Verdejo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vermentino",
+      "name": "Vermentino",
+      "aliases": [],
+      "wikiTitle": "Vermentino",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trebbiano",
+      "name": "Trebbiano",
+      "aliases": [
+        "ugni blanc"
+      ],
+      "wikiTitle": "Trebbiano",
+      "manualPopularity": 1
+    },
+    {
+      "id": "garganega",
+      "name": "Garganega",
+      "aliases": [],
+      "wikiTitle": "Garganega",
+      "manualPopularity": 1
+    },
+    {
+      "id": "glera",
+      "name": "Glera",
+      "aliases": [
+        "prosecco grape",
+        "prosecco"
+      ],
+      "wikiTitle": "Glera (grape)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "montepulciano",
+      "name": "Montepulciano",
+      "aliases": [],
+      "wikiTitle": "Montepulciano (grape)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aglianico",
+      "name": "Aglianico",
+      "aliases": [],
+      "wikiTitle": "Aglianico",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nero-d-avola",
+      "name": "Nero d'Avola",
+      "aliases": [
+        "nero davola"
+      ],
+      "wikiTitle": "Nero d'Avola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dolcetto",
+      "name": "Dolcetto",
+      "aliases": [],
+      "wikiTitle": "Dolcetto",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corvina",
+      "name": "Corvina",
+      "aliases": [],
+      "wikiTitle": "Corvina",
+      "manualPopularity": 1
+    },
+    {
+      "id": "touriga-nacional",
+      "name": "Touriga Nacional",
+      "aliases": [],
+      "wikiTitle": "Touriga Nacional",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tannat",
+      "name": "Tannat",
+      "aliases": [],
+      "wikiTitle": "Tannat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "petite-sirah",
+      "name": "Petite Sirah",
+      "aliases": [
+        "durif"
+      ],
+      "wikiTitle": "Petite Sirah",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carignan",
+      "name": "Carignan",
+      "aliases": [
+        "carignane",
+        "carignano"
+      ],
+      "wikiTitle": "Carignan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cinsault",
+      "name": "Cinsault",
+      "aliases": [
+        "cinsaut"
+      ],
+      "wikiTitle": "Cinsault",
+      "manualPopularity": 1
+    },
+    {
+      "id": "marsanne",
+      "name": "Marsanne",
+      "aliases": [],
+      "wikiTitle": "Marsanne",
+      "manualPopularity": 1
+    },
+    {
+      "id": "roussanne",
+      "name": "Roussanne",
+      "aliases": [],
+      "wikiTitle": "Roussanne",
+      "manualPopularity": 1
+    },
+    {
+      "id": "furmint",
+      "name": "Furmint",
+      "aliases": [],
+      "wikiTitle": "Furmint",
+      "manualPopularity": 1
+    },
+    {
+      "id": "assyrtiko",
+      "name": "Assyrtiko",
+      "aliases": [],
+      "wikiTitle": "Assyrtiko",
+      "manualPopularity": 1
+    },
+    {
+      "id": "xinomavro",
+      "name": "Xinomavro",
+      "aliases": [],
+      "wikiTitle": "Xinomavro",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saperavi",
+      "name": "Saperavi",
+      "aliases": [],
+      "wikiTitle": "Saperavi",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "blaufrankisch",
+      "name": "Blaufränkisch",
+      "aliases": [
+        "blaufrankisch",
+        "lemberger"
+      ],
+      "wikiTitle": "Blaufränkisch",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zweigelt",
+      "name": "Zweigelt",
+      "aliases": [],
+      "wikiTitle": "Zweigelt",
+      "manualPopularity": 1
+    },
+    {
+      "id": "muller-thurgau",
+      "name": "Müller-Thurgau",
+      "aliases": [
+        "muller thurgau",
+        "muller-thurgau"
+      ],
+      "wikiTitle": "Müller-Thurgau",
+      "manualPopularity": 1
+    },
+    {
+      "id": "silvaner",
+      "name": "Silvaner",
+      "aliases": [
+        "sylvaner"
+      ],
+      "wikiTitle": "Silvaner",
+      "manualPopularity": 1
+    },
+    {
+      "id": "concord",
+      "name": "Concord",
+      "aliases": [],
+      "wikiTitle": "Concord grape",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pinot-blanc",
+      "name": "Pinot Blanc",
+      "aliases": [
+        "pinot bianco"
+      ],
+      "wikiTitle": "Pinot Blanc",
+      "manualPopularity": 1
+    },
+    {
+      "id": "melon-de-bourgogne",
+      "name": "Melon de Bourgogne",
+      "aliases": [
+        "muscadet"
+      ],
+      "wikiTitle": "Melon de Bourgogne",
+      "manualPopularity": 1
+    }
+  ]
+}

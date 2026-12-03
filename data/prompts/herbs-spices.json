@@ -1,0 +1,579 @@
+{
+  "id": "herbs-spices",
+  "text": "Name a herb or spice",
+  "category": "food",
+  "answers": [
+    {
+      "id": "basil",
+      "name": "Basil",
+      "aliases": [],
+      "wikiTitle": "Basil",
+      "manualPopularity": 5
+    },
+    {
+      "id": "oregano",
+      "name": "Oregano",
+      "aliases": [],
+      "wikiTitle": "Oregano",
+      "manualPopularity": 5
+    },
+    {
+      "id": "thyme",
+      "name": "Thyme",
+      "aliases": [],
+      "wikiTitle": "Thyme",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "aliases": [],
+      "wikiTitle": "Rosemary",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "aliases": [],
+      "wikiTitle": "Salvia officinalis",
+      "manualPopularity": 4
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "aliases": [],
+      "wikiTitle": "Parsley",
+      "manualPopularity": 5
+    },
+    {
+      "id": "coriander",
+      "name": "Coriander",
+      "aliases": [
+        "cilantro"
+      ],
+      "wikiTitle": "Coriander",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "aliases": [],
+      "wikiTitle": "Dill",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "aliases": [
+        "spearmint",
+        "peppermint"
+      ],
+      "wikiTitle": "Mentha",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chives",
+      "name": "Chives",
+      "aliases": [
+        "chive"
+      ],
+      "wikiTitle": "Chives",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tarragon",
+      "name": "Tarragon",
+      "aliases": [],
+      "wikiTitle": "Tarragon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bay-leaf",
+      "name": "Bay Leaf",
+      "aliases": [
+        "bay",
+        "bay leaves"
+      ],
+      "wikiTitle": "Bay leaf",
+      "manualPopularity": 4
+    },
+    {
+      "id": "marjoram",
+      "name": "Marjoram",
+      "aliases": [],
+      "wikiTitle": "Marjoram",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lemongrass",
+      "name": "Lemongrass",
+      "aliases": [
+        "lemon grass"
+      ],
+      "wikiTitle": "Cymbopogon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chervil",
+      "name": "Chervil",
+      "aliases": [],
+      "wikiTitle": "Chervil",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lovage",
+      "name": "Lovage",
+      "aliases": [],
+      "wikiTitle": "Lovage",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fennel-seed",
+      "name": "Fennel Seed",
+      "aliases": [
+        "fennel"
+      ],
+      "wikiTitle": "Fennel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cumin",
+      "name": "Cumin",
+      "aliases": [],
+      "wikiTitle": "Cumin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "turmeric",
+      "name": "Turmeric",
+      "aliases": [],
+      "wikiTitle": "Turmeric",
+      "manualPopularity": 4
+    },
+    {
+      "id": "paprika",
+      "name": "Paprika",
+      "aliases": [
+        "smoked paprika"
+      ],
+      "wikiTitle": "Paprika",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "aliases": [],
+      "wikiTitle": "Cinnamon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg",
+      "aliases": [],
+      "wikiTitle": "Nutmeg",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mace",
+      "name": "Mace",
+      "aliases": [],
+      "wikiTitle": "Mace (spice)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "clove",
+      "name": "Clove",
+      "aliases": [
+        "cloves"
+      ],
+      "wikiTitle": "Clove",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cardamom",
+      "name": "Cardamom",
+      "aliases": [
+        "cardamon"
+      ],
+      "wikiTitle": "Cardamom",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "aliases": [],
+      "wikiTitle": "Ginger",
+      "manualPopularity": 5
+    },
+    {
+      "id": "black-pepper",
+      "name": "Black Pepper",
+      "aliases": [
+        "pepper",
+        "peppercorn",
+        "peppercorns",
+        "white pepper"
+      ],
+      "wikiTitle": "Black Pepper",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chili-powder",
+      "name": "Chili Powder",
+      "aliases": [
+        "chilli powder"
+      ],
+      "wikiTitle": "Chili Powder",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cayenne-pepper",
+      "name": "Cayenne Pepper",
+      "aliases": [
+        "cayenne"
+      ],
+      "wikiTitle": "Cayenne Pepper",
+      "manualPopularity": 3
+    },
+    {
+      "id": "saffron",
+      "name": "Saffron",
+      "aliases": [],
+      "wikiTitle": "Saffron",
+      "manualPopularity": 4
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "aliases": [],
+      "wikiTitle": "Vanilla",
+      "manualPopularity": 4
+    },
+    {
+      "id": "star-anise",
+      "name": "Star Anise",
+      "aliases": [],
+      "wikiTitle": "Star Anise",
+      "manualPopularity": 3
+    },
+    {
+      "id": "anise",
+      "name": "Anise",
+      "aliases": [
+        "aniseed"
+      ],
+      "wikiTitle": "Anise",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fenugreek",
+      "name": "Fenugreek",
+      "aliases": [],
+      "wikiTitle": "Fenugreek",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mustard-seed",
+      "name": "Mustard Seed",
+      "aliases": [
+        "mustard"
+      ],
+      "wikiTitle": "Mustard seed",
+      "manualPopularity": 2
+    },
+    {
+      "id": "allspice",
+      "name": "Allspice",
+      "aliases": [
+        "pimento"
+      ],
+      "wikiTitle": "Allspice",
+      "manualPopularity": 3
+    },
+    {
+      "id": "caraway",
+      "name": "Caraway",
+      "aliases": [
+        "caraway seed"
+      ],
+      "wikiTitle": "Caraway",
+      "manualPopularity": 2
+    },
+    {
+      "id": "juniper-berry",
+      "name": "Juniper Berry",
+      "aliases": [
+        "juniper"
+      ],
+      "wikiTitle": "Juniper berry",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sumac",
+      "name": "Sumac",
+      "aliases": [],
+      "wikiTitle": "Sumac",
+      "manualPopularity": 2
+    },
+    {
+      "id": "za-atar",
+      "name": "Za'atar",
+      "aliases": [
+        "zaatar",
+        "zatar"
+      ],
+      "wikiTitle": "Za'atar",
+      "manualPopularity": 2
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "aliases": [],
+      "wikiTitle": "Garam Masala",
+      "manualPopularity": 3
+    },
+    {
+      "id": "curry-powder",
+      "name": "Curry Powder",
+      "aliases": [],
+      "wikiTitle": "Curry Powder",
+      "manualPopularity": 3
+    },
+    {
+      "id": "five-spice-powder",
+      "name": "Five-spice Powder",
+      "aliases": [
+        "five spice",
+        "chinese five spice"
+      ],
+      "wikiTitle": "Five-spice Powder",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ras-el-hanout",
+      "name": "Ras el Hanout",
+      "aliases": [],
+      "wikiTitle": "Ras el Hanout",
+      "manualPopularity": 1
+    },
+    {
+      "id": "asafoetida",
+      "name": "Asafoetida",
+      "aliases": [
+        "hing",
+        "asafetida"
+      ],
+      "wikiTitle": "Asafoetida",
+      "manualPopularity": 1
+    },
+    {
+      "id": "galangal",
+      "name": "Galangal",
+      "aliases": [],
+      "wikiTitle": "Galangal",
+      "manualPopularity": 1
+    },
+    {
+      "id": "makrut-lime-leaf",
+      "name": "Makrut Lime Leaf",
+      "aliases": [
+        "kaffir lime leaf",
+        "kaffir lime",
+        "makrut lime"
+      ],
+      "wikiTitle": "Kaffir lime",
+      "manualPopularity": 1
+    },
+    {
+      "id": "curry-leaf",
+      "name": "Curry Leaf",
+      "aliases": [
+        "curry leaves"
+      ],
+      "wikiTitle": "Curry tree",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nigella-seed",
+      "name": "Nigella Seed",
+      "aliases": [
+        "nigella",
+        "black seed",
+        "kalonji"
+      ],
+      "wikiTitle": "Nigella sativa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sesame-seed",
+      "name": "Sesame Seed",
+      "aliases": [
+        "sesame"
+      ],
+      "wikiTitle": "Sesame Seed",
+      "manualPopularity": 2
+    },
+    {
+      "id": "poppy-seed",
+      "name": "Poppy Seed",
+      "aliases": [
+        "poppy seeds"
+      ],
+      "wikiTitle": "Poppy Seed",
+      "manualPopularity": 2
+    },
+    {
+      "id": "celery-seed",
+      "name": "Celery Seed",
+      "aliases": [],
+      "wikiTitle": "Celery Seed",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sichuan-pepper",
+      "name": "Sichuan Pepper",
+      "aliases": [
+        "szechuan pepper",
+        "szechwan pepper"
+      ],
+      "wikiTitle": "Sichuan Pepper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pink-peppercorn",
+      "name": "Pink Peppercorn",
+      "aliases": [
+        "pink pepper"
+      ],
+      "wikiTitle": "Pink Peppercorn",
+      "manualPopularity": 1
+    },
+    {
+      "id": "long-pepper",
+      "name": "Long Pepper",
+      "aliases": [],
+      "wikiTitle": "Long Pepper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "grains-of-paradise",
+      "name": "Grains of Paradise",
+      "aliases": [],
+      "wikiTitle": "Grains of Paradise",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "mahlab",
+      "name": "Mahlab",
+      "aliases": [
+        "mahleb"
+      ],
+      "wikiTitle": "Mahlab",
+      "manualPopularity": 1
+    },
+    {
+      "id": "annatto",
+      "name": "Annatto",
+      "aliases": [
+        "achiote"
+      ],
+      "wikiTitle": "Annatto",
+      "manualPopularity": 1
+    },
+    {
+      "id": "epazote",
+      "name": "Epazote",
+      "aliases": [],
+      "wikiTitle": "Epazote",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shiso",
+      "name": "Shiso",
+      "aliases": [
+        "perilla"
+      ],
+      "wikiTitle": "Shiso",
+      "manualPopularity": 1
+    },
+    {
+      "id": "borage",
+      "name": "Borage",
+      "aliases": [],
+      "wikiTitle": "Borage",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hyssop",
+      "name": "Hyssop",
+      "aliases": [],
+      "wikiTitle": "Hyssopus officinalis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "savory",
+      "name": "Savory",
+      "aliases": [
+        "summer savory",
+        "winter savory"
+      ],
+      "wikiTitle": "Satureja",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lemon-balm",
+      "name": "Lemon Balm",
+      "aliases": [],
+      "wikiTitle": "Lemon Balm",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemon-verbena",
+      "name": "Lemon Verbena",
+      "aliases": [],
+      "wikiTitle": "Lemon Verbena",
+      "manualPopularity": 1
+    },
+    {
+      "id": "wasabi",
+      "name": "Wasabi",
+      "aliases": [],
+      "wikiTitle": "Wasabi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "licorice-root",
+      "name": "Licorice Root",
+      "aliases": [
+        "liquorice",
+        "licorice"
+      ],
+      "wikiTitle": "Liquorice",
+      "manualPopularity": 1
+    },
+    {
+      "id": "herbes-de-provence",
+      "name": "Herbes de Provence",
+      "aliases": [],
+      "wikiTitle": "Herbes de Provence",
+      "manualPopularity": 2
+    },
+    {
+      "id": "garlic-powder",
+      "name": "Garlic Powder",
+      "aliases": [
+        "garlic"
+      ],
+      "wikiTitle": "Garlic Powder",
+      "manualPopularity": 2
+    },
+    {
+      "id": "onion-powder",
+      "name": "Onion Powder",
+      "aliases": [],
+      "wikiTitle": "Onion Powder",
+      "manualPopularity": 1
+    }
+  ]
+}

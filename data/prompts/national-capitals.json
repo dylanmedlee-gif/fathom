@@ -1,0 +1,1250 @@
+{
+  "id": "national-capitals",
+  "text": "Name a national capital city",
+  "category": "geography",
+  "notes": "The capital of a sovereign country. Countries with split capitals accept each one.",
+  "answers": [
+    {
+      "id": "london",
+      "name": "London",
+      "aliases": [],
+      "wikiTitle": "London",
+      "manualPopularity": 5
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "aliases": [],
+      "wikiTitle": "Paris",
+      "manualPopularity": 5
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "aliases": [],
+      "wikiTitle": "Berlin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "aliases": [],
+      "wikiTitle": "Rome",
+      "manualPopularity": 5
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "aliases": [],
+      "wikiTitle": "Madrid",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lisbon",
+      "name": "Lisbon",
+      "aliases": [],
+      "wikiTitle": "Lisbon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dublin",
+      "name": "Dublin",
+      "aliases": [],
+      "wikiTitle": "Dublin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "aliases": [],
+      "wikiTitle": "Amsterdam",
+      "manualPopularity": 5
+    },
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "aliases": [],
+      "wikiTitle": "Brussels",
+      "manualPopularity": 4
+    },
+    {
+      "id": "luxembourg-city",
+      "name": "Luxembourg City",
+      "aliases": [
+        "luxembourg"
+      ],
+      "wikiTitle": "Luxembourg City",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bern",
+      "name": "Bern",
+      "aliases": [
+        "berne"
+      ],
+      "wikiTitle": "Bern",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "aliases": [],
+      "wikiTitle": "Vienna",
+      "manualPopularity": 5
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "aliases": [],
+      "wikiTitle": "Prague",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bratislava",
+      "name": "Bratislava",
+      "aliases": [],
+      "wikiTitle": "Bratislava",
+      "manualPopularity": 3
+    },
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "aliases": [],
+      "wikiTitle": "Budapest",
+      "manualPopularity": 5
+    },
+    {
+      "id": "warsaw",
+      "name": "Warsaw",
+      "aliases": [],
+      "wikiTitle": "Warsaw",
+      "manualPopularity": 4
+    },
+    {
+      "id": "copenhagen",
+      "name": "Copenhagen",
+      "aliases": [],
+      "wikiTitle": "Copenhagen",
+      "manualPopularity": 4
+    },
+    {
+      "id": "oslo",
+      "name": "Oslo",
+      "aliases": [],
+      "wikiTitle": "Oslo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "stockholm",
+      "name": "Stockholm",
+      "aliases": [],
+      "wikiTitle": "Stockholm",
+      "manualPopularity": 4
+    },
+    {
+      "id": "helsinki",
+      "name": "Helsinki",
+      "aliases": [],
+      "wikiTitle": "Helsinki",
+      "manualPopularity": 4
+    },
+    {
+      "id": "reykjavik",
+      "name": "Reykjavík",
+      "aliases": [
+        "reykjavik"
+      ],
+      "wikiTitle": "Reykjavík",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tallinn",
+      "name": "Tallinn",
+      "aliases": [],
+      "wikiTitle": "Tallinn",
+      "manualPopularity": 3
+    },
+    {
+      "id": "riga",
+      "name": "Riga",
+      "aliases": [],
+      "wikiTitle": "Riga",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vilnius",
+      "name": "Vilnius",
+      "aliases": [],
+      "wikiTitle": "Vilnius",
+      "manualPopularity": 3
+    },
+    {
+      "id": "minsk",
+      "name": "Minsk",
+      "aliases": [],
+      "wikiTitle": "Minsk",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kyiv",
+      "name": "Kyiv",
+      "aliases": [
+        "kiev"
+      ],
+      "wikiTitle": "Kyiv",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chisinau",
+      "name": "Chișinău",
+      "aliases": [
+        "chisinau"
+      ],
+      "wikiTitle": "Chișinău",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bucharest",
+      "name": "Bucharest",
+      "aliases": [],
+      "wikiTitle": "Bucharest",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sofia",
+      "name": "Sofia",
+      "aliases": [],
+      "wikiTitle": "Sofia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "belgrade",
+      "name": "Belgrade",
+      "aliases": [],
+      "wikiTitle": "Belgrade",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zagreb",
+      "name": "Zagreb",
+      "aliases": [],
+      "wikiTitle": "Zagreb",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ljubljana",
+      "name": "Ljubljana",
+      "aliases": [],
+      "wikiTitle": "Ljubljana",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sarajevo",
+      "name": "Sarajevo",
+      "aliases": [],
+      "wikiTitle": "Sarajevo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "podgorica",
+      "name": "Podgorica",
+      "aliases": [],
+      "wikiTitle": "Podgorica",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tirana",
+      "name": "Tirana",
+      "aliases": [],
+      "wikiTitle": "Tirana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "skopje",
+      "name": "Skopje",
+      "aliases": [],
+      "wikiTitle": "Skopje",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pristina",
+      "name": "Pristina",
+      "aliases": [],
+      "wikiTitle": "Pristina",
+      "manualPopularity": 2
+    },
+    {
+      "id": "athens",
+      "name": "Athens",
+      "aliases": [],
+      "wikiTitle": "Athens",
+      "manualPopularity": 5
+    },
+    {
+      "id": "valletta",
+      "name": "Valletta",
+      "aliases": [],
+      "wikiTitle": "Valletta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nicosia",
+      "name": "Nicosia",
+      "aliases": [],
+      "wikiTitle": "Nicosia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "moscow",
+      "name": "Moscow",
+      "aliases": [],
+      "wikiTitle": "Moscow",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ankara",
+      "name": "Ankara",
+      "aliases": [],
+      "wikiTitle": "Ankara",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tbilisi",
+      "name": "Tbilisi",
+      "aliases": [],
+      "wikiTitle": "Tbilisi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yerevan",
+      "name": "Yerevan",
+      "aliases": [],
+      "wikiTitle": "Yerevan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "baku",
+      "name": "Baku",
+      "aliases": [],
+      "wikiTitle": "Baku",
+      "manualPopularity": 3
+    },
+    {
+      "id": "washington-d-c",
+      "name": "Washington, D.C.",
+      "aliases": [
+        "washington dc",
+        "washington",
+        "dc"
+      ],
+      "wikiTitle": "Washington, D.C.",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ottawa",
+      "name": "Ottawa",
+      "aliases": [],
+      "wikiTitle": "Ottawa",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mexico-city",
+      "name": "Mexico City",
+      "aliases": [],
+      "wikiTitle": "Mexico City",
+      "manualPopularity": 5
+    },
+    {
+      "id": "havana",
+      "name": "Havana",
+      "aliases": [],
+      "wikiTitle": "Havana",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kingston",
+      "name": "Kingston",
+      "aliases": [],
+      "wikiTitle": "Kingston, Jamaica",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nassau",
+      "name": "Nassau",
+      "aliases": [],
+      "wikiTitle": "Nassau, Bahamas",
+      "manualPopularity": 3
+    },
+    {
+      "id": "port-au-prince",
+      "name": "Port-au-Prince",
+      "aliases": [
+        "port au prince"
+      ],
+      "wikiTitle": "Port-au-Prince",
+      "manualPopularity": 2
+    },
+    {
+      "id": "santo-domingo",
+      "name": "Santo Domingo",
+      "aliases": [],
+      "wikiTitle": "Santo Domingo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "guatemala-city",
+      "name": "Guatemala City",
+      "aliases": [],
+      "wikiTitle": "Guatemala City",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tegucigalpa",
+      "name": "Tegucigalpa",
+      "aliases": [],
+      "wikiTitle": "Tegucigalpa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "san-salvador",
+      "name": "San Salvador",
+      "aliases": [],
+      "wikiTitle": "San Salvador",
+      "manualPopularity": 2
+    },
+    {
+      "id": "managua",
+      "name": "Managua",
+      "aliases": [],
+      "wikiTitle": "Managua",
+      "manualPopularity": 2
+    },
+    {
+      "id": "san-jose",
+      "name": "San José",
+      "aliases": [
+        "san jose"
+      ],
+      "wikiTitle": "San José, Costa Rica",
+      "manualPopularity": 2
+    },
+    {
+      "id": "panama-city",
+      "name": "Panama City",
+      "aliases": [],
+      "wikiTitle": "Panama City",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bogota",
+      "name": "Bogotá",
+      "aliases": [
+        "bogota"
+      ],
+      "wikiTitle": "Bogotá",
+      "manualPopularity": 4
+    },
+    {
+      "id": "caracas",
+      "name": "Caracas",
+      "aliases": [],
+      "wikiTitle": "Caracas",
+      "manualPopularity": 3
+    },
+    {
+      "id": "quito",
+      "name": "Quito",
+      "aliases": [],
+      "wikiTitle": "Quito",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lima",
+      "name": "Lima",
+      "aliases": [],
+      "wikiTitle": "Lima",
+      "manualPopularity": 4
+    },
+    {
+      "id": "la-paz",
+      "name": "La Paz",
+      "aliases": [],
+      "wikiTitle": "La Paz",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sucre",
+      "name": "Sucre",
+      "aliases": [],
+      "wikiTitle": "Sucre",
+      "manualPopularity": 2
+    },
+    {
+      "id": "santiago",
+      "name": "Santiago",
+      "aliases": [],
+      "wikiTitle": "Santiago",
+      "manualPopularity": 4
+    },
+    {
+      "id": "buenos-aires",
+      "name": "Buenos Aires",
+      "aliases": [],
+      "wikiTitle": "Buenos Aires",
+      "manualPopularity": 5
+    },
+    {
+      "id": "montevideo",
+      "name": "Montevideo",
+      "aliases": [],
+      "wikiTitle": "Montevideo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "asuncion",
+      "name": "Asunción",
+      "aliases": [
+        "asuncion"
+      ],
+      "wikiTitle": "Asunción",
+      "manualPopularity": 2
+    },
+    {
+      "id": "brasilia",
+      "name": "Brasília",
+      "aliases": [
+        "brasilia"
+      ],
+      "wikiTitle": "Brasília",
+      "manualPopularity": 4
+    },
+    {
+      "id": "georgetown",
+      "name": "Georgetown",
+      "aliases": [],
+      "wikiTitle": "Georgetown, Guyana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "paramaribo",
+      "name": "Paramaribo",
+      "aliases": [],
+      "wikiTitle": "Paramaribo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "port-of-spain",
+      "name": "Port of Spain",
+      "aliases": [],
+      "wikiTitle": "Port of Spain",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "aliases": [],
+      "wikiTitle": "Cairo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tripoli",
+      "name": "Tripoli",
+      "aliases": [],
+      "wikiTitle": "Tripoli",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tunis",
+      "name": "Tunis",
+      "aliases": [],
+      "wikiTitle": "Tunis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "algiers",
+      "name": "Algiers",
+      "aliases": [],
+      "wikiTitle": "Algiers",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rabat",
+      "name": "Rabat",
+      "aliases": [],
+      "wikiTitle": "Rabat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nouakchott",
+      "name": "Nouakchott",
+      "aliases": [],
+      "wikiTitle": "Nouakchott",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dakar",
+      "name": "Dakar",
+      "aliases": [],
+      "wikiTitle": "Dakar",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bamako",
+      "name": "Bamako",
+      "aliases": [],
+      "wikiTitle": "Bamako",
+      "manualPopularity": 2
+    },
+    {
+      "id": "niamey",
+      "name": "Niamey",
+      "aliases": [],
+      "wikiTitle": "Niamey",
+      "manualPopularity": 1
+    },
+    {
+      "id": "n-djamena",
+      "name": "N'Djamena",
+      "aliases": [
+        "ndjamena"
+      ],
+      "wikiTitle": "N'Djamena",
+      "manualPopularity": 1
+    },
+    {
+      "id": "khartoum",
+      "name": "Khartoum",
+      "aliases": [],
+      "wikiTitle": "Khartoum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "juba",
+      "name": "Juba",
+      "aliases": [],
+      "wikiTitle": "Juba, South Sudan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "addis-ababa",
+      "name": "Addis Ababa",
+      "aliases": [],
+      "wikiTitle": "Addis Ababa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "asmara",
+      "name": "Asmara",
+      "aliases": [],
+      "wikiTitle": "Asmara",
+      "manualPopularity": 2
+    },
+    {
+      "id": "djibouti",
+      "name": "Djibouti",
+      "aliases": [
+        "djibouti city"
+      ],
+      "wikiTitle": "Djibouti (city)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mogadishu",
+      "name": "Mogadishu",
+      "aliases": [],
+      "wikiTitle": "Mogadishu",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nairobi",
+      "name": "Nairobi",
+      "aliases": [],
+      "wikiTitle": "Nairobi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kampala",
+      "name": "Kampala",
+      "aliases": [],
+      "wikiTitle": "Kampala",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kigali",
+      "name": "Kigali",
+      "aliases": [],
+      "wikiTitle": "Kigali",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gitega",
+      "name": "Gitega",
+      "aliases": [],
+      "wikiTitle": "Gitega",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dodoma",
+      "name": "Dodoma",
+      "aliases": [],
+      "wikiTitle": "Dodoma",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lusaka",
+      "name": "Lusaka",
+      "aliases": [],
+      "wikiTitle": "Lusaka",
+      "manualPopularity": 2
+    },
+    {
+      "id": "harare",
+      "name": "Harare",
+      "aliases": [],
+      "wikiTitle": "Harare",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lilongwe",
+      "name": "Lilongwe",
+      "aliases": [],
+      "wikiTitle": "Lilongwe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maputo",
+      "name": "Maputo",
+      "aliases": [],
+      "wikiTitle": "Maputo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gaborone",
+      "name": "Gaborone",
+      "aliases": [],
+      "wikiTitle": "Gaborone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "windhoek",
+      "name": "Windhoek",
+      "aliases": [],
+      "wikiTitle": "Windhoek",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pretoria",
+      "name": "Pretoria",
+      "aliases": [],
+      "wikiTitle": "Pretoria",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cape-town",
+      "name": "Cape Town",
+      "aliases": [],
+      "wikiTitle": "Cape Town",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bloemfontein",
+      "name": "Bloemfontein",
+      "aliases": [],
+      "wikiTitle": "Bloemfontein",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maseru",
+      "name": "Maseru",
+      "aliases": [],
+      "wikiTitle": "Maseru",
+      "manualPopularity": 1
+    },
+    {
+      "id": "antananarivo",
+      "name": "Antananarivo",
+      "aliases": [],
+      "wikiTitle": "Antananarivo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "port-louis",
+      "name": "Port Louis",
+      "aliases": [],
+      "wikiTitle": "Port Louis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "luanda",
+      "name": "Luanda",
+      "aliases": [],
+      "wikiTitle": "Luanda",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kinshasa",
+      "name": "Kinshasa",
+      "aliases": [],
+      "wikiTitle": "Kinshasa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brazzaville",
+      "name": "Brazzaville",
+      "aliases": [],
+      "wikiTitle": "Brazzaville",
+      "manualPopularity": 2
+    },
+    {
+      "id": "libreville",
+      "name": "Libreville",
+      "aliases": [],
+      "wikiTitle": "Libreville",
+      "manualPopularity": 2
+    },
+    {
+      "id": "yaounde",
+      "name": "Yaoundé",
+      "aliases": [
+        "yaounde"
+      ],
+      "wikiTitle": "Yaoundé",
+      "manualPopularity": 2
+    },
+    {
+      "id": "abuja",
+      "name": "Abuja",
+      "aliases": [],
+      "wikiTitle": "Abuja",
+      "manualPopularity": 3
+    },
+    {
+      "id": "accra",
+      "name": "Accra",
+      "aliases": [],
+      "wikiTitle": "Accra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lome",
+      "name": "Lomé",
+      "aliases": [
+        "lome"
+      ],
+      "wikiTitle": "Lomé",
+      "manualPopularity": 2
+    },
+    {
+      "id": "porto-novo",
+      "name": "Porto-Novo",
+      "aliases": [
+        "porto novo"
+      ],
+      "wikiTitle": "Porto-Novo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ouagadougou",
+      "name": "Ouagadougou",
+      "aliases": [],
+      "wikiTitle": "Ouagadougou",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "monrovia",
+      "name": "Monrovia",
+      "aliases": [],
+      "wikiTitle": "Monrovia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "freetown",
+      "name": "Freetown",
+      "aliases": [],
+      "wikiTitle": "Freetown",
+      "manualPopularity": 2
+    },
+    {
+      "id": "conakry",
+      "name": "Conakry",
+      "aliases": [],
+      "wikiTitle": "Conakry",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bissau",
+      "name": "Bissau",
+      "aliases": [],
+      "wikiTitle": "Bissau",
+      "manualPopularity": 1
+    },
+    {
+      "id": "banjul",
+      "name": "Banjul",
+      "aliases": [],
+      "wikiTitle": "Banjul",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yamoussoukro",
+      "name": "Yamoussoukro",
+      "aliases": [],
+      "wikiTitle": "Yamoussoukro",
+      "manualPopularity": 2
+    },
+    {
+      "id": "beijing",
+      "name": "Beijing",
+      "aliases": [
+        "peking"
+      ],
+      "wikiTitle": "Beijing",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tokyo",
+      "name": "Tokyo",
+      "aliases": [],
+      "wikiTitle": "Tokyo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "seoul",
+      "name": "Seoul",
+      "aliases": [],
+      "wikiTitle": "Seoul",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pyongyang",
+      "name": "Pyongyang",
+      "aliases": [],
+      "wikiTitle": "Pyongyang",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ulaanbaatar",
+      "name": "Ulaanbaatar",
+      "aliases": [
+        "ulan bator"
+      ],
+      "wikiTitle": "Ulaanbaatar",
+      "manualPopularity": 3
+    },
+    {
+      "id": "taipei",
+      "name": "Taipei",
+      "aliases": [],
+      "wikiTitle": "Taipei",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hanoi",
+      "name": "Hanoi",
+      "aliases": [],
+      "wikiTitle": "Hanoi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bangkok",
+      "name": "Bangkok",
+      "aliases": [],
+      "wikiTitle": "Bangkok",
+      "manualPopularity": 5
+    },
+    {
+      "id": "vientiane",
+      "name": "Vientiane",
+      "aliases": [],
+      "wikiTitle": "Vientiane",
+      "manualPopularity": 2
+    },
+    {
+      "id": "phnom-penh",
+      "name": "Phnom Penh",
+      "aliases": [],
+      "wikiTitle": "Phnom Penh",
+      "manualPopularity": 3
+    },
+    {
+      "id": "naypyidaw",
+      "name": "Naypyidaw",
+      "aliases": [
+        "nay pyi taw"
+      ],
+      "wikiTitle": "Naypyidaw",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kuala-lumpur",
+      "name": "Kuala Lumpur",
+      "aliases": [],
+      "wikiTitle": "Kuala Lumpur",
+      "manualPopularity": 4
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "aliases": [],
+      "wikiTitle": "Singapore",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jakarta",
+      "name": "Jakarta",
+      "aliases": [],
+      "wikiTitle": "Jakarta",
+      "manualPopularity": 4
+    },
+    {
+      "id": "manila",
+      "name": "Manila",
+      "aliases": [],
+      "wikiTitle": "Manila",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bandar-seri-begawan",
+      "name": "Bandar Seri Begawan",
+      "aliases": [],
+      "wikiTitle": "Bandar Seri Begawan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dili",
+      "name": "Dili",
+      "aliases": [],
+      "wikiTitle": "Dili",
+      "manualPopularity": 1
+    },
+    {
+      "id": "new-delhi",
+      "name": "New Delhi",
+      "aliases": [
+        "delhi"
+      ],
+      "wikiTitle": "New Delhi",
+      "manualPopularity": 5
+    },
+    {
+      "id": "islamabad",
+      "name": "Islamabad",
+      "aliases": [],
+      "wikiTitle": "Islamabad",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kabul",
+      "name": "Kabul",
+      "aliases": [],
+      "wikiTitle": "Kabul",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kathmandu",
+      "name": "Kathmandu",
+      "aliases": [],
+      "wikiTitle": "Kathmandu",
+      "manualPopularity": 4
+    },
+    {
+      "id": "thimphu",
+      "name": "Thimphu",
+      "aliases": [],
+      "wikiTitle": "Thimphu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dhaka",
+      "name": "Dhaka",
+      "aliases": [],
+      "wikiTitle": "Dhaka",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sri-jayawardenepura-kotte",
+      "name": "Sri Jayawardenepura Kotte",
+      "aliases": [
+        "kotte"
+      ],
+      "wikiTitle": "Sri Jayawardenepura Kotte",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "colombo",
+      "name": "Colombo",
+      "aliases": [],
+      "wikiTitle": "Colombo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "male",
+      "name": "Malé",
+      "aliases": [
+        "male"
+      ],
+      "wikiTitle": "Malé",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tehran",
+      "name": "Tehran",
+      "aliases": [],
+      "wikiTitle": "Tehran",
+      "manualPopularity": 4
+    },
+    {
+      "id": "baghdad",
+      "name": "Baghdad",
+      "aliases": [],
+      "wikiTitle": "Baghdad",
+      "manualPopularity": 4
+    },
+    {
+      "id": "damascus",
+      "name": "Damascus",
+      "aliases": [],
+      "wikiTitle": "Damascus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "beirut",
+      "name": "Beirut",
+      "aliases": [],
+      "wikiTitle": "Beirut",
+      "manualPopularity": 4
+    },
+    {
+      "id": "amman",
+      "name": "Amman",
+      "aliases": [],
+      "wikiTitle": "Amman",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "aliases": [],
+      "wikiTitle": "Jerusalem",
+      "manualPopularity": 4
+    },
+    {
+      "id": "riyadh",
+      "name": "Riyadh",
+      "aliases": [],
+      "wikiTitle": "Riyadh",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sanaa",
+      "name": "Sanaa",
+      "aliases": [
+        "sana'a"
+      ],
+      "wikiTitle": "Sanaa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "muscat",
+      "name": "Muscat",
+      "aliases": [],
+      "wikiTitle": "Muscat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "abu-dhabi",
+      "name": "Abu Dhabi",
+      "aliases": [],
+      "wikiTitle": "Abu Dhabi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "doha",
+      "name": "Doha",
+      "aliases": [],
+      "wikiTitle": "Doha",
+      "manualPopularity": 3
+    },
+    {
+      "id": "manama",
+      "name": "Manama",
+      "aliases": [],
+      "wikiTitle": "Manama",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kuwait-city",
+      "name": "Kuwait City",
+      "aliases": [],
+      "wikiTitle": "Kuwait City",
+      "manualPopularity": 3
+    },
+    {
+      "id": "astana",
+      "name": "Astana",
+      "aliases": [
+        "nur-sultan"
+      ],
+      "wikiTitle": "Astana",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tashkent",
+      "name": "Tashkent",
+      "aliases": [],
+      "wikiTitle": "Tashkent",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ashgabat",
+      "name": "Ashgabat",
+      "aliases": [],
+      "wikiTitle": "Ashgabat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bishkek",
+      "name": "Bishkek",
+      "aliases": [],
+      "wikiTitle": "Bishkek",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dushanbe",
+      "name": "Dushanbe",
+      "aliases": [],
+      "wikiTitle": "Dushanbe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "canberra",
+      "name": "Canberra",
+      "aliases": [],
+      "wikiTitle": "Canberra",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wellington",
+      "name": "Wellington",
+      "aliases": [],
+      "wikiTitle": "Wellington",
+      "manualPopularity": 4
+    },
+    {
+      "id": "suva",
+      "name": "Suva",
+      "aliases": [],
+      "wikiTitle": "Suva",
+      "manualPopularity": 2
+    },
+    {
+      "id": "port-moresby",
+      "name": "Port Moresby",
+      "aliases": [],
+      "wikiTitle": "Port Moresby",
+      "manualPopularity": 2
+    }
+  ]
+}

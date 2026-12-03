@@ -1,0 +1,529 @@
+{
+  "id": "hand-tools",
+  "text": "Name a hand tool",
+  "category": "tools",
+  "answers": [
+    {
+      "id": "hammer",
+      "name": "Hammer",
+      "aliases": [],
+      "wikiTitle": "Hammer",
+      "manualPopularity": 5
+    },
+    {
+      "id": "screwdriver",
+      "name": "Screwdriver",
+      "aliases": [],
+      "wikiTitle": "Screwdriver",
+      "manualPopularity": 5
+    },
+    {
+      "id": "wrench",
+      "name": "Wrench",
+      "aliases": [
+        "spanner"
+      ],
+      "wikiTitle": "Wrench",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pliers",
+      "name": "Pliers",
+      "aliases": [],
+      "wikiTitle": "Pliers",
+      "manualPopularity": 5
+    },
+    {
+      "id": "saw",
+      "name": "Saw",
+      "aliases": [],
+      "wikiTitle": "Saw",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hacksaw",
+      "name": "Hacksaw",
+      "aliases": [],
+      "wikiTitle": "Hacksaw",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chisel",
+      "name": "Chisel",
+      "aliases": [],
+      "wikiTitle": "Chisel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hand-drill",
+      "name": "Hand Drill",
+      "aliases": [
+        "brace and bit",
+        "brace"
+      ],
+      "wikiTitle": "Hand Drill",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tape-measure",
+      "name": "Tape Measure",
+      "aliases": [
+        "measuring tape"
+      ],
+      "wikiTitle": "Tape Measure",
+      "manualPopularity": 4
+    },
+    {
+      "id": "spirit-level",
+      "name": "Spirit Level",
+      "aliases": [
+        "level"
+      ],
+      "wikiTitle": "Spirit Level",
+      "manualPopularity": 3
+    },
+    {
+      "id": "utility-knife",
+      "name": "Utility Knife",
+      "aliases": [
+        "stanley knife",
+        "box cutter",
+        "craft knife"
+      ],
+      "wikiTitle": "Utility Knife",
+      "manualPopularity": 3
+    },
+    {
+      "id": "file",
+      "name": "File",
+      "aliases": [],
+      "wikiTitle": "File (tool)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rasp",
+      "name": "Rasp",
+      "aliases": [],
+      "wikiTitle": "Rasp",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hand-plane",
+      "name": "Hand Plane",
+      "aliases": [
+        "plane"
+      ],
+      "wikiTitle": "Hand Plane",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mallet",
+      "name": "Mallet",
+      "aliases": [],
+      "wikiTitle": "Mallet",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crowbar",
+      "name": "Crowbar",
+      "aliases": [
+        "pry bar",
+        "wrecking bar"
+      ],
+      "wikiTitle": "Crowbar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "axe",
+      "name": "Axe",
+      "aliases": [
+        "ax"
+      ],
+      "wikiTitle": "Axe",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hatchet",
+      "name": "Hatchet",
+      "aliases": [],
+      "wikiTitle": "Hatchet",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sledgehammer",
+      "name": "Sledgehammer",
+      "aliases": [
+        "sledge hammer"
+      ],
+      "wikiTitle": "Sledgehammer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "clamp",
+      "name": "Clamp",
+      "aliases": [
+        "g clamp",
+        "c clamp"
+      ],
+      "wikiTitle": "Clamp (tool)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vise",
+      "name": "Vise",
+      "aliases": [
+        "vice"
+      ],
+      "wikiTitle": "Vise",
+      "manualPopularity": 2
+    },
+    {
+      "id": "allen-key",
+      "name": "Allen Key",
+      "aliases": [
+        "hex key",
+        "allen wrench"
+      ],
+      "wikiTitle": "Hex key",
+      "manualPopularity": 3
+    },
+    {
+      "id": "socket-wrench",
+      "name": "Socket Wrench",
+      "aliases": [
+        "ratchet",
+        "socket set"
+      ],
+      "wikiTitle": "Socket Wrench",
+      "manualPopularity": 3
+    },
+    {
+      "id": "adjustable-wrench",
+      "name": "Adjustable Wrench",
+      "aliases": [
+        "monkey wrench",
+        "adjustable spanner",
+        "shifter"
+      ],
+      "wikiTitle": "Adjustable Wrench",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pipe-wrench",
+      "name": "Pipe Wrench",
+      "aliases": [
+        "stillson"
+      ],
+      "wikiTitle": "Pipe Wrench",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wire-stripper",
+      "name": "Wire Stripper",
+      "aliases": [
+        "wire strippers"
+      ],
+      "wikiTitle": "Wire Stripper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wire-cutters",
+      "name": "Wire Cutters",
+      "aliases": [
+        "wire cutter",
+        "side cutters"
+      ],
+      "wikiTitle": "Diagonal pliers",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bolt-cutters",
+      "name": "Bolt Cutters",
+      "aliases": [
+        "bolt cutter"
+      ],
+      "wikiTitle": "Bolt Cutters",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tin-snips",
+      "name": "Tin Snips",
+      "aliases": [
+        "snips"
+      ],
+      "wikiTitle": "Tin Snips",
+      "manualPopularity": 2
+    },
+    {
+      "id": "trowel",
+      "name": "Trowel",
+      "aliases": [],
+      "wikiTitle": "Trowel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "spade",
+      "name": "Spade",
+      "aliases": [],
+      "wikiTitle": "Spade",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shovel",
+      "name": "Shovel",
+      "aliases": [],
+      "wikiTitle": "Shovel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rake",
+      "name": "Rake",
+      "aliases": [],
+      "wikiTitle": "Rake",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hoe",
+      "name": "Hoe",
+      "aliases": [],
+      "wikiTitle": "Hoe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pitchfork",
+      "name": "Pitchfork",
+      "aliases": [],
+      "wikiTitle": "Pitchfork",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shears",
+      "name": "Shears",
+      "aliases": [],
+      "wikiTitle": "Shears",
+      "manualPopularity": 3
+    },
+    {
+      "id": "secateurs",
+      "name": "Secateurs",
+      "aliases": [
+        "pruning shears",
+        "pruners"
+      ],
+      "wikiTitle": "Secateurs",
+      "manualPopularity": 2
+    },
+    {
+      "id": "loppers",
+      "name": "Loppers",
+      "aliases": [],
+      "wikiTitle": "Loppers",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scythe",
+      "name": "Scythe",
+      "aliases": [],
+      "wikiTitle": "Scythe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sickle",
+      "name": "Sickle",
+      "aliases": [],
+      "wikiTitle": "Sickle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "machete",
+      "name": "Machete",
+      "aliases": [],
+      "wikiTitle": "Machete",
+      "manualPopularity": 3
+    },
+    {
+      "id": "awl",
+      "name": "Awl",
+      "aliases": [
+        "bradawl"
+      ],
+      "wikiTitle": "Awl",
+      "manualPopularity": 2
+    },
+    {
+      "id": "centre-punch",
+      "name": "Centre Punch",
+      "aliases": [
+        "center punch",
+        "punch"
+      ],
+      "wikiTitle": "Centre Punch",
+      "manualPopularity": 1
+    },
+    {
+      "id": "coping-saw",
+      "name": "Coping Saw",
+      "aliases": [],
+      "wikiTitle": "Coping Saw",
+      "manualPopularity": 2
+    },
+    {
+      "id": "try-square",
+      "name": "Try Square",
+      "aliases": [
+        "set square",
+        "carpenter's square",
+        "square"
+      ],
+      "wikiTitle": "Try Square",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chalk-line",
+      "name": "Chalk Line",
+      "aliases": [],
+      "wikiTitle": "Chalk Line",
+      "manualPopularity": 1
+    },
+    {
+      "id": "plumb-bob",
+      "name": "Plumb Bob",
+      "aliases": [
+        "plumb line"
+      ],
+      "wikiTitle": "Plumb Bob",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caulking-gun",
+      "name": "Caulking Gun",
+      "aliases": [
+        "caulk gun"
+      ],
+      "wikiTitle": "Caulking Gun",
+      "manualPopularity": 2
+    },
+    {
+      "id": "putty-knife",
+      "name": "Putty Knife",
+      "aliases": [],
+      "wikiTitle": "Putty Knife",
+      "manualPopularity": 2
+    },
+    {
+      "id": "scraper",
+      "name": "Scraper",
+      "aliases": [
+        "paint scraper"
+      ],
+      "wikiTitle": "Scraper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "staple-gun",
+      "name": "Staple Gun",
+      "aliases": [],
+      "wikiTitle": "Staple Gun",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spokeshave",
+      "name": "Spokeshave",
+      "aliases": [],
+      "wikiTitle": "Spokeshave",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "drawknife",
+      "name": "Drawknife",
+      "aliases": [
+        "draw knife"
+      ],
+      "wikiTitle": "Drawknife",
+      "manualPopularity": 1
+    },
+    {
+      "id": "adze",
+      "name": "Adze",
+      "aliases": [
+        "adz"
+      ],
+      "wikiTitle": "Adze",
+      "manualPopularity": 1
+    },
+    {
+      "id": "froe",
+      "name": "Froe",
+      "aliases": [],
+      "wikiTitle": "Froe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bevel",
+      "name": "Bevel",
+      "aliases": [
+        "t bevel",
+        "sliding bevel"
+      ],
+      "wikiTitle": "Sliding T bevel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mitre-box",
+      "name": "Mitre Box",
+      "aliases": [
+        "miter box"
+      ],
+      "wikiTitle": "Mitre Box",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pickaxe",
+      "name": "Pickaxe",
+      "aliases": [
+        "pick",
+        "pick axe",
+        "mattock"
+      ],
+      "wikiTitle": "Pickaxe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tweezers",
+      "name": "Tweezers",
+      "aliases": [],
+      "wikiTitle": "Tweezers",
+      "manualPopularity": 2
+    },
+    {
+      "id": "multitool",
+      "name": "Multitool",
+      "aliases": [
+        "multi tool",
+        "leatherman",
+        "swiss army knife"
+      ],
+      "wikiTitle": "Multi-tool",
+      "manualPopularity": 2
+    },
+    {
+      "id": "paintbrush",
+      "name": "Paintbrush",
+      "aliases": [
+        "paint brush"
+      ],
+      "wikiTitle": "Paintbrush",
+      "manualPopularity": 3
+    },
+    {
+      "id": "paint-roller",
+      "name": "Paint Roller",
+      "aliases": [
+        "roller"
+      ],
+      "wikiTitle": "Paint Roller",
+      "manualPopularity": 2
+    }
+  ]
+}

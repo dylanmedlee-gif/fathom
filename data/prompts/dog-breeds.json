@@ -1,0 +1,1021 @@
+{
+  "id": "dog-breeds",
+  "text": "Name a dog breed",
+  "category": "animals",
+  "notes": "Recognised breeds only (AKC, FCI, or UKC). No mixes or designer crosses.",
+  "answers": [
+    {
+      "id": "labrador-retriever",
+      "name": "Labrador Retriever",
+      "aliases": [
+        "lab",
+        "labrador"
+      ],
+      "wikiTitle": "Labrador Retriever",
+      "manualPopularity": 5
+    },
+    {
+      "id": "golden-retriever",
+      "name": "Golden Retriever",
+      "aliases": [
+        "golden"
+      ],
+      "wikiTitle": "Golden Retriever",
+      "manualPopularity": 5
+    },
+    {
+      "id": "german-shepherd",
+      "name": "German Shepherd",
+      "aliases": [
+        "alsatian",
+        "german shepherd dog"
+      ],
+      "wikiTitle": "German Shepherd",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bulldog",
+      "name": "Bulldog",
+      "aliases": [
+        "english bulldog",
+        "british bulldog"
+      ],
+      "wikiTitle": "Bulldog",
+      "manualPopularity": 5
+    },
+    {
+      "id": "french-bulldog",
+      "name": "French Bulldog",
+      "aliases": [
+        "frenchie"
+      ],
+      "wikiTitle": "French Bulldog",
+      "manualPopularity": 5
+    },
+    {
+      "id": "poodle",
+      "name": "Poodle",
+      "aliases": [
+        "standard poodle",
+        "toy poodle",
+        "miniature poodle"
+      ],
+      "wikiTitle": "Poodle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "beagle",
+      "name": "Beagle",
+      "aliases": [],
+      "wikiTitle": "Beagle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "rottweiler",
+      "name": "Rottweiler",
+      "aliases": [
+        "rottie"
+      ],
+      "wikiTitle": "Rottweiler",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund",
+      "aliases": [
+        "sausage dog",
+        "wiener dog",
+        "doxie"
+      ],
+      "wikiTitle": "Dachshund",
+      "manualPopularity": 5
+    },
+    {
+      "id": "yorkshire-terrier",
+      "name": "Yorkshire Terrier",
+      "aliases": [
+        "yorkie"
+      ],
+      "wikiTitle": "Yorkshire Terrier",
+      "manualPopularity": 5
+    },
+    {
+      "id": "boxer",
+      "name": "Boxer",
+      "aliases": [],
+      "wikiTitle": "Boxer dog",
+      "manualPopularity": 5
+    },
+    {
+      "id": "siberian-husky",
+      "name": "Siberian Husky",
+      "aliases": [
+        "husky"
+      ],
+      "wikiTitle": "Siberian Husky",
+      "manualPopularity": 5
+    },
+    {
+      "id": "great-dane",
+      "name": "Great Dane",
+      "aliases": [],
+      "wikiTitle": "Great Dane",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dobermann",
+      "name": "Dobermann",
+      "aliases": [
+        "doberman",
+        "doberman pinscher"
+      ],
+      "wikiTitle": "Dobermann",
+      "manualPopularity": 5
+    },
+    {
+      "id": "shih-tzu",
+      "name": "Shih Tzu",
+      "aliases": [],
+      "wikiTitle": "Shih Tzu",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "aliases": [],
+      "wikiTitle": "Chihuahua (dog)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pug",
+      "name": "Pug",
+      "aliases": [],
+      "wikiTitle": "Pug",
+      "manualPopularity": 5
+    },
+    {
+      "id": "border-collie",
+      "name": "Border Collie",
+      "aliases": [],
+      "wikiTitle": "Border Collie",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pomeranian",
+      "name": "Pomeranian",
+      "aliases": [
+        "pom"
+      ],
+      "wikiTitle": "Pomeranian dog",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cocker-spaniel",
+      "name": "Cocker Spaniel",
+      "aliases": [
+        "english cocker spaniel",
+        "american cocker spaniel",
+        "cocker"
+      ],
+      "wikiTitle": "Cocker Spaniel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cavalier-king-charles-spaniel",
+      "name": "Cavalier King Charles Spaniel",
+      "aliases": [
+        "cavalier"
+      ],
+      "wikiTitle": "Cavalier King Charles Spaniel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "english-toy-spaniel",
+      "name": "English Toy Spaniel",
+      "aliases": [
+        "king charles spaniel"
+      ],
+      "wikiTitle": "English Toy Spaniel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bernese-mountain-dog",
+      "name": "Bernese Mountain Dog",
+      "aliases": [
+        "berner"
+      ],
+      "wikiTitle": "Bernese Mountain Dog",
+      "manualPopularity": 4
+    },
+    {
+      "id": "australian-shepherd",
+      "name": "Australian Shepherd",
+      "aliases": [
+        "aussie"
+      ],
+      "wikiTitle": "Australian Shepherd",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pembroke-welsh-corgi",
+      "name": "Pembroke Welsh Corgi",
+      "aliases": [
+        "corgi",
+        "welsh corgi",
+        "pembroke corgi"
+      ],
+      "wikiTitle": "Pembroke Welsh Corgi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cardigan-welsh-corgi",
+      "name": "Cardigan Welsh Corgi",
+      "aliases": [
+        "cardigan corgi"
+      ],
+      "wikiTitle": "Cardigan Welsh Corgi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maltese",
+      "name": "Maltese",
+      "aliases": [],
+      "wikiTitle": "Maltese dog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bichon-frise",
+      "name": "Bichon Frise",
+      "aliases": [
+        "bichon"
+      ],
+      "wikiTitle": "Bichon Frise",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shiba-inu",
+      "name": "Shiba Inu",
+      "aliases": [
+        "shiba"
+      ],
+      "wikiTitle": "Shiba Inu",
+      "manualPopularity": 4
+    },
+    {
+      "id": "akita",
+      "name": "Akita",
+      "aliases": [
+        "akita inu"
+      ],
+      "wikiTitle": "Akita (dog breed)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "samoyed",
+      "name": "Samoyed",
+      "aliases": [],
+      "wikiTitle": "Samoyed dog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "alaskan-malamute",
+      "name": "Alaskan Malamute",
+      "aliases": [
+        "malamute"
+      ],
+      "wikiTitle": "Alaskan Malamute",
+      "manualPopularity": 3
+    },
+    {
+      "id": "saint-bernard",
+      "name": "Saint Bernard",
+      "aliases": [
+        "st bernard"
+      ],
+      "wikiTitle": "Saint Bernard",
+      "manualPopularity": 4
+    },
+    {
+      "id": "newfoundland",
+      "name": "Newfoundland",
+      "aliases": [
+        "newfie"
+      ],
+      "wikiTitle": "Newfoundland dog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mastiff",
+      "name": "Mastiff",
+      "aliases": [
+        "english mastiff"
+      ],
+      "wikiTitle": "English Mastiff",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bullmastiff",
+      "name": "Bullmastiff",
+      "aliases": [],
+      "wikiTitle": "Bullmastiff",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bull-terrier",
+      "name": "Bull Terrier",
+      "aliases": [
+        "english bull terrier"
+      ],
+      "wikiTitle": "Bull Terrier",
+      "manualPopularity": 3
+    },
+    {
+      "id": "staffordshire-bull-terrier",
+      "name": "Staffordshire Bull Terrier",
+      "aliases": [
+        "staffy",
+        "staffie",
+        "staffordshire terrier"
+      ],
+      "wikiTitle": "Staffordshire Bull Terrier",
+      "manualPopularity": 3
+    },
+    {
+      "id": "american-pit-bull-terrier",
+      "name": "American Pit Bull Terrier",
+      "aliases": [
+        "pit bull",
+        "pitbull"
+      ],
+      "wikiTitle": "American Pit Bull Terrier",
+      "manualPopularity": 4
+    },
+    {
+      "id": "american-staffordshire-terrier",
+      "name": "American Staffordshire Terrier",
+      "aliases": [
+        "amstaff"
+      ],
+      "wikiTitle": "American Staffordshire Terrier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jack-russell-terrier",
+      "name": "Jack Russell Terrier",
+      "aliases": [
+        "jack russell"
+      ],
+      "wikiTitle": "Jack Russell Terrier",
+      "manualPopularity": 4
+    },
+    {
+      "id": "west-highland-white-terrier",
+      "name": "West Highland White Terrier",
+      "aliases": [
+        "westie"
+      ],
+      "wikiTitle": "West Highland White Terrier",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scottish-terrier",
+      "name": "Scottish Terrier",
+      "aliases": [
+        "scottie"
+      ],
+      "wikiTitle": "Scottish Terrier",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cairn-terrier",
+      "name": "Cairn Terrier",
+      "aliases": [],
+      "wikiTitle": "Cairn Terrier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "airedale-terrier",
+      "name": "Airedale Terrier",
+      "aliases": [
+        "airedale"
+      ],
+      "wikiTitle": "Airedale Terrier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "miniature-schnauzer",
+      "name": "Miniature Schnauzer",
+      "aliases": [],
+      "wikiTitle": "Miniature Schnauzer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "standard-schnauzer",
+      "name": "Standard Schnauzer",
+      "aliases": [
+        "schnauzer"
+      ],
+      "wikiTitle": "Standard Schnauzer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "giant-schnauzer",
+      "name": "Giant Schnauzer",
+      "aliases": [],
+      "wikiTitle": "Giant Schnauzer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dalmatian",
+      "name": "Dalmatian",
+      "aliases": [],
+      "wikiTitle": "Dalmatian dog",
+      "manualPopularity": 4
+    },
+    {
+      "id": "greyhound",
+      "name": "Greyhound",
+      "aliases": [],
+      "wikiTitle": "Greyhound",
+      "manualPopularity": 4
+    },
+    {
+      "id": "whippet",
+      "name": "Whippet",
+      "aliases": [],
+      "wikiTitle": "Whippet",
+      "manualPopularity": 3
+    },
+    {
+      "id": "italian-greyhound",
+      "name": "Italian Greyhound",
+      "aliases": [],
+      "wikiTitle": "Italian Greyhound",
+      "manualPopularity": 2
+    },
+    {
+      "id": "afghan-hound",
+      "name": "Afghan Hound",
+      "aliases": [],
+      "wikiTitle": "Afghan Hound",
+      "manualPopularity": 3
+    },
+    {
+      "id": "basset-hound",
+      "name": "Basset Hound",
+      "aliases": [
+        "basset"
+      ],
+      "wikiTitle": "Basset Hound",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bloodhound",
+      "name": "Bloodhound",
+      "aliases": [],
+      "wikiTitle": "Bloodhound",
+      "manualPopularity": 3
+    },
+    {
+      "id": "irish-wolfhound",
+      "name": "Irish Wolfhound",
+      "aliases": [],
+      "wikiTitle": "Irish Wolfhound",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scottish-deerhound",
+      "name": "Scottish Deerhound",
+      "aliases": [
+        "deerhound"
+      ],
+      "wikiTitle": "Scottish Deerhound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "weimaraner",
+      "name": "Weimaraner",
+      "aliases": [],
+      "wikiTitle": "Weimaraner",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vizsla",
+      "name": "Vizsla",
+      "aliases": [
+        "hungarian vizsla"
+      ],
+      "wikiTitle": "Vizsla",
+      "manualPopularity": 2
+    },
+    {
+      "id": "german-shorthaired-pointer",
+      "name": "German Shorthaired Pointer",
+      "aliases": [
+        "gsp"
+      ],
+      "wikiTitle": "German Shorthaired Pointer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pointer",
+      "name": "Pointer",
+      "aliases": [
+        "english pointer"
+      ],
+      "wikiTitle": "Pointer (dog breed)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "english-setter",
+      "name": "English Setter",
+      "aliases": [],
+      "wikiTitle": "English Setter",
+      "manualPopularity": 2
+    },
+    {
+      "id": "irish-setter",
+      "name": "Irish Setter",
+      "aliases": [
+        "red setter"
+      ],
+      "wikiTitle": "Irish Setter",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gordon-setter",
+      "name": "Gordon Setter",
+      "aliases": [],
+      "wikiTitle": "Gordon Setter",
+      "manualPopularity": 1
+    },
+    {
+      "id": "english-springer-spaniel",
+      "name": "English Springer Spaniel",
+      "aliases": [
+        "springer spaniel",
+        "springer"
+      ],
+      "wikiTitle": "English Springer Spaniel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brittany",
+      "name": "Brittany",
+      "aliases": [
+        "brittany spaniel"
+      ],
+      "wikiTitle": "Brittany dog",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chow-chow",
+      "name": "Chow Chow",
+      "aliases": [
+        "chow"
+      ],
+      "wikiTitle": "Chow Chow",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shar-pei",
+      "name": "Shar Pei",
+      "aliases": [
+        "chinese shar pei"
+      ],
+      "wikiTitle": "Shar Pei",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lhasa-apso",
+      "name": "Lhasa Apso",
+      "aliases": [],
+      "wikiTitle": "Lhasa Apso",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pekingese",
+      "name": "Pekingese",
+      "aliases": [],
+      "wikiTitle": "Pekingese",
+      "manualPopularity": 3
+    },
+    {
+      "id": "papillon",
+      "name": "Papillon",
+      "aliases": [],
+      "wikiTitle": "Papillon dog",
+      "manualPopularity": 2
+    },
+    {
+      "id": "basenji",
+      "name": "Basenji",
+      "aliases": [],
+      "wikiTitle": "Basenji",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rhodesian-ridgeback",
+      "name": "Rhodesian Ridgeback",
+      "aliases": [
+        "ridgeback"
+      ],
+      "wikiTitle": "Rhodesian Ridgeback",
+      "manualPopularity": 2
+    },
+    {
+      "id": "old-english-sheepdog",
+      "name": "Old English Sheepdog",
+      "aliases": [],
+      "wikiTitle": "Old English Sheepdog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shetland-sheepdog",
+      "name": "Shetland Sheepdog",
+      "aliases": [
+        "sheltie"
+      ],
+      "wikiTitle": "Shetland Sheepdog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rough-collie",
+      "name": "Rough Collie",
+      "aliases": [
+        "collie"
+      ],
+      "wikiTitle": "Rough Collie",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bearded-collie",
+      "name": "Bearded Collie",
+      "aliases": [],
+      "wikiTitle": "Bearded Collie",
+      "manualPopularity": 2
+    },
+    {
+      "id": "australian-cattle-dog",
+      "name": "Australian Cattle Dog",
+      "aliases": [
+        "blue heeler",
+        "red heeler",
+        "heeler"
+      ],
+      "wikiTitle": "Australian Cattle Dog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "belgian-malinois",
+      "name": "Belgian Malinois",
+      "aliases": [
+        "malinois"
+      ],
+      "wikiTitle": "Belgian Malinois",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cane-corso",
+      "name": "Cane Corso",
+      "aliases": [],
+      "wikiTitle": "Cane Corso",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dogue-de-bordeaux",
+      "name": "Dogue de Bordeaux",
+      "aliases": [
+        "french mastiff"
+      ],
+      "wikiTitle": "Dogue de Bordeaux",
+      "manualPopularity": 2
+    },
+    {
+      "id": "neapolitan-mastiff",
+      "name": "Neapolitan Mastiff",
+      "aliases": [],
+      "wikiTitle": "Neapolitan Mastiff",
+      "manualPopularity": 2
+    },
+    {
+      "id": "leonberger",
+      "name": "Leonberger",
+      "aliases": [],
+      "wikiTitle": "Leonberger",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-pyrenees",
+      "name": "Great Pyrenees",
+      "aliases": [
+        "pyrenean mountain dog"
+      ],
+      "wikiTitle": "Great Pyrenees",
+      "manualPopularity": 2
+    },
+    {
+      "id": "anatolian-shepherd",
+      "name": "Anatolian Shepherd",
+      "aliases": [
+        "kangal"
+      ],
+      "wikiTitle": "Anatolian Shepherd",
+      "manualPopularity": 1
+    },
+    {
+      "id": "komondor",
+      "name": "Komondor",
+      "aliases": [],
+      "wikiTitle": "Komondor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "puli",
+      "name": "Puli",
+      "aliases": [],
+      "wikiTitle": "Puli dog",
+      "manualPopularity": 1
+    },
+    {
+      "id": "xoloitzcuintli",
+      "name": "Xoloitzcuintli",
+      "aliases": [
+        "xolo",
+        "mexican hairless dog"
+      ],
+      "wikiTitle": "Xoloitzcuintle",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "chinese-crested",
+      "name": "Chinese Crested",
+      "aliases": [
+        "chinese crested dog"
+      ],
+      "wikiTitle": "Chinese Crested",
+      "manualPopularity": 2
+    },
+    {
+      "id": "havanese",
+      "name": "Havanese",
+      "aliases": [],
+      "wikiTitle": "Havanese dog",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coton-de-tulear",
+      "name": "Coton de Tulear",
+      "aliases": [
+        "coton"
+      ],
+      "wikiTitle": "Coton de Tulear",
+      "manualPopularity": 1
+    },
+    {
+      "id": "boston-terrier",
+      "name": "Boston Terrier",
+      "aliases": [],
+      "wikiTitle": "Boston Terrier",
+      "manualPopularity": 3
+    },
+    {
+      "id": "border-terrier",
+      "name": "Border Terrier",
+      "aliases": [],
+      "wikiTitle": "Border Terrier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bedlington-terrier",
+      "name": "Bedlington Terrier",
+      "aliases": [
+        "bedlington"
+      ],
+      "wikiTitle": "Bedlington Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kerry-blue-terrier",
+      "name": "Kerry Blue Terrier",
+      "aliases": [],
+      "wikiTitle": "Kerry Blue Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "soft-coated-wheaten-terrier",
+      "name": "Soft-coated Wheaten Terrier",
+      "aliases": [
+        "wheaten terrier"
+      ],
+      "wikiTitle": "Soft-coated Wheaten Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "norwich-terrier",
+      "name": "Norwich Terrier",
+      "aliases": [],
+      "wikiTitle": "Norwich Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "norfolk-terrier",
+      "name": "Norfolk Terrier",
+      "aliases": [],
+      "wikiTitle": "Norfolk Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "affenpinscher",
+      "name": "Affenpinscher",
+      "aliases": [],
+      "wikiTitle": "Affenpinscher",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brussels-griffon",
+      "name": "Brussels Griffon",
+      "aliases": [
+        "griffon bruxellois"
+      ],
+      "wikiTitle": "Brussels Griffon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saluki",
+      "name": "Saluki",
+      "aliases": [],
+      "wikiTitle": "Saluki",
+      "manualPopularity": 2
+    },
+    {
+      "id": "borzoi",
+      "name": "Borzoi",
+      "aliases": [
+        "russian wolfhound"
+      ],
+      "wikiTitle": "Borzoi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lagotto-romagnolo",
+      "name": "Lagotto Romagnolo",
+      "aliases": [
+        "lagotto"
+      ],
+      "wikiTitle": "Lagotto Romagnolo",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "portuguese-water-dog",
+      "name": "Portuguese Water Dog",
+      "aliases": [],
+      "wikiTitle": "Portuguese Water Dog",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spanish-water-dog",
+      "name": "Spanish Water Dog",
+      "aliases": [],
+      "wikiTitle": "Spanish Water Dog",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nova-scotia-duck-tolling-retriever",
+      "name": "Nova Scotia Duck Tolling Retriever",
+      "aliases": [
+        "toller",
+        "duck toller"
+      ],
+      "wikiTitle": "Nova Scotia Duck Tolling Retriever",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chesapeake-bay-retriever",
+      "name": "Chesapeake Bay Retriever",
+      "aliases": [],
+      "wikiTitle": "Chesapeake Bay Retriever",
+      "manualPopularity": 1
+    },
+    {
+      "id": "flat-coated-retriever",
+      "name": "Flat-Coated Retriever",
+      "aliases": [
+        "flatcoat"
+      ],
+      "wikiTitle": "Flat-Coated Retriever",
+      "manualPopularity": 1
+    },
+    {
+      "id": "otterhound",
+      "name": "Otterhound",
+      "aliases": [],
+      "wikiTitle": "Otterhound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bluetick-coonhound",
+      "name": "Bluetick Coonhound",
+      "aliases": [],
+      "wikiTitle": "Bluetick Coonhound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "redbone-coonhound",
+      "name": "Redbone Coonhound",
+      "aliases": [],
+      "wikiTitle": "Redbone Coonhound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "catahoula-leopard-dog",
+      "name": "Catahoula Leopard Dog",
+      "aliases": [
+        "catahoula"
+      ],
+      "wikiTitle": "Catahoula Leopard Dog",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rat-terrier",
+      "name": "Rat Terrier",
+      "aliases": [],
+      "wikiTitle": "Rat Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pharaoh-hound",
+      "name": "Pharaoh Hound",
+      "aliases": [],
+      "wikiTitle": "Pharaoh Hound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ibizan-hound",
+      "name": "Ibizan Hound",
+      "aliases": [],
+      "wikiTitle": "Ibizan Hound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tibetan-mastiff",
+      "name": "Tibetan Mastiff",
+      "aliases": [],
+      "wikiTitle": "Tibetan Mastiff",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tibetan-terrier",
+      "name": "Tibetan Terrier",
+      "aliases": [],
+      "wikiTitle": "Tibetan Terrier",
+      "manualPopularity": 1
+    },
+    {
+      "id": "keeshond",
+      "name": "Keeshond",
+      "aliases": [],
+      "wikiTitle": "Keeshond",
+      "manualPopularity": 1
+    },
+    {
+      "id": "finnish-spitz",
+      "name": "Finnish Spitz",
+      "aliases": [],
+      "wikiTitle": "Finnish Spitz",
+      "manualPopularity": 1
+    },
+    {
+      "id": "norwegian-elkhound",
+      "name": "Norwegian Elkhound",
+      "aliases": [
+        "elkhound"
+      ],
+      "wikiTitle": "Norwegian Elkhound",
+      "manualPopularity": 1
+    },
+    {
+      "id": "schipperke",
+      "name": "Schipperke",
+      "aliases": [],
+      "wikiTitle": "Schipperke",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mudi",
+      "name": "Mudi",
+      "aliases": [],
+      "wikiTitle": "Mudi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bergamasco",
+      "name": "Bergamasco",
+      "aliases": [],
+      "wikiTitle": "Bergamasco Shepherd",
+      "manualPopularity": 1
+    }
+  ]
+}

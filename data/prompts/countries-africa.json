@@ -1,0 +1,412 @@
+{
+  "id": "countries-africa",
+  "text": "Name a country in Africa",
+  "category": "geography",
+  "notes": "UN member states only.",
+  "answers": [
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "aliases": [],
+      "wikiTitle": "Nigeria",
+      "manualPopularity": 5
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "aliases": [],
+      "wikiTitle": "Egypt",
+      "manualPopularity": 5
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "aliases": [
+        "rsa"
+      ],
+      "wikiTitle": "South Africa",
+      "manualPopularity": 5
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "aliases": [],
+      "wikiTitle": "Kenya",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ethiopia",
+      "name": "Ethiopia",
+      "aliases": [],
+      "wikiTitle": "Ethiopia",
+      "manualPopularity": 5
+    },
+    {
+      "id": "morocco",
+      "name": "Morocco",
+      "aliases": [],
+      "wikiTitle": "Morocco",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ghana",
+      "name": "Ghana",
+      "aliases": [],
+      "wikiTitle": "Ghana",
+      "manualPopularity": 4
+    },
+    {
+      "id": "algeria",
+      "name": "Algeria",
+      "aliases": [],
+      "wikiTitle": "Algeria",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tunisia",
+      "name": "Tunisia",
+      "aliases": [],
+      "wikiTitle": "Tunisia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "libya",
+      "name": "Libya",
+      "aliases": [],
+      "wikiTitle": "Libya",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sudan",
+      "name": "Sudan",
+      "aliases": [],
+      "wikiTitle": "Sudan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "south-sudan",
+      "name": "South Sudan",
+      "aliases": [],
+      "wikiTitle": "South Sudan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "somalia",
+      "name": "Somalia",
+      "aliases": [],
+      "wikiTitle": "Somalia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "uganda",
+      "name": "Uganda",
+      "aliases": [],
+      "wikiTitle": "Uganda",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tanzania",
+      "name": "Tanzania",
+      "aliases": [],
+      "wikiTitle": "Tanzania",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rwanda",
+      "name": "Rwanda",
+      "aliases": [],
+      "wikiTitle": "Rwanda",
+      "manualPopularity": 4
+    },
+    {
+      "id": "burundi",
+      "name": "Burundi",
+      "aliases": [],
+      "wikiTitle": "Burundi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "democratic-republic-of-the-congo",
+      "name": "Democratic Republic of the Congo",
+      "aliases": [
+        "drc",
+        "dr congo",
+        "congo kinshasa",
+        "zaire"
+      ],
+      "wikiTitle": "Democratic Republic of the Congo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "republic-of-the-congo",
+      "name": "Republic of the Congo",
+      "aliases": [
+        "congo",
+        "congo brazzaville"
+      ],
+      "wikiTitle": "Republic of the Congo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "angola",
+      "name": "Angola",
+      "aliases": [],
+      "wikiTitle": "Angola",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zambia",
+      "name": "Zambia",
+      "aliases": [],
+      "wikiTitle": "Zambia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zimbabwe",
+      "name": "Zimbabwe",
+      "aliases": [],
+      "wikiTitle": "Zimbabwe",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mozambique",
+      "name": "Mozambique",
+      "aliases": [],
+      "wikiTitle": "Mozambique",
+      "manualPopularity": 3
+    },
+    {
+      "id": "malawi",
+      "name": "Malawi",
+      "aliases": [],
+      "wikiTitle": "Malawi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "botswana",
+      "name": "Botswana",
+      "aliases": [],
+      "wikiTitle": "Botswana",
+      "manualPopularity": 3
+    },
+    {
+      "id": "namibia",
+      "name": "Namibia",
+      "aliases": [],
+      "wikiTitle": "Namibia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "madagascar",
+      "name": "Madagascar",
+      "aliases": [],
+      "wikiTitle": "Madagascar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lesotho",
+      "name": "Lesotho",
+      "aliases": [],
+      "wikiTitle": "Lesotho",
+      "manualPopularity": 2
+    },
+    {
+      "id": "eswatini",
+      "name": "Eswatini",
+      "aliases": [
+        "swaziland"
+      ],
+      "wikiTitle": "Eswatini",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mauritius",
+      "name": "Mauritius",
+      "aliases": [],
+      "wikiTitle": "Mauritius",
+      "manualPopularity": 3
+    },
+    {
+      "id": "seychelles",
+      "name": "Seychelles",
+      "aliases": [],
+      "wikiTitle": "Seychelles",
+      "manualPopularity": 3
+    },
+    {
+      "id": "comoros",
+      "name": "Comoros",
+      "aliases": [],
+      "wikiTitle": "Comoros",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cape-verde",
+      "name": "Cape Verde",
+      "aliases": [
+        "cabo verde"
+      ],
+      "wikiTitle": "Cape Verde",
+      "manualPopularity": 2
+    },
+    {
+      "id": "senegal",
+      "name": "Senegal",
+      "aliases": [],
+      "wikiTitle": "Senegal",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mali",
+      "name": "Mali",
+      "aliases": [],
+      "wikiTitle": "Mali",
+      "manualPopularity": 3
+    },
+    {
+      "id": "niger",
+      "name": "Niger",
+      "aliases": [],
+      "wikiTitle": "Niger",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chad",
+      "name": "Chad",
+      "aliases": [],
+      "wikiTitle": "Chad",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mauritania",
+      "name": "Mauritania",
+      "aliases": [],
+      "wikiTitle": "Mauritania",
+      "manualPopularity": 2
+    },
+    {
+      "id": "the-gambia",
+      "name": "The Gambia",
+      "aliases": [
+        "gambia"
+      ],
+      "wikiTitle": "The Gambia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "guinea",
+      "name": "Guinea",
+      "aliases": [],
+      "wikiTitle": "Guinea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "guinea-bissau",
+      "name": "Guinea-Bissau",
+      "aliases": [
+        "guinea bissau"
+      ],
+      "wikiTitle": "Guinea-Bissau",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sierra-leone",
+      "name": "Sierra Leone",
+      "aliases": [],
+      "wikiTitle": "Sierra Leone",
+      "manualPopularity": 3
+    },
+    {
+      "id": "liberia",
+      "name": "Liberia",
+      "aliases": [],
+      "wikiTitle": "Liberia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ivory-coast",
+      "name": "Ivory Coast",
+      "aliases": [
+        "cote divoire",
+        "côte d'ivoire"
+      ],
+      "wikiTitle": "Ivory Coast",
+      "manualPopularity": 3
+    },
+    {
+      "id": "burkina-faso",
+      "name": "Burkina Faso",
+      "aliases": [],
+      "wikiTitle": "Burkina Faso",
+      "manualPopularity": 2
+    },
+    {
+      "id": "togo",
+      "name": "Togo",
+      "aliases": [],
+      "wikiTitle": "Togo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "benin",
+      "name": "Benin",
+      "aliases": [],
+      "wikiTitle": "Benin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "aliases": [],
+      "wikiTitle": "Cameroon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "central-african-republic",
+      "name": "Central African Republic",
+      "aliases": [
+        "car"
+      ],
+      "wikiTitle": "Central African Republic",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gabon",
+      "name": "Gabon",
+      "aliases": [],
+      "wikiTitle": "Gabon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "equatorial-guinea",
+      "name": "Equatorial Guinea",
+      "aliases": [],
+      "wikiTitle": "Equatorial Guinea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sao-tome-and-principe",
+      "name": "São Tomé and Príncipe",
+      "aliases": [
+        "sao tome"
+      ],
+      "wikiTitle": "São Tomé and Príncipe",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "djibouti",
+      "name": "Djibouti",
+      "aliases": [],
+      "wikiTitle": "Djibouti",
+      "manualPopularity": 2
+    },
+    {
+      "id": "eritrea",
+      "name": "Eritrea",
+      "aliases": [],
+      "wikiTitle": "Eritrea",
+      "manualPopularity": 2
+    }
+  ]
+}

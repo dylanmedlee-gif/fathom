@@ -1,0 +1,689 @@
+{
+  "id": "units-of-measurement",
+  "text": "Name a unit of measurement",
+  "category": "science",
+  "answers": [
+    {
+      "id": "metre",
+      "name": "Metre",
+      "aliases": [
+        "meter"
+      ],
+      "wikiTitle": "Metre",
+      "manualPopularity": 5
+    },
+    {
+      "id": "kilometre",
+      "name": "Kilometre",
+      "aliases": [
+        "kilometer",
+        "km"
+      ],
+      "wikiTitle": "Kilometre",
+      "manualPopularity": 5
+    },
+    {
+      "id": "centimetre",
+      "name": "Centimetre",
+      "aliases": [
+        "centimeter",
+        "cm"
+      ],
+      "wikiTitle": "Centimetre",
+      "manualPopularity": 5
+    },
+    {
+      "id": "millimetre",
+      "name": "Millimetre",
+      "aliases": [
+        "millimeter",
+        "mm"
+      ],
+      "wikiTitle": "Millimetre",
+      "manualPopularity": 4
+    },
+    {
+      "id": "micrometre",
+      "name": "Micrometre",
+      "aliases": [
+        "micrometer",
+        "micron"
+      ],
+      "wikiTitle": "Micrometre",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nanometre",
+      "name": "Nanometre",
+      "aliases": [
+        "nanometer"
+      ],
+      "wikiTitle": "Nanometre",
+      "manualPopularity": 3
+    },
+    {
+      "id": "inch",
+      "name": "Inch",
+      "aliases": [],
+      "wikiTitle": "Inch",
+      "manualPopularity": 5
+    },
+    {
+      "id": "foot",
+      "name": "Foot",
+      "aliases": [
+        "feet"
+      ],
+      "wikiTitle": "Foot (unit)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "yard",
+      "name": "Yard",
+      "aliases": [],
+      "wikiTitle": "Yard",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mile",
+      "name": "Mile",
+      "aliases": [],
+      "wikiTitle": "Mile",
+      "manualPopularity": 5
+    },
+    {
+      "id": "nautical-mile",
+      "name": "Nautical mile",
+      "aliases": [],
+      "wikiTitle": "Nautical mile",
+      "manualPopularity": 3
+    },
+    {
+      "id": "light-year",
+      "name": "Light-year",
+      "aliases": [
+        "light year",
+        "lightyear"
+      ],
+      "wikiTitle": "Light-year",
+      "manualPopularity": 4
+    },
+    {
+      "id": "parsec",
+      "name": "Parsec",
+      "aliases": [],
+      "wikiTitle": "Parsec",
+      "manualPopularity": 2
+    },
+    {
+      "id": "astronomical-unit",
+      "name": "Astronomical unit",
+      "aliases": [
+        "au"
+      ],
+      "wikiTitle": "Astronomical unit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "angstrom",
+      "name": "Ångström",
+      "aliases": [
+        "angstrom"
+      ],
+      "wikiTitle": "Ångström",
+      "manualPopularity": 1
+    },
+    {
+      "id": "furlong",
+      "name": "Furlong",
+      "aliases": [],
+      "wikiTitle": "Furlong",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chain",
+      "name": "Chain",
+      "aliases": [],
+      "wikiTitle": "Chain (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rod",
+      "name": "Rod",
+      "aliases": [],
+      "wikiTitle": "Rod (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "league",
+      "name": "League",
+      "aliases": [],
+      "wikiTitle": "League (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom",
+      "aliases": [],
+      "wikiTitle": "Fathom",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "gram",
+      "name": "Gram",
+      "aliases": [
+        "gramme"
+      ],
+      "wikiTitle": "Gram",
+      "manualPopularity": 5
+    },
+    {
+      "id": "kilogram",
+      "name": "Kilogram",
+      "aliases": [
+        "kilo",
+        "kilogramme",
+        "kg"
+      ],
+      "wikiTitle": "Kilogram",
+      "manualPopularity": 5
+    },
+    {
+      "id": "milligram",
+      "name": "Milligram",
+      "aliases": [
+        "mg"
+      ],
+      "wikiTitle": "Milligram",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tonne",
+      "name": "Tonne",
+      "aliases": [
+        "metric ton"
+      ],
+      "wikiTitle": "Tonne",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ton",
+      "name": "Ton",
+      "aliases": [],
+      "wikiTitle": "Ton",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pound",
+      "name": "Pound",
+      "aliases": [
+        "lb",
+        "lbs"
+      ],
+      "wikiTitle": "Pound (mass)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ounce",
+      "name": "Ounce",
+      "aliases": [
+        "oz"
+      ],
+      "wikiTitle": "Ounce",
+      "manualPopularity": 4
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "aliases": [],
+      "wikiTitle": "Stone (unit)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "grain",
+      "name": "Grain",
+      "aliases": [],
+      "wikiTitle": "Grain (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carat",
+      "name": "Carat",
+      "aliases": [],
+      "wikiTitle": "Carat (mass)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "litre",
+      "name": "Litre",
+      "aliases": [
+        "liter"
+      ],
+      "wikiTitle": "Litre",
+      "manualPopularity": 5
+    },
+    {
+      "id": "millilitre",
+      "name": "Millilitre",
+      "aliases": [
+        "milliliter",
+        "ml"
+      ],
+      "wikiTitle": "Millilitre",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gallon",
+      "name": "Gallon",
+      "aliases": [],
+      "wikiTitle": "Gallon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "quart",
+      "name": "Quart",
+      "aliases": [],
+      "wikiTitle": "Quart",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pint",
+      "name": "Pint",
+      "aliases": [],
+      "wikiTitle": "Pint",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cup",
+      "name": "Cup",
+      "aliases": [],
+      "wikiTitle": "Cup (unit)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tablespoon",
+      "name": "Tablespoon",
+      "aliases": [
+        "tbsp"
+      ],
+      "wikiTitle": "Tablespoon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "teaspoon",
+      "name": "Teaspoon",
+      "aliases": [
+        "tsp"
+      ],
+      "wikiTitle": "Teaspoon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fluid-ounce",
+      "name": "Fluid ounce",
+      "aliases": [
+        "fl oz"
+      ],
+      "wikiTitle": "Fluid ounce",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bushel",
+      "name": "Bushel",
+      "aliases": [],
+      "wikiTitle": "Bushel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barrel",
+      "name": "Barrel",
+      "aliases": [],
+      "wikiTitle": "Barrel (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "acre",
+      "name": "Acre",
+      "aliases": [],
+      "wikiTitle": "Acre",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hectare",
+      "name": "Hectare",
+      "aliases": [],
+      "wikiTitle": "Hectare",
+      "manualPopularity": 3
+    },
+    {
+      "id": "second",
+      "name": "Second",
+      "aliases": [],
+      "wikiTitle": "Second",
+      "manualPopularity": 5
+    },
+    {
+      "id": "minute",
+      "name": "Minute",
+      "aliases": [],
+      "wikiTitle": "Minute",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hour",
+      "name": "Hour",
+      "aliases": [],
+      "wikiTitle": "Hour",
+      "manualPopularity": 5
+    },
+    {
+      "id": "day",
+      "name": "Day",
+      "aliases": [],
+      "wikiTitle": "Day",
+      "manualPopularity": 4
+    },
+    {
+      "id": "week",
+      "name": "Week",
+      "aliases": [],
+      "wikiTitle": "Week",
+      "manualPopularity": 3
+    },
+    {
+      "id": "year",
+      "name": "Year",
+      "aliases": [],
+      "wikiTitle": "Year",
+      "manualPopularity": 4
+    },
+    {
+      "id": "decade",
+      "name": "Decade",
+      "aliases": [],
+      "wikiTitle": "Decade",
+      "manualPopularity": 3
+    },
+    {
+      "id": "century",
+      "name": "Century",
+      "aliases": [],
+      "wikiTitle": "Century",
+      "manualPopularity": 3
+    },
+    {
+      "id": "millennium",
+      "name": "Millennium",
+      "aliases": [],
+      "wikiTitle": "Millennium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kelvin",
+      "name": "Kelvin",
+      "aliases": [],
+      "wikiTitle": "Kelvin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "celsius",
+      "name": "Celsius",
+      "aliases": [
+        "degree celsius",
+        "degrees celsius",
+        "centigrade"
+      ],
+      "wikiTitle": "Celsius",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fahrenheit",
+      "name": "Fahrenheit",
+      "aliases": [
+        "degree fahrenheit",
+        "degrees fahrenheit"
+      ],
+      "wikiTitle": "Fahrenheit",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ampere",
+      "name": "Ampere",
+      "aliases": [
+        "amp"
+      ],
+      "wikiTitle": "Ampere",
+      "manualPopularity": 3
+    },
+    {
+      "id": "volt",
+      "name": "Volt",
+      "aliases": [],
+      "wikiTitle": "Volt",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ohm",
+      "name": "Ohm",
+      "aliases": [],
+      "wikiTitle": "Ohm",
+      "manualPopularity": 3
+    },
+    {
+      "id": "watt",
+      "name": "Watt",
+      "aliases": [],
+      "wikiTitle": "Watt",
+      "manualPopularity": 4
+    },
+    {
+      "id": "joule",
+      "name": "Joule",
+      "aliases": [],
+      "wikiTitle": "Joule",
+      "manualPopularity": 3
+    },
+    {
+      "id": "calorie",
+      "name": "Calorie",
+      "aliases": [],
+      "wikiTitle": "Calorie",
+      "manualPopularity": 4
+    },
+    {
+      "id": "newton",
+      "name": "Newton",
+      "aliases": [],
+      "wikiTitle": "Newton (unit)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pascal",
+      "name": "Pascal",
+      "aliases": [],
+      "wikiTitle": "Pascal (unit)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hertz",
+      "name": "Hertz",
+      "aliases": [],
+      "wikiTitle": "Hertz",
+      "manualPopularity": 3
+    },
+    {
+      "id": "coulomb",
+      "name": "Coulomb",
+      "aliases": [],
+      "wikiTitle": "Coulomb",
+      "manualPopularity": 2
+    },
+    {
+      "id": "farad",
+      "name": "Farad",
+      "aliases": [],
+      "wikiTitle": "Farad",
+      "manualPopularity": 2
+    },
+    {
+      "id": "henry",
+      "name": "Henry",
+      "aliases": [],
+      "wikiTitle": "Henry (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "aliases": [],
+      "wikiTitle": "Tesla (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "weber",
+      "name": "Weber",
+      "aliases": [],
+      "wikiTitle": "Weber (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mole",
+      "name": "Mole",
+      "aliases": [],
+      "wikiTitle": "Mole (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "candela",
+      "name": "Candela",
+      "aliases": [],
+      "wikiTitle": "Candela",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lumen",
+      "name": "Lumen",
+      "aliases": [],
+      "wikiTitle": "Lumen (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lux",
+      "name": "Lux",
+      "aliases": [],
+      "wikiTitle": "Lux",
+      "manualPopularity": 2
+    },
+    {
+      "id": "becquerel",
+      "name": "Becquerel",
+      "aliases": [],
+      "wikiTitle": "Becquerel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sievert",
+      "name": "Sievert",
+      "aliases": [],
+      "wikiTitle": "Sievert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "aliases": [
+        "grey"
+      ],
+      "wikiTitle": "Gray (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "decibel",
+      "name": "Decibel",
+      "aliases": [],
+      "wikiTitle": "Decibel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "aliases": [],
+      "wikiTitle": "Bar (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "atmosphere",
+      "name": "Atmosphere",
+      "aliases": [],
+      "wikiTitle": "Atmosphere (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "horsepower",
+      "name": "Horsepower",
+      "aliases": [],
+      "wikiTitle": "Horsepower",
+      "manualPopularity": 3
+    },
+    {
+      "id": "byte",
+      "name": "Byte",
+      "aliases": [],
+      "wikiTitle": "Byte",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bit",
+      "name": "Bit",
+      "aliases": [],
+      "wikiTitle": "Bit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "knot",
+      "name": "Knot",
+      "aliases": [],
+      "wikiTitle": "Knot (unit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "radian",
+      "name": "Radian",
+      "aliases": [],
+      "wikiTitle": "Radian",
+      "manualPopularity": 2
+    },
+    {
+      "id": "degree",
+      "name": "Degree",
+      "aliases": [
+        "degrees of angle"
+      ],
+      "wikiTitle": "Degree (angle)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cubit",
+      "name": "Cubit",
+      "aliases": [],
+      "wikiTitle": "Cubit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hand",
+      "name": "Hand",
+      "aliases": [],
+      "wikiTitle": "Hand (unit)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "smoot",
+      "name": "Smoot",
+      "aliases": [],
+      "wikiTitle": "Smoot",
+      "manualPopularity": 1,
+      "redHerring": true
+    }
+  ]
+}

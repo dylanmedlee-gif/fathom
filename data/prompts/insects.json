@@ -1,0 +1,654 @@
+{
+  "id": "insects",
+  "text": "Name an insect",
+  "category": "animals",
+  "notes": "Six-legged insects only. Spiders, ticks, centipedes and scorpions are not insects.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "ant",
+      "name": "Ant",
+      "aliases": [],
+      "wikiTitle": "Ant",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bee",
+      "name": "Bee",
+      "aliases": [
+        "honeybee",
+        "honey bee"
+      ],
+      "wikiTitle": "Bee",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bumblebee",
+      "name": "Bumblebee",
+      "aliases": [
+        "bumble bee"
+      ],
+      "wikiTitle": "Bumblebee",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wasp",
+      "name": "Wasp",
+      "aliases": [],
+      "wikiTitle": "Wasp",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hornet",
+      "name": "Hornet",
+      "aliases": [],
+      "wikiTitle": "Hornet",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fly",
+      "name": "Fly",
+      "aliases": [
+        "housefly",
+        "house fly"
+      ],
+      "wikiTitle": "Housefly",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mosquito",
+      "name": "Mosquito",
+      "aliases": [],
+      "wikiTitle": "Mosquito",
+      "manualPopularity": 5
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "aliases": [],
+      "wikiTitle": "Butterfly",
+      "manualPopularity": 5
+    },
+    {
+      "id": "monarch-butterfly",
+      "name": "Monarch Butterfly",
+      "aliases": [
+        "monarch"
+      ],
+      "wikiTitle": "Monarch Butterfly",
+      "manualPopularity": 3
+    },
+    {
+      "id": "moth",
+      "name": "Moth",
+      "aliases": [],
+      "wikiTitle": "Moth",
+      "manualPopularity": 4
+    },
+    {
+      "id": "beetle",
+      "name": "Beetle",
+      "aliases": [],
+      "wikiTitle": "Beetle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ladybug",
+      "name": "Ladybug",
+      "aliases": [
+        "ladybird",
+        "lady beetle"
+      ],
+      "wikiTitle": "Coccinellidae",
+      "manualPopularity": 5
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "aliases": [
+        "lightning bug"
+      ],
+      "wikiTitle": "Firefly",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cockroach",
+      "name": "Cockroach",
+      "aliases": [
+        "roach"
+      ],
+      "wikiTitle": "Cockroach",
+      "manualPopularity": 5
+    },
+    {
+      "id": "termite",
+      "name": "Termite",
+      "aliases": [],
+      "wikiTitle": "Termite",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grasshopper",
+      "name": "Grasshopper",
+      "aliases": [],
+      "wikiTitle": "Grasshopper",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "aliases": [],
+      "wikiTitle": "Cricket (insect)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "locust",
+      "name": "Locust",
+      "aliases": [],
+      "wikiTitle": "Locust",
+      "manualPopularity": 3
+    },
+    {
+      "id": "katydid",
+      "name": "Katydid",
+      "aliases": [
+        "bush cricket"
+      ],
+      "wikiTitle": "Katydid",
+      "manualPopularity": 2
+    },
+    {
+      "id": "praying-mantis",
+      "name": "Praying Mantis",
+      "aliases": [
+        "mantis"
+      ],
+      "wikiTitle": "Praying Mantis",
+      "manualPopularity": 4
+    },
+    {
+      "id": "stick-insect",
+      "name": "Stick Insect",
+      "aliases": [
+        "walking stick",
+        "stick bug"
+      ],
+      "wikiTitle": "Stick Insect",
+      "manualPopularity": 3
+    },
+    {
+      "id": "leaf-insect",
+      "name": "Leaf Insect",
+      "aliases": [],
+      "wikiTitle": "Leaf Insect",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dragonfly",
+      "name": "Dragonfly",
+      "aliases": [],
+      "wikiTitle": "Dragonfly",
+      "manualPopularity": 4
+    },
+    {
+      "id": "damselfly",
+      "name": "Damselfly",
+      "aliases": [],
+      "wikiTitle": "Damselfly",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mayfly",
+      "name": "Mayfly",
+      "aliases": [],
+      "wikiTitle": "Mayfly",
+      "manualPopularity": 2
+    },
+    {
+      "id": "earwig",
+      "name": "Earwig",
+      "aliases": [],
+      "wikiTitle": "Earwig",
+      "manualPopularity": 3
+    },
+    {
+      "id": "flea",
+      "name": "Flea",
+      "aliases": [],
+      "wikiTitle": "Flea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "louse",
+      "name": "Louse",
+      "aliases": [
+        "lice",
+        "head louse"
+      ],
+      "wikiTitle": "Louse",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bed-bug",
+      "name": "Bed Bug",
+      "aliases": [
+        "bedbug"
+      ],
+      "wikiTitle": "Bed Bug",
+      "manualPopularity": 3
+    },
+    {
+      "id": "aphid",
+      "name": "Aphid",
+      "aliases": [
+        "greenfly"
+      ],
+      "wikiTitle": "Aphid",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cicada",
+      "name": "Cicada",
+      "aliases": [],
+      "wikiTitle": "Cicada",
+      "manualPopularity": 3
+    },
+    {
+      "id": "stink-bug",
+      "name": "Stink Bug",
+      "aliases": [
+        "shield bug"
+      ],
+      "wikiTitle": "Stink Bug",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pond-skater",
+      "name": "Pond Skater",
+      "aliases": [
+        "water strider"
+      ],
+      "wikiTitle": "Gerridae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "weevil",
+      "name": "Weevil",
+      "aliases": [],
+      "wikiTitle": "Weevil",
+      "manualPopularity": 2
+    },
+    {
+      "id": "scarab-beetle",
+      "name": "Scarab Beetle",
+      "aliases": [
+        "scarab"
+      ],
+      "wikiTitle": "Scarab Beetle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dung-beetle",
+      "name": "Dung Beetle",
+      "aliases": [],
+      "wikiTitle": "Dung Beetle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "stag-beetle",
+      "name": "Stag Beetle",
+      "aliases": [],
+      "wikiTitle": "Stag Beetle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rhinoceros-beetle",
+      "name": "Rhinoceros Beetle",
+      "aliases": [],
+      "wikiTitle": "Rhinoceros Beetle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "goliath-beetle",
+      "name": "Goliath Beetle",
+      "aliases": [
+        "goliath"
+      ],
+      "wikiTitle": "Goliath Beetle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hercules-beetle",
+      "name": "Hercules Beetle",
+      "aliases": [],
+      "wikiTitle": "Hercules Beetle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "silverfish",
+      "name": "Silverfish",
+      "aliases": [],
+      "wikiTitle": "Silverfish",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gnat",
+      "name": "Gnat",
+      "aliases": [],
+      "wikiTitle": "Gnat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "midge",
+      "name": "Midge",
+      "aliases": [],
+      "wikiTitle": "Midge",
+      "manualPopularity": 2
+    },
+    {
+      "id": "horsefly",
+      "name": "Horsefly",
+      "aliases": [
+        "horse fly"
+      ],
+      "wikiTitle": "Horsefly",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tsetse-fly",
+      "name": "Tsetse Fly",
+      "aliases": [
+        "tsetse"
+      ],
+      "wikiTitle": "Tsetse Fly",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fruit-fly",
+      "name": "Fruit Fly",
+      "aliases": [
+        "drosophila"
+      ],
+      "wikiTitle": "Fruit Fly",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crane-fly",
+      "name": "Crane Fly",
+      "aliases": [
+        "daddy longlegs",
+        "daddy long legs"
+      ],
+      "wikiTitle": "Crane Fly",
+      "manualPopularity": 2
+    },
+    {
+      "id": "botfly",
+      "name": "Botfly",
+      "aliases": [
+        "bot fly"
+      ],
+      "wikiTitle": "Botfly",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sawfly",
+      "name": "Sawfly",
+      "aliases": [],
+      "wikiTitle": "Sawfly",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lacewing",
+      "name": "Lacewing",
+      "aliases": [
+        "green lacewing"
+      ],
+      "wikiTitle": "Lacewing",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caddisfly",
+      "name": "Caddisfly",
+      "aliases": [
+        "caddis fly"
+      ],
+      "wikiTitle": "Caddisfly",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stonefly",
+      "name": "Stonefly",
+      "aliases": [],
+      "wikiTitle": "Stonefly",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thrips",
+      "name": "Thrips",
+      "aliases": [],
+      "wikiTitle": "Thrips",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scale-insect",
+      "name": "Scale Insect",
+      "aliases": [],
+      "wikiTitle": "Scale Insect",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mealybug",
+      "name": "Mealybug",
+      "aliases": [],
+      "wikiTitle": "Mealybug",
+      "manualPopularity": 1
+    },
+    {
+      "id": "whitefly",
+      "name": "Whitefly",
+      "aliases": [],
+      "wikiTitle": "Whitefly",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leafhopper",
+      "name": "Leafhopper",
+      "aliases": [],
+      "wikiTitle": "Leafhopper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "froghopper",
+      "name": "Froghopper",
+      "aliases": [
+        "spittlebug"
+      ],
+      "wikiTitle": "Froghopper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "boll-weevil",
+      "name": "Boll Weevil",
+      "aliases": [],
+      "wikiTitle": "Boll Weevil",
+      "manualPopularity": 1
+    },
+    {
+      "id": "japanese-beetle",
+      "name": "Japanese Beetle",
+      "aliases": [],
+      "wikiTitle": "Japanese Beetle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "longhorn-beetle",
+      "name": "Longhorn Beetle",
+      "aliases": [],
+      "wikiTitle": "Longhorn Beetle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "click-beetle",
+      "name": "Click Beetle",
+      "aliases": [],
+      "wikiTitle": "Click Beetle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "antlion",
+      "name": "Antlion",
+      "aliases": [
+        "ant lion"
+      ],
+      "wikiTitle": "Antlion",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cochineal",
+      "name": "Cochineal",
+      "aliases": [],
+      "wikiTitle": "Cochineal",
+      "manualPopularity": 1
+    },
+    {
+      "id": "giant-water-bug",
+      "name": "Giant Water Bug",
+      "aliases": [],
+      "wikiTitle": "Giant Water Bug",
+      "manualPopularity": 1
+    },
+    {
+      "id": "water-boatman",
+      "name": "Water Boatman",
+      "aliases": [],
+      "wikiTitle": "Water Boatman",
+      "manualPopularity": 1
+    },
+    {
+      "id": "diving-beetle",
+      "name": "Diving Beetle",
+      "aliases": [],
+      "wikiTitle": "Diving Beetle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fire-ant",
+      "name": "Fire Ant",
+      "aliases": [],
+      "wikiTitle": "Fire Ant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "army-ant",
+      "name": "Army Ant",
+      "aliases": [],
+      "wikiTitle": "Army Ant",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bullet-ant",
+      "name": "Bullet Ant",
+      "aliases": [],
+      "wikiTitle": "Bullet Ant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "leafcutter-ant",
+      "name": "Leafcutter Ant",
+      "aliases": [
+        "leaf cutter ant"
+      ],
+      "wikiTitle": "Leafcutter ant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "carpenter-ant",
+      "name": "Carpenter Ant",
+      "aliases": [],
+      "wikiTitle": "Carpenter Ant",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yellowjacket",
+      "name": "Yellowjacket",
+      "aliases": [
+        "yellow jacket"
+      ],
+      "wikiTitle": "Yellowjacket",
+      "manualPopularity": 2
+    },
+    {
+      "id": "paper-wasp",
+      "name": "Paper Wasp",
+      "aliases": [],
+      "wikiTitle": "Paper Wasp",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tarantula-hawk",
+      "name": "Tarantula Hawk",
+      "aliases": [],
+      "wikiTitle": "Tarantula Hawk",
+      "manualPopularity": 1
+    },
+    {
+      "id": "velvet-ant",
+      "name": "Velvet Ant",
+      "aliases": [
+        "cow killer"
+      ],
+      "wikiTitle": "Mutillidae",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "emerald-ash-borer",
+      "name": "Emerald Ash Borer",
+      "aliases": [],
+      "wikiTitle": "Emerald Ash Borer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "silkworm",
+      "name": "Silkworm",
+      "aliases": [
+        "silk moth"
+      ],
+      "wikiTitle": "Bombyx mori",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hawk-moth",
+      "name": "Hawk Moth",
+      "aliases": [
+        "sphinx moth"
+      ],
+      "wikiTitle": "Sphingidae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "luna-moth",
+      "name": "Luna Moth",
+      "aliases": [],
+      "wikiTitle": "Luna Moth",
+      "manualPopularity": 1
+    },
+    {
+      "id": "atlas-moth",
+      "name": "Atlas Moth",
+      "aliases": [],
+      "wikiTitle": "Atlas Moth",
+      "manualPopularity": 1
+    },
+    {
+      "id": "swallowtail",
+      "name": "Swallowtail",
+      "aliases": [
+        "swallowtail butterfly"
+      ],
+      "wikiTitle": "Papilionidae",
+      "manualPopularity": 1
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "id": "musical-instruments",
+  "text": "Name a musical instrument",
+  "category": "music",
+  "answers": [
+    {
+      "id": "piano",
+      "name": "Piano",
+      "aliases": [],
+      "wikiTitle": "Piano",
+      "manualPopularity": 5
+    },
+    {
+      "id": "guitar",
+      "name": "Guitar",
+      "aliases": [
+        "acoustic guitar"
+      ],
+      "wikiTitle": "Guitar",
+      "manualPopularity": 5
+    },
+    {
+      "id": "electric-guitar",
+      "name": "Electric Guitar",
+      "aliases": [],
+      "wikiTitle": "Electric Guitar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "violin",
+      "name": "Violin",
+      "aliases": [
+        "fiddle"
+      ],
+      "wikiTitle": "Violin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "drums",
+      "name": "Drums",
+      "aliases": [
+        "drum",
+        "drum kit",
+        "drum set"
+      ],
+      "wikiTitle": "Drums",
+      "manualPopularity": 5
+    },
+    {
+      "id": "flute",
+      "name": "Flute",
+      "aliases": [],
+      "wikiTitle": "Flute",
+      "manualPopularity": 5
+    },
+    {
+      "id": "trumpet",
+      "name": "Trumpet",
+      "aliases": [],
+      "wikiTitle": "Trumpet",
+      "manualPopularity": 5
+    },
+    {
+      "id": "saxophone",
+      "name": "Saxophone",
+      "aliases": [
+        "sax"
+      ],
+      "wikiTitle": "Saxophone",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cello",
+      "name": "Cello",
+      "aliases": [
+        "violoncello"
+      ],
+      "wikiTitle": "Cello",
+      "manualPopularity": 4
+    },
+    {
+      "id": "clarinet",
+      "name": "Clarinet",
+      "aliases": [],
+      "wikiTitle": "Clarinet",
+      "manualPopularity": 4
+    },
+    {
+      "id": "trombone",
+      "name": "Trombone",
+      "aliases": [],
+      "wikiTitle": "Trombone",
+      "manualPopularity": 4
+    },
+    {
+      "id": "harp",
+      "name": "Harp",
+      "aliases": [],
+      "wikiTitle": "Harp",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ukulele",
+      "name": "Ukulele",
+      "aliases": [
+        "uke"
+      ],
+      "wikiTitle": "Ukulele",
+      "manualPopularity": 4
+    },
+    {
+      "id": "banjo",
+      "name": "Banjo",
+      "aliases": [],
+      "wikiTitle": "Banjo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bass-guitar",
+      "name": "Bass Guitar",
+      "aliases": [
+        "bass",
+        "electric bass"
+      ],
+      "wikiTitle": "Bass Guitar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "double-bass",
+      "name": "Double Bass",
+      "aliases": [
+        "upright bass",
+        "contrabass"
+      ],
+      "wikiTitle": "Double Bass",
+      "manualPopularity": 3
+    },
+    {
+      "id": "viola",
+      "name": "Viola",
+      "aliases": [],
+      "wikiTitle": "Viola",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oboe",
+      "name": "Oboe",
+      "aliases": [],
+      "wikiTitle": "Oboe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bassoon",
+      "name": "Bassoon",
+      "aliases": [],
+      "wikiTitle": "Bassoon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "french-horn",
+      "name": "French Horn",
+      "aliases": [
+        "horn"
+      ],
+      "wikiTitle": "French Horn",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tuba",
+      "name": "Tuba",
+      "aliases": [],
+      "wikiTitle": "Tuba",
+      "manualPopularity": 4
+    },
+    {
+      "id": "harmonica",
+      "name": "Harmonica",
+      "aliases": [
+        "mouth organ"
+      ],
+      "wikiTitle": "Harmonica",
+      "manualPopularity": 4
+    },
+    {
+      "id": "accordion",
+      "name": "Accordion",
+      "aliases": [],
+      "wikiTitle": "Accordion",
+      "manualPopularity": 4
+    },
+    {
+      "id": "xylophone",
+      "name": "Xylophone",
+      "aliases": [],
+      "wikiTitle": "Xylophone",
+      "manualPopularity": 4
+    },
+    {
+      "id": "glockenspiel",
+      "name": "Glockenspiel",
+      "aliases": [],
+      "wikiTitle": "Glockenspiel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "marimba",
+      "name": "Marimba",
+      "aliases": [],
+      "wikiTitle": "Marimba",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vibraphone",
+      "name": "Vibraphone",
+      "aliases": [
+        "vibes"
+      ],
+      "wikiTitle": "Vibraphone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "triangle",
+      "name": "Triangle",
+      "aliases": [],
+      "wikiTitle": "Triangle (musical instrument)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tambourine",
+      "name": "Tambourine",
+      "aliases": [],
+      "wikiTitle": "Tambourine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cymbals",
+      "name": "Cymbals",
+      "aliases": [
+        "cymbal"
+      ],
+      "wikiTitle": "Cymbals",
+      "manualPopularity": 3
+    },
+    {
+      "id": "timpani",
+      "name": "Timpani",
+      "aliases": [
+        "kettle drum",
+        "kettledrums"
+      ],
+      "wikiTitle": "Timpani",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bongos",
+      "name": "Bongos",
+      "aliases": [
+        "bongo",
+        "bongo drums"
+      ],
+      "wikiTitle": "Bongo drum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "conga",
+      "name": "Conga",
+      "aliases": [
+        "congas",
+        "conga drum"
+      ],
+      "wikiTitle": "Conga",
+      "manualPopularity": 2
+    },
+    {
+      "id": "djembe",
+      "name": "Djembe",
+      "aliases": [],
+      "wikiTitle": "Djembe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tabla",
+      "name": "Tabla",
+      "aliases": [],
+      "wikiTitle": "Tabla",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sitar",
+      "name": "Sitar",
+      "aliases": [],
+      "wikiTitle": "Sitar",
+      "manualPopularity": 3
+    },
+    {
+      "id": "veena",
+      "name": "Veena",
+      "aliases": [],
+      "wikiTitle": "Veena",
+      "manualPopularity": 1
+    },
+    {
+      "id": "koto",
+      "name": "Koto",
+      "aliases": [],
+      "wikiTitle": "Koto (instrument)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shamisen",
+      "name": "Shamisen",
+      "aliases": [],
+      "wikiTitle": "Shamisen",
+      "manualPopularity": 1
+    },
+    {
+      "id": "erhu",
+      "name": "Erhu",
+      "aliases": [],
+      "wikiTitle": "Erhu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "guzheng",
+      "name": "Guzheng",
+      "aliases": [],
+      "wikiTitle": "Guzheng",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pipa",
+      "name": "Pipa",
+      "aliases": [],
+      "wikiTitle": "Pipa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oud",
+      "name": "Oud",
+      "aliases": [],
+      "wikiTitle": "Oud",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bouzouki",
+      "name": "Bouzouki",
+      "aliases": [],
+      "wikiTitle": "Bouzouki",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mandolin",
+      "name": "Mandolin",
+      "aliases": [],
+      "wikiTitle": "Mandolin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lute",
+      "name": "Lute",
+      "aliases": [],
+      "wikiTitle": "Lute",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lyre",
+      "name": "Lyre",
+      "aliases": [],
+      "wikiTitle": "Lyre",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zither",
+      "name": "Zither",
+      "aliases": [],
+      "wikiTitle": "Zither",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dulcimer",
+      "name": "Dulcimer",
+      "aliases": [
+        "hammered dulcimer"
+      ],
+      "wikiTitle": "Dulcimer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hurdy-gurdy",
+      "name": "Hurdy-gurdy",
+      "aliases": [
+        "hurdy gurdy"
+      ],
+      "wikiTitle": "Hurdy-gurdy",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bagpipes",
+      "name": "Bagpipes",
+      "aliases": [
+        "bagpipe"
+      ],
+      "wikiTitle": "Bagpipes",
+      "manualPopularity": 4
+    },
+    {
+      "id": "recorder",
+      "name": "Recorder",
+      "aliases": [],
+      "wikiTitle": "Recorder (musical instrument)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "piccolo",
+      "name": "Piccolo",
+      "aliases": [],
+      "wikiTitle": "Piccolo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cor-anglais",
+      "name": "Cor Anglais",
+      "aliases": [
+        "english horn"
+      ],
+      "wikiTitle": "Cor Anglais",
+      "manualPopularity": 1
+    },
+    {
+      "id": "harpsichord",
+      "name": "Harpsichord",
+      "aliases": [],
+      "wikiTitle": "Harpsichord",
+      "manualPopularity": 3
+    },
+    {
+      "id": "organ",
+      "name": "Organ",
+      "aliases": [
+        "pipe organ"
+      ],
+      "wikiTitle": "Pipe organ",
+      "manualPopularity": 4
+    },
+    {
+      "id": "synthesizer",
+      "name": "Synthesizer",
+      "aliases": [
+        "synth"
+      ],
+      "wikiTitle": "Synthesizer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "keyboard",
+      "name": "Keyboard",
+      "aliases": [
+        "electronic keyboard"
+      ],
+      "wikiTitle": "Electronic keyboard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "theremin",
+      "name": "Theremin",
+      "aliases": [],
+      "wikiTitle": "Theremin",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "didgeridoo",
+      "name": "Didgeridoo",
+      "aliases": [],
+      "wikiTitle": "Didgeridoo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kazoo",
+      "name": "Kazoo",
+      "aliases": [],
+      "wikiTitle": "Kazoo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ocarina",
+      "name": "Ocarina",
+      "aliases": [],
+      "wikiTitle": "Ocarina",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pan-flute",
+      "name": "Pan Flute",
+      "aliases": [
+        "panpipes",
+        "pan pipes"
+      ],
+      "wikiTitle": "Pan Flute",
+      "manualPopularity": 2
+    },
+    {
+      "id": "steelpan",
+      "name": "Steelpan",
+      "aliases": [
+        "steel drum",
+        "steel drums",
+        "steel pan"
+      ],
+      "wikiTitle": "Steelpan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cajon",
+      "name": "Cajón",
+      "aliases": [
+        "cajon"
+      ],
+      "wikiTitle": "Cajón",
+      "manualPopularity": 2
+    },
+    {
+      "id": "castanets",
+      "name": "Castanets",
+      "aliases": [],
+      "wikiTitle": "Castanets",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maracas",
+      "name": "Maracas",
+      "aliases": [],
+      "wikiTitle": "Maracas",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cowbell",
+      "name": "Cowbell",
+      "aliases": [],
+      "wikiTitle": "Cowbell",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gong",
+      "name": "Gong",
+      "aliases": [],
+      "wikiTitle": "Gong",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kalimba",
+      "name": "Kalimba",
+      "aliases": [
+        "thumb piano"
+      ],
+      "wikiTitle": "Kalimba",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mbira",
+      "name": "Mbira",
+      "aliases": [],
+      "wikiTitle": "Mbira",
+      "manualPopularity": 1
+    },
+    {
+      "id": "balalaika",
+      "name": "Balalaika",
+      "aliases": [],
+      "wikiTitle": "Balalaika",
+      "manualPopularity": 2
+    },
+    {
+      "id": "charango",
+      "name": "Charango",
+      "aliases": [],
+      "wikiTitle": "Charango",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cornet",
+      "name": "Cornet",
+      "aliases": [],
+      "wikiTitle": "Cornet",
+      "manualPopularity": 2
+    },
+    {
+      "id": "flugelhorn",
+      "name": "Flugelhorn",
+      "aliases": [],
+      "wikiTitle": "Flugelhorn",
+      "manualPopularity": 1
+    },
+    {
+      "id": "euphonium",
+      "name": "Euphonium",
+      "aliases": [],
+      "wikiTitle": "Euphonium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sousaphone",
+      "name": "Sousaphone",
+      "aliases": [],
+      "wikiTitle": "Sousaphone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bugle",
+      "name": "Bugle",
+      "aliases": [],
+      "wikiTitle": "Bugle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alphorn",
+      "name": "Alphorn",
+      "aliases": [
+        "alpenhorn"
+      ],
+      "wikiTitle": "Alphorn",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shofar",
+      "name": "Shofar",
+      "aliases": [],
+      "wikiTitle": "Shofar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "celesta",
+      "name": "Celesta",
+      "aliases": [],
+      "wikiTitle": "Celesta",
+      "manualPopularity": 1
+    },
+    {
+      "id": "melodica",
+      "name": "Melodica",
+      "aliases": [],
+      "wikiTitle": "Melodica",
+      "manualPopularity": 1
+    },
+    {
+      "id": "concertina",
+      "name": "Concertina",
+      "aliases": [],
+      "wikiTitle": "Concertina",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bandoneon",
+      "name": "Bandoneon",
+      "aliases": [],
+      "wikiTitle": "Bandoneon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "autoharp",
+      "name": "Autoharp",
+      "aliases": [],
+      "wikiTitle": "Autoharp",
+      "manualPopularity": 1
+    },
+    {
+      "id": "washboard",
+      "name": "Washboard",
+      "aliases": [],
+      "wikiTitle": "Washboard (musical instrument)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "spoons",
+      "name": "Spoons",
+      "aliases": [],
+      "wikiTitle": "Spoons (instrument)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "handpan",
+      "name": "Handpan",
+      "aliases": [
+        "hang drum"
+      ],
+      "wikiTitle": "Handpan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nyckelharpa",
+      "name": "Nyckelharpa",
+      "aliases": [],
+      "wikiTitle": "Nyckelharpa",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "clavichord",
+      "name": "Clavichord",
+      "aliases": [],
+      "wikiTitle": "Clavichord",
+      "manualPopularity": 1
+    },
+    {
+      "id": "glass-harmonica",
+      "name": "Glass Harmonica",
+      "aliases": [
+        "armonica"
+      ],
+      "wikiTitle": "Glass Harmonica",
+      "manualPopularity": 1
+    },
+    {
+      "id": "serpent",
+      "name": "Serpent",
+      "aliases": [],
+      "wikiTitle": "Serpent (instrument)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sackbut",
+      "name": "Sackbut",
+      "aliases": [],
+      "wikiTitle": "Sackbut",
+      "manualPopularity": 1
+    },
+    {
+      "id": "crumhorn",
+      "name": "Crumhorn",
+      "aliases": [],
+      "wikiTitle": "Crumhorn",
+      "manualPopularity": 1
+    },
+    {
+      "id": "harmonium",
+      "name": "Harmonium",
+      "aliases": [],
+      "wikiTitle": "Harmonium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mellotron",
+      "name": "Mellotron",
+      "aliases": [],
+      "wikiTitle": "Mellotron",
+      "manualPopularity": 1
+    },
+    {
+      "id": "keytar",
+      "name": "Keytar",
+      "aliases": [],
+      "wikiTitle": "Keytar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "snare-drum",
+      "name": "Snare Drum",
+      "aliases": [
+        "snare"
+      ],
+      "wikiTitle": "Snare Drum",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bass-drum",
+      "name": "Bass Drum",
+      "aliases": [],
+      "wikiTitle": "Bass Drum",
+      "manualPopularity": 2
+    }
+  ]
+}

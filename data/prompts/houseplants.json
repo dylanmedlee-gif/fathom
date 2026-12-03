@@ -1,0 +1,475 @@
+{
+  "id": "houseplants",
+  "text": "Name a houseplant",
+  "category": "plants",
+  "answers": [
+    {
+      "id": "spider-plant",
+      "name": "Spider Plant",
+      "aliases": [
+        "chlorophytum"
+      ],
+      "wikiTitle": "Chlorophytum comosum",
+      "manualPopularity": 5
+    },
+    {
+      "id": "snake-plant",
+      "name": "Snake Plant",
+      "aliases": [
+        "mother-in-law's tongue",
+        "mother in laws tongue",
+        "sansevieria"
+      ],
+      "wikiTitle": "Dracaena trifasciata",
+      "manualPopularity": 4
+    },
+    {
+      "id": "peace-lily",
+      "name": "Peace Lily",
+      "aliases": [
+        "spathiphyllum"
+      ],
+      "wikiTitle": "Spathiphyllum",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pothos",
+      "name": "Pothos",
+      "aliases": [
+        "devil's ivy",
+        "devils ivy",
+        "golden pothos"
+      ],
+      "wikiTitle": "Epipremnum aureum",
+      "manualPopularity": 4
+    },
+    {
+      "id": "monstera",
+      "name": "Monstera",
+      "aliases": [
+        "swiss cheese plant",
+        "monstera deliciosa"
+      ],
+      "wikiTitle": "Monstera deliciosa",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fiddle-leaf-fig",
+      "name": "Fiddle-leaf Fig",
+      "aliases": [
+        "fiddle leaf fig"
+      ],
+      "wikiTitle": "Ficus lyrata",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rubber-plant",
+      "name": "Rubber Plant",
+      "aliases": [
+        "rubber fig",
+        "ficus elastica"
+      ],
+      "wikiTitle": "Ficus elastica",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zz-plant",
+      "name": "ZZ Plant",
+      "aliases": [
+        "zamioculcas",
+        "zanzibar gem"
+      ],
+      "wikiTitle": "Zamioculcas",
+      "manualPopularity": 3
+    },
+    {
+      "id": "aloe-vera",
+      "name": "Aloe Vera",
+      "aliases": [
+        "aloe"
+      ],
+      "wikiTitle": "Aloe Vera",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cactus",
+      "name": "Cactus",
+      "aliases": [
+        "cacti"
+      ],
+      "wikiTitle": "Cactus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jade-plant",
+      "name": "Jade Plant",
+      "aliases": [
+        "money plant",
+        "crassula"
+      ],
+      "wikiTitle": "Crassula ovata",
+      "manualPopularity": 3
+    },
+    {
+      "id": "philodendron",
+      "name": "Philodendron",
+      "aliases": [],
+      "wikiTitle": "Philodendron",
+      "manualPopularity": 3
+    },
+    {
+      "id": "english-ivy",
+      "name": "English Ivy",
+      "aliases": [
+        "ivy"
+      ],
+      "wikiTitle": "Hedera helix",
+      "manualPopularity": 3
+    },
+    {
+      "id": "boston-fern",
+      "name": "Boston Fern",
+      "aliases": [
+        "fern"
+      ],
+      "wikiTitle": "Nephrolepis exaltata",
+      "manualPopularity": 3
+    },
+    {
+      "id": "moth-orchid",
+      "name": "Moth Orchid",
+      "aliases": [
+        "orchid",
+        "phalaenopsis"
+      ],
+      "wikiTitle": "Phalaenopsis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "african-violet",
+      "name": "African Violet",
+      "aliases": [
+        "saintpaulia"
+      ],
+      "wikiTitle": "Saintpaulia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "christmas-cactus",
+      "name": "Christmas Cactus",
+      "aliases": [
+        "schlumbergera"
+      ],
+      "wikiTitle": "Schlumbergera",
+      "manualPopularity": 3
+    },
+    {
+      "id": "poinsettia",
+      "name": "Poinsettia",
+      "aliases": [],
+      "wikiTitle": "Poinsettia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "peperomia",
+      "name": "Peperomia",
+      "aliases": [],
+      "wikiTitle": "Peperomia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "calathea",
+      "name": "Calathea",
+      "aliases": [],
+      "wikiTitle": "Calathea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "prayer-plant",
+      "name": "Prayer Plant",
+      "aliases": [
+        "maranta"
+      ],
+      "wikiTitle": "Maranta leuconeura",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dracaena",
+      "name": "Dracaena",
+      "aliases": [
+        "dragon tree"
+      ],
+      "wikiTitle": "Dracaena (plant)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dieffenbachia",
+      "name": "Dieffenbachia",
+      "aliases": [
+        "dumb cane"
+      ],
+      "wikiTitle": "Dieffenbachia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "yucca",
+      "name": "Yucca",
+      "aliases": [],
+      "wikiTitle": "Yucca",
+      "manualPopularity": 2
+    },
+    {
+      "id": "parlour-palm",
+      "name": "Parlour Palm",
+      "aliases": [
+        "parlor palm"
+      ],
+      "wikiTitle": "Chamaedorea elegans",
+      "manualPopularity": 2
+    },
+    {
+      "id": "areca-palm",
+      "name": "Areca Palm",
+      "aliases": [
+        "butterfly palm"
+      ],
+      "wikiTitle": "Dypsis lutescens",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kentia-palm",
+      "name": "Kentia Palm",
+      "aliases": [],
+      "wikiTitle": "Howea forsteriana",
+      "manualPopularity": 1
+    },
+    {
+      "id": "money-tree",
+      "name": "Money Tree",
+      "aliases": [
+        "pachira"
+      ],
+      "wikiTitle": "Pachira aquatica",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chinese-money-plant",
+      "name": "Chinese Money Plant",
+      "aliases": [
+        "pilea",
+        "pancake plant"
+      ],
+      "wikiTitle": "Pilea peperomioides",
+      "manualPopularity": 2
+    },
+    {
+      "id": "string-of-pearls",
+      "name": "String of Pearls",
+      "aliases": [],
+      "wikiTitle": "Curio rowleyanus",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "string-of-hearts",
+      "name": "String of Hearts",
+      "aliases": [
+        "rosary vine"
+      ],
+      "wikiTitle": "Ceropegia woodii",
+      "manualPopularity": 1
+    },
+    {
+      "id": "air-plant",
+      "name": "Air Plant",
+      "aliases": [
+        "tillandsia"
+      ],
+      "wikiTitle": "Tillandsia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "venus-flytrap",
+      "name": "Venus Flytrap",
+      "aliases": [
+        "venus fly trap"
+      ],
+      "wikiTitle": "Venus Flytrap",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pitcher-plant",
+      "name": "Pitcher Plant",
+      "aliases": [],
+      "wikiTitle": "Pitcher Plant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bird-s-nest-fern",
+      "name": "Bird's Nest Fern",
+      "aliases": [
+        "birds nest fern"
+      ],
+      "wikiTitle": "Asplenium nidus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "staghorn-fern",
+      "name": "Staghorn Fern",
+      "aliases": [],
+      "wikiTitle": "Platycerium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "croton",
+      "name": "Croton",
+      "aliases": [],
+      "wikiTitle": "Codiaeum variegatum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "anthurium",
+      "name": "Anthurium",
+      "aliases": [
+        "flamingo flower"
+      ],
+      "wikiTitle": "Anthurium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bromeliad",
+      "name": "Bromeliad",
+      "aliases": [],
+      "wikiTitle": "Bromeliaceae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hoya",
+      "name": "Hoya",
+      "aliases": [
+        "wax plant"
+      ],
+      "wikiTitle": "Hoya",
+      "manualPopularity": 1
+    },
+    {
+      "id": "echeveria",
+      "name": "Echeveria",
+      "aliases": [],
+      "wikiTitle": "Echeveria",
+      "manualPopularity": 1
+    },
+    {
+      "id": "haworthia",
+      "name": "Haworthia",
+      "aliases": [],
+      "wikiTitle": "Haworthia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "polka-dot-plant",
+      "name": "Polka Dot Plant",
+      "aliases": [],
+      "wikiTitle": "Hypoestes phyllostachya",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nerve-plant",
+      "name": "Nerve Plant",
+      "aliases": [
+        "fittonia"
+      ],
+      "wikiTitle": "Nerve Plant",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lucky-bamboo",
+      "name": "Lucky Bamboo",
+      "aliases": [],
+      "wikiTitle": "Dracaena sanderiana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cast-iron-plant",
+      "name": "Cast Iron Plant",
+      "aliases": [
+        "aspidistra"
+      ],
+      "wikiTitle": "Aspidistra elatior",
+      "manualPopularity": 1
+    },
+    {
+      "id": "umbrella-plant",
+      "name": "Umbrella Plant",
+      "aliases": [
+        "schefflera"
+      ],
+      "wikiTitle": "Schefflera arboricola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "weeping-fig",
+      "name": "Weeping Fig",
+      "aliases": [
+        "ficus",
+        "ficus benjamina"
+      ],
+      "wikiTitle": "Ficus benjamina",
+      "manualPopularity": 2
+    },
+    {
+      "id": "asparagus-fern",
+      "name": "Asparagus Fern",
+      "aliases": [],
+      "wikiTitle": "Asparagus setaceus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "coleus",
+      "name": "Coleus",
+      "aliases": [],
+      "wikiTitle": "Coleus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alocasia",
+      "name": "Alocasia",
+      "aliases": [
+        "elephant ear"
+      ],
+      "wikiTitle": "Alocasia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ponytail-palm",
+      "name": "Ponytail Palm",
+      "aliases": [],
+      "wikiTitle": "Beaucarnea recurvata",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sago-palm",
+      "name": "Sago Palm",
+      "aliases": [],
+      "wikiTitle": "Cycas revoluta",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bonsai",
+      "name": "Bonsai",
+      "aliases": [],
+      "wikiTitle": "Bonsai",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "succulent",
+      "name": "Succulent",
+      "aliases": [
+        "succulents"
+      ],
+      "wikiTitle": "Succulent plant",
+      "manualPopularity": 3
+    }
+  ]
+}

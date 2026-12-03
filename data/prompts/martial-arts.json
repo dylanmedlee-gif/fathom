@@ -1,0 +1,398 @@
+{
+  "id": "martial-arts",
+  "text": "Name a martial art",
+  "category": "sports",
+  "answers": [
+    {
+      "id": "karate",
+      "name": "Karate",
+      "aliases": [],
+      "wikiTitle": "Karate",
+      "manualPopularity": 5
+    },
+    {
+      "id": "judo",
+      "name": "Judo",
+      "aliases": [],
+      "wikiTitle": "Judo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "taekwondo",
+      "name": "Taekwondo",
+      "aliases": [
+        "tae kwon do"
+      ],
+      "wikiTitle": "Taekwondo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "kung-fu",
+      "name": "Kung Fu",
+      "aliases": [
+        "kungfu",
+        "gung fu",
+        "wushu",
+        "shaolin kung fu"
+      ],
+      "wikiTitle": "Chinese martial arts",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jujutsu",
+      "name": "Jujutsu",
+      "aliases": [
+        "jiu jitsu",
+        "ju jitsu",
+        "jiu-jitsu",
+        "japanese jiu jitsu"
+      ],
+      "wikiTitle": "Jujutsu",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brazilian-jiu-jitsu",
+      "name": "Brazilian Jiu-Jitsu",
+      "aliases": [
+        "bjj",
+        "brazilian jiu jitsu"
+      ],
+      "wikiTitle": "Brazilian Jiu-Jitsu",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aikido",
+      "name": "Aikido",
+      "aliases": [],
+      "wikiTitle": "Aikido",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kendo",
+      "name": "Kendo",
+      "aliases": [],
+      "wikiTitle": "Kendo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "boxing",
+      "name": "Boxing",
+      "aliases": [],
+      "wikiTitle": "Boxing",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kickboxing",
+      "name": "Kickboxing",
+      "aliases": [],
+      "wikiTitle": "Kickboxing",
+      "manualPopularity": 4
+    },
+    {
+      "id": "muay-thai",
+      "name": "Muay Thai",
+      "aliases": [
+        "thai boxing"
+      ],
+      "wikiTitle": "Muay Thai",
+      "manualPopularity": 4
+    },
+    {
+      "id": "krav-maga",
+      "name": "Krav Maga",
+      "aliases": [],
+      "wikiTitle": "Krav Maga",
+      "manualPopularity": 4
+    },
+    {
+      "id": "capoeira",
+      "name": "Capoeira",
+      "aliases": [],
+      "wikiTitle": "Capoeira",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wing-chun",
+      "name": "Wing Chun",
+      "aliases": [],
+      "wikiTitle": "Wing Chun",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tai-chi",
+      "name": "Tai Chi",
+      "aliases": [
+        "tai chi chuan",
+        "taiji"
+      ],
+      "wikiTitle": "Tai Chi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hapkido",
+      "name": "Hapkido",
+      "aliases": [],
+      "wikiTitle": "Hapkido",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sambo",
+      "name": "Sambo",
+      "aliases": [],
+      "wikiTitle": "Sambo (martial art)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "savate",
+      "name": "Savate",
+      "aliases": [
+        "french boxing"
+      ],
+      "wikiTitle": "Savate",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pencak-silat",
+      "name": "Pencak Silat",
+      "aliases": [
+        "silat"
+      ],
+      "wikiTitle": "Pencak Silat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "eskrima",
+      "name": "Eskrima",
+      "aliases": [
+        "escrima",
+        "arnis",
+        "kali"
+      ],
+      "wikiTitle": "Filipino martial arts",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wrestling",
+      "name": "Wrestling",
+      "aliases": [],
+      "wikiTitle": "Wrestling",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sumo",
+      "name": "Sumo",
+      "aliases": [],
+      "wikiTitle": "Sumo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mixed-martial-arts",
+      "name": "Mixed Martial Arts",
+      "aliases": [
+        "mma"
+      ],
+      "wikiTitle": "Mixed Martial Arts",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jeet-kune-do",
+      "name": "Jeet Kune Do",
+      "aliases": [],
+      "wikiTitle": "Jeet Kune Do",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iaido",
+      "name": "Iaido",
+      "aliases": [
+        "iaijutsu"
+      ],
+      "wikiTitle": "Iaido",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kyudo",
+      "name": "Kyudo",
+      "aliases": [],
+      "wikiTitle": "Kyudo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ninjutsu",
+      "name": "Ninjutsu",
+      "aliases": [],
+      "wikiTitle": "Ninjutsu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sanda",
+      "name": "Sanda",
+      "aliases": [
+        "sanshou"
+      ],
+      "wikiTitle": "Sanshou",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bartitsu",
+      "name": "Bartitsu",
+      "aliases": [],
+      "wikiTitle": "Bartitsu",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "vovinam",
+      "name": "Vovinam",
+      "aliases": [],
+      "wikiTitle": "Vovinam",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lethwei",
+      "name": "Lethwei",
+      "aliases": [
+        "burmese boxing"
+      ],
+      "wikiTitle": "Lethwei",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bokator",
+      "name": "Bokator",
+      "aliases": [],
+      "wikiTitle": "Bokator",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kalaripayattu",
+      "name": "Kalaripayattu",
+      "aliases": [],
+      "wikiTitle": "Kalaripayattu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "glima",
+      "name": "Glima",
+      "aliases": [],
+      "wikiTitle": "Glima",
+      "manualPopularity": 1
+    },
+    {
+      "id": "systema",
+      "name": "Systema",
+      "aliases": [],
+      "wikiTitle": "Systema",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kenpo",
+      "name": "Kenpo",
+      "aliases": [],
+      "wikiTitle": "Kenpo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "baguazhang",
+      "name": "Baguazhang",
+      "aliases": [],
+      "wikiTitle": "Baguazhang",
+      "manualPopularity": 1
+    },
+    {
+      "id": "xingyiquan",
+      "name": "Xingyiquan",
+      "aliases": [],
+      "wikiTitle": "Xingyiquan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shorinji-kempo",
+      "name": "Shorinji Kempo",
+      "aliases": [],
+      "wikiTitle": "Shorinji Kempo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "catch-wrestling",
+      "name": "Catch Wrestling",
+      "aliases": [],
+      "wikiTitle": "Catch Wrestling",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pankration",
+      "name": "Pankration",
+      "aliases": [],
+      "wikiTitle": "Pankration",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fencing",
+      "name": "Fencing",
+      "aliases": [],
+      "wikiTitle": "Fencing",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kyokushin",
+      "name": "Kyokushin",
+      "aliases": [],
+      "wikiTitle": "Kyokushin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shotokan",
+      "name": "Shotokan",
+      "aliases": [],
+      "wikiTitle": "Shotokan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kobudo",
+      "name": "Kobudo",
+      "aliases": [],
+      "wikiTitle": "Kobudo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bojutsu",
+      "name": "Bojutsu",
+      "aliases": [],
+      "wikiTitle": "Bojutsu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "taekkyon",
+      "name": "Taekkyon",
+      "aliases": [
+        "taekkyeon"
+      ],
+      "wikiTitle": "Taekkyon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "choi-kwang-do",
+      "name": "Choi Kwang-Do",
+      "aliases": [
+        "choi kwang do"
+      ],
+      "wikiTitle": "Choi Kwang-Do",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kudo",
+      "name": "Kudo",
+      "aliases": [],
+      "wikiTitle": "Kudo (martial art)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hwa-rang-do",
+      "name": "Hwa Rang Do",
+      "aliases": [],
+      "wikiTitle": "Hwa Rang Do",
+      "manualPopularity": 1
+    }
+  ]
+}

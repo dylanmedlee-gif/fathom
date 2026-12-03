@@ -1,0 +1,504 @@
+{
+  "id": "card-games",
+  "text": "Name a card game",
+  "category": "games",
+  "answers": [
+    {
+      "id": "poker",
+      "name": "Poker",
+      "aliases": [],
+      "wikiTitle": "Poker",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blackjack",
+      "name": "Blackjack",
+      "aliases": [
+        "twenty-one",
+        "21",
+        "vingt-et-un"
+      ],
+      "wikiTitle": "Blackjack",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "aliases": [
+        "contract bridge"
+      ],
+      "wikiTitle": "Contract bridge",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rummy",
+      "name": "Rummy",
+      "aliases": [],
+      "wikiTitle": "Rummy",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gin-rummy",
+      "name": "Gin Rummy",
+      "aliases": [
+        "gin"
+      ],
+      "wikiTitle": "Gin Rummy",
+      "manualPopularity": 4
+    },
+    {
+      "id": "solitaire",
+      "name": "Solitaire",
+      "aliases": [
+        "patience",
+        "klondike"
+      ],
+      "wikiTitle": "Klondike (solitaire)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "spider-solitaire",
+      "name": "Spider Solitaire",
+      "aliases": [
+        "spider"
+      ],
+      "wikiTitle": "Spider Solitaire",
+      "manualPopularity": 3
+    },
+    {
+      "id": "freecell",
+      "name": "FreeCell",
+      "aliases": [
+        "free cell"
+      ],
+      "wikiTitle": "FreeCell",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hearts",
+      "name": "Hearts",
+      "aliases": [],
+      "wikiTitle": "Hearts (card game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "spades",
+      "name": "Spades",
+      "aliases": [],
+      "wikiTitle": "Spades (card game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "euchre",
+      "name": "Euchre",
+      "aliases": [],
+      "wikiTitle": "Euchre",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cribbage",
+      "name": "Cribbage",
+      "aliases": [],
+      "wikiTitle": "Cribbage",
+      "manualPopularity": 3
+    },
+    {
+      "id": "canasta",
+      "name": "Canasta",
+      "aliases": [],
+      "wikiTitle": "Canasta",
+      "manualPopularity": 3
+    },
+    {
+      "id": "go-fish",
+      "name": "Go Fish",
+      "aliases": [],
+      "wikiTitle": "Go Fish",
+      "manualPopularity": 4
+    },
+    {
+      "id": "snap",
+      "name": "Snap",
+      "aliases": [],
+      "wikiTitle": "Snap (card game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "war",
+      "name": "War",
+      "aliases": [
+        "beggar my neighbour"
+      ],
+      "wikiTitle": "War (card game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "old-maid",
+      "name": "Old Maid",
+      "aliases": [],
+      "wikiTitle": "Old maid (card game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crazy-eights",
+      "name": "Crazy Eights",
+      "aliases": [
+        "crazy 8s"
+      ],
+      "wikiTitle": "Crazy Eights",
+      "manualPopularity": 3
+    },
+    {
+      "id": "uno",
+      "name": "Uno",
+      "aliases": [],
+      "wikiTitle": "Uno (card game)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "baccarat",
+      "name": "Baccarat",
+      "aliases": [],
+      "wikiTitle": "Baccarat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "texas-hold-em",
+      "name": "Texas Hold 'em",
+      "aliases": [
+        "texas holdem",
+        "holdem",
+        "hold em"
+      ],
+      "wikiTitle": "Texas Hold 'em",
+      "manualPopularity": 4
+    },
+    {
+      "id": "whist",
+      "name": "Whist",
+      "aliases": [],
+      "wikiTitle": "Whist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pinochle",
+      "name": "Pinochle",
+      "aliases": [],
+      "wikiTitle": "Pinochle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bezique",
+      "name": "Bezique",
+      "aliases": [],
+      "wikiTitle": "Bezique",
+      "manualPopularity": 1
+    },
+    {
+      "id": "piquet",
+      "name": "Piquet",
+      "aliases": [],
+      "wikiTitle": "Piquet",
+      "manualPopularity": 1
+    },
+    {
+      "id": "skat",
+      "name": "Skat",
+      "aliases": [],
+      "wikiTitle": "Skat (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "belote",
+      "name": "Belote",
+      "aliases": [],
+      "wikiTitle": "Belote",
+      "manualPopularity": 1
+    },
+    {
+      "id": "briscola",
+      "name": "Briscola",
+      "aliases": [],
+      "wikiTitle": "Briscola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scopa",
+      "name": "Scopa",
+      "aliases": [],
+      "wikiTitle": "Scopa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mus",
+      "name": "Mus",
+      "aliases": [],
+      "wikiTitle": "Mus (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "durak",
+      "name": "Durak",
+      "aliases": [],
+      "wikiTitle": "Durak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "president",
+      "name": "President",
+      "aliases": [
+        "asshole",
+        "scum"
+      ],
+      "wikiTitle": "President (card game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "speed",
+      "name": "Speed",
+      "aliases": [],
+      "wikiTitle": "Speed (card game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spit",
+      "name": "Spit",
+      "aliases": [
+        "slam",
+        "speed spit"
+      ],
+      "wikiTitle": "Spit (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "egyptian-ratscrew",
+      "name": "Egyptian Ratscrew",
+      "aliases": [
+        "egyptian rat screw",
+        "egyptian rat slap"
+      ],
+      "wikiTitle": "Egyptian Ratscrew",
+      "manualPopularity": 2
+    },
+    {
+      "id": "slapjack",
+      "name": "Slapjack",
+      "aliases": [],
+      "wikiTitle": "Slapjack",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cheat",
+      "name": "Cheat",
+      "aliases": [
+        "bs",
+        "i doubt it",
+        "bullshit"
+      ],
+      "wikiTitle": "Cheat (game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kemps",
+      "name": "Kemps",
+      "aliases": [],
+      "wikiTitle": "Kemps",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pontoon",
+      "name": "Pontoon",
+      "aliases": [],
+      "wikiTitle": "Pontoon (card game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "faro",
+      "name": "Faro",
+      "aliases": [],
+      "wikiTitle": "Faro (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pai-gow-poker",
+      "name": "Pai Gow Poker",
+      "aliases": [
+        "pai gow"
+      ],
+      "wikiTitle": "Pai Gow Poker",
+      "manualPopularity": 1
+    },
+    {
+      "id": "three-card-brag",
+      "name": "Three Card Brag",
+      "aliases": [
+        "brag"
+      ],
+      "wikiTitle": "Three Card Brag",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hanafuda",
+      "name": "Hanafuda",
+      "aliases": [],
+      "wikiTitle": "Hanafuda",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pitch",
+      "name": "Pitch",
+      "aliases": [],
+      "wikiTitle": "Pitch (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oh-hell",
+      "name": "Oh Hell",
+      "aliases": [
+        "oh heck"
+      ],
+      "wikiTitle": "Oh Hell",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sheepshead",
+      "name": "Sheepshead",
+      "aliases": [],
+      "wikiTitle": "Sheepshead",
+      "manualPopularity": 1
+    },
+    {
+      "id": "french-tarot",
+      "name": "French Tarot",
+      "aliases": [
+        "tarot",
+        "tarock"
+      ],
+      "wikiTitle": "French Tarot",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ecarte",
+      "name": "Écarté",
+      "aliases": [
+        "ecarte"
+      ],
+      "wikiTitle": "Écarté",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mao",
+      "name": "Mao",
+      "aliases": [],
+      "wikiTitle": "Mao (card game)",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "newmarket",
+      "name": "Newmarket",
+      "aliases": [],
+      "wikiTitle": "Newmarket (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "napoleon",
+      "name": "Napoleon",
+      "aliases": [
+        "nap"
+      ],
+      "wikiTitle": "Nap (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "magic-the-gathering",
+      "name": "Magic: The Gathering",
+      "aliases": [
+        "magic the gathering",
+        "mtg",
+        "magic"
+      ],
+      "wikiTitle": "Magic: The Gathering",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pokemon-trading-card-game",
+      "name": "Pokémon Trading Card Game",
+      "aliases": [
+        "pokemon tcg",
+        "pokemon cards",
+        "pokemon trading card game"
+      ],
+      "wikiTitle": "Pokémon Trading Card Game",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yu-gi-oh",
+      "name": "Yu-Gi-Oh!",
+      "aliases": [
+        "yugioh",
+        "yu gi oh"
+      ],
+      "wikiTitle": "Yu-Gi-Oh! Trading Card Game",
+      "manualPopularity": 3
+    },
+    {
+      "id": "exploding-kittens",
+      "name": "Exploding Kittens",
+      "aliases": [],
+      "wikiTitle": "Exploding Kittens",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cards-against-humanity",
+      "name": "Cards Against Humanity",
+      "aliases": [],
+      "wikiTitle": "Cards Against Humanity",
+      "manualPopularity": 4
+    },
+    {
+      "id": "top-trumps",
+      "name": "Top Trumps",
+      "aliases": [],
+      "wikiTitle": "Top Trumps",
+      "manualPopularity": 2
+    },
+    {
+      "id": "happy-families",
+      "name": "Happy Families",
+      "aliases": [],
+      "wikiTitle": "Happy Families",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rook",
+      "name": "Rook",
+      "aliases": [],
+      "wikiTitle": "Rook (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "seven-card-stud",
+      "name": "Seven Card Stud",
+      "aliases": [
+        "stud poker"
+      ],
+      "wikiTitle": "Seven Card Stud",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hanabi",
+      "name": "Hanabi",
+      "aliases": [],
+      "wikiTitle": "Hanabi (card game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "love-letter",
+      "name": "Love Letter",
+      "aliases": [],
+      "wikiTitle": "Love Letter (card game)",
+      "manualPopularity": 1
+    }
+  ]
+}

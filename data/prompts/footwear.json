@@ -1,0 +1,515 @@
+{
+  "id": "footwear",
+  "text": "Name a type of footwear",
+  "category": "clothing",
+  "answers": [
+    {
+      "id": "sneakers",
+      "name": "Sneakers",
+      "aliases": [
+        "trainers",
+        "sneaker",
+        "trainer",
+        "running shoes",
+        "tennis shoes"
+      ],
+      "wikiTitle": "Sneakers",
+      "manualPopularity": 5
+    },
+    {
+      "id": "boots",
+      "name": "Boots",
+      "aliases": [
+        "boot"
+      ],
+      "wikiTitle": "Boots",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sandals",
+      "name": "Sandals",
+      "aliases": [
+        "sandal"
+      ],
+      "wikiTitle": "Sandals",
+      "manualPopularity": 5
+    },
+    {
+      "id": "flip-flops",
+      "name": "Flip-flops",
+      "aliases": [
+        "flip flops",
+        "thongs",
+        "jandals"
+      ],
+      "wikiTitle": "Flip-flops",
+      "manualPopularity": 5
+    },
+    {
+      "id": "high-heels",
+      "name": "High Heels",
+      "aliases": [
+        "heels",
+        "high heel"
+      ],
+      "wikiTitle": "High Heels",
+      "manualPopularity": 5
+    },
+    {
+      "id": "stilettos",
+      "name": "Stilettos",
+      "aliases": [
+        "stiletto",
+        "stiletto heels"
+      ],
+      "wikiTitle": "Stiletto heel",
+      "manualPopularity": 4
+    },
+    {
+      "id": "loafers",
+      "name": "Loafers",
+      "aliases": [
+        "loafer",
+        "penny loafers"
+      ],
+      "wikiTitle": "Slip-on shoe",
+      "manualPopularity": 4
+    },
+    {
+      "id": "oxfords",
+      "name": "Oxfords",
+      "aliases": [
+        "oxford shoes",
+        "oxford"
+      ],
+      "wikiTitle": "Oxford shoe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brogues",
+      "name": "Brogues",
+      "aliases": [
+        "brogue"
+      ],
+      "wikiTitle": "Brogue shoe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "derby-shoes",
+      "name": "Derby Shoes",
+      "aliases": [
+        "derby",
+        "derbies"
+      ],
+      "wikiTitle": "Derby shoe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mary-janes",
+      "name": "Mary Janes",
+      "aliases": [
+        "mary jane"
+      ],
+      "wikiTitle": "Mary Jane (shoe)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ballet-flats",
+      "name": "Ballet Flats",
+      "aliases": [
+        "flats",
+        "ballet pumps"
+      ],
+      "wikiTitle": "Ballet flat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "court-shoes",
+      "name": "Court Shoes",
+      "aliases": [
+        "pumps",
+        "court shoe"
+      ],
+      "wikiTitle": "Pump (shoe)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "moccasins",
+      "name": "Moccasins",
+      "aliases": [
+        "moccasin"
+      ],
+      "wikiTitle": "Moccasins",
+      "manualPopularity": 3
+    },
+    {
+      "id": "slippers",
+      "name": "Slippers",
+      "aliases": [
+        "slipper"
+      ],
+      "wikiTitle": "Slippers",
+      "manualPopularity": 4
+    },
+    {
+      "id": "clogs",
+      "name": "Clogs",
+      "aliases": [
+        "clog",
+        "sabots"
+      ],
+      "wikiTitle": "Clogs",
+      "manualPopularity": 3
+    },
+    {
+      "id": "espadrilles",
+      "name": "Espadrilles",
+      "aliases": [
+        "espadrille"
+      ],
+      "wikiTitle": "Espadrilles",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wedges",
+      "name": "Wedges",
+      "aliases": [
+        "wedge heels",
+        "wedge"
+      ],
+      "wikiTitle": "Wedge (shoe)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "platform-shoes",
+      "name": "Platform Shoes",
+      "aliases": [
+        "platforms"
+      ],
+      "wikiTitle": "Platform shoe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mules",
+      "name": "Mules",
+      "aliases": [
+        "mule"
+      ],
+      "wikiTitle": "Mule (shoe)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "slingbacks",
+      "name": "Slingbacks",
+      "aliases": [
+        "slingback"
+      ],
+      "wikiTitle": "Slingbacks",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chelsea-boots",
+      "name": "Chelsea Boots",
+      "aliases": [
+        "chelsea boot"
+      ],
+      "wikiTitle": "Chelsea Boots",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cowboy-boots",
+      "name": "Cowboy Boots",
+      "aliases": [
+        "cowboy boot"
+      ],
+      "wikiTitle": "Cowboy Boots",
+      "manualPopularity": 4
+    },
+    {
+      "id": "combat-boots",
+      "name": "Combat Boots",
+      "aliases": [
+        "combat boot"
+      ],
+      "wikiTitle": "Combat Boots",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hiking-boots",
+      "name": "Hiking Boots",
+      "aliases": [
+        "walking boots",
+        "hiking boot"
+      ],
+      "wikiTitle": "Hiking boot",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wellington-boots",
+      "name": "Wellington Boots",
+      "aliases": [
+        "wellies",
+        "wellingtons",
+        "rain boots",
+        "rubber boots",
+        "gumboots"
+      ],
+      "wikiTitle": "Wellington boot",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ugg-boots",
+      "name": "Ugg Boots",
+      "aliases": [
+        "uggs",
+        "sheepskin boots"
+      ],
+      "wikiTitle": "Ugg boots",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kitten-heels",
+      "name": "Kitten Heels",
+      "aliases": [
+        "kitten heel"
+      ],
+      "wikiTitle": "Kitten Heels",
+      "manualPopularity": 2
+    },
+    {
+      "id": "peep-toes",
+      "name": "Peep-toes",
+      "aliases": [
+        "peep toe",
+        "peep toes"
+      ],
+      "wikiTitle": "Peep-toe shoe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "boat-shoes",
+      "name": "Boat Shoes",
+      "aliases": [
+        "deck shoes",
+        "boat shoe"
+      ],
+      "wikiTitle": "Boat Shoes",
+      "manualPopularity": 2
+    },
+    {
+      "id": "monk-strap",
+      "name": "Monk Strap",
+      "aliases": [
+        "monk shoes"
+      ],
+      "wikiTitle": "Monk shoe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "desert-boots",
+      "name": "Desert Boots",
+      "aliases": [
+        "desert boot"
+      ],
+      "wikiTitle": "Desert Boots",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chukka-boots",
+      "name": "Chukka Boots",
+      "aliases": [
+        "chukka"
+      ],
+      "wikiTitle": "Chukka boot",
+      "manualPopularity": 1
+    },
+    {
+      "id": "waders",
+      "name": "Waders",
+      "aliases": [],
+      "wikiTitle": "Waders (footwear)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "snowshoes",
+      "name": "Snowshoes",
+      "aliases": [
+        "snowshoe"
+      ],
+      "wikiTitle": "Snowshoes",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ice-skates",
+      "name": "Ice Skates",
+      "aliases": [
+        "ice skate"
+      ],
+      "wikiTitle": "Ice skate",
+      "manualPopularity": 3
+    },
+    {
+      "id": "roller-skates",
+      "name": "Roller Skates",
+      "aliases": [
+        "roller skate",
+        "rollerskates"
+      ],
+      "wikiTitle": "Roller Skates",
+      "manualPopularity": 3
+    },
+    {
+      "id": "football-boots",
+      "name": "Football Boots",
+      "aliases": [
+        "cleats",
+        "studs",
+        "soccer cleats"
+      ],
+      "wikiTitle": "Football boot",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pointe-shoes",
+      "name": "Pointe Shoes",
+      "aliases": [
+        "ballet shoes",
+        "pointe shoe"
+      ],
+      "wikiTitle": "Pointe shoe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tap-shoes",
+      "name": "Tap Shoes",
+      "aliases": [
+        "tap shoe"
+      ],
+      "wikiTitle": "Tap Shoes",
+      "manualPopularity": 2
+    },
+    {
+      "id": "geta",
+      "name": "Geta",
+      "aliases": [],
+      "wikiTitle": "Geta (footwear)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zori",
+      "name": "Zori",
+      "aliases": [
+        "zōri"
+      ],
+      "wikiTitle": "Zōri",
+      "manualPopularity": 1
+    },
+    {
+      "id": "huaraches",
+      "name": "Huaraches",
+      "aliases": [
+        "huarache"
+      ],
+      "wikiTitle": "Huarache (shoe)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jelly-shoes",
+      "name": "Jelly Shoes",
+      "aliases": [
+        "jellies",
+        "jelly sandals"
+      ],
+      "wikiTitle": "Jelly Shoes",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gladiator-sandals",
+      "name": "Gladiator Sandals",
+      "aliases": [
+        "gladiator sandal"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ankle-boots",
+      "name": "Ankle Boots",
+      "aliases": [
+        "ankle boot"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "thigh-high-boots",
+      "name": "Thigh-high Boots",
+      "aliases": [
+        "thigh high boots",
+        "over the knee boots"
+      ],
+      "wikiTitle": "Thigh-high boots",
+      "manualPopularity": 2
+    },
+    {
+      "id": "winklepickers",
+      "name": "Winklepickers",
+      "aliases": [
+        "winklepicker"
+      ],
+      "wikiTitle": "Winklepicker",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "brothel-creepers",
+      "name": "Brothel Creepers",
+      "aliases": [
+        "creepers"
+      ],
+      "wikiTitle": "Brothel creeper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "galoshes",
+      "name": "Galoshes",
+      "aliases": [
+        "overshoes"
+      ],
+      "wikiTitle": "Galoshes",
+      "manualPopularity": 2
+    },
+    {
+      "id": "crocs",
+      "name": "Crocs",
+      "aliases": [],
+      "wikiTitle": "Crocs",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "plimsolls",
+      "name": "Plimsolls",
+      "aliases": [
+        "plimsoll",
+        "canvas shoes"
+      ],
+      "wikiTitle": "Plimsoll shoe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wooden-shoes",
+      "name": "Wooden Shoes",
+      "aliases": [
+        "klompen"
+      ],
+      "wikiTitle": "Klomp",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sabatons",
+      "name": "Sabatons",
+      "aliases": [],
+      "wikiTitle": "Sabaton",
+      "manualPopularity": 1
+    }
+  ]
+}

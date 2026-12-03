@@ -1,0 +1,436 @@
+{
+  "id": "rocks",
+  "text": "Name a type of rock",
+  "category": "science",
+  "notes": "Named rock types (igneous, sedimentary or metamorphic), not single minerals.",
+  "answers": [
+    {
+      "id": "granite",
+      "name": "Granite",
+      "aliases": [],
+      "wikiTitle": "Granite",
+      "manualPopularity": 5
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "aliases": [],
+      "wikiTitle": "Basalt",
+      "manualPopularity": 4
+    },
+    {
+      "id": "marble",
+      "name": "Marble",
+      "aliases": [],
+      "wikiTitle": "Marble",
+      "manualPopularity": 5
+    },
+    {
+      "id": "limestone",
+      "name": "Limestone",
+      "aliases": [],
+      "wikiTitle": "Limestone",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sandstone",
+      "name": "Sandstone",
+      "aliases": [],
+      "wikiTitle": "Sandstone",
+      "manualPopularity": 5
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "aliases": [],
+      "wikiTitle": "Slate",
+      "manualPopularity": 4
+    },
+    {
+      "id": "shale",
+      "name": "Shale",
+      "aliases": [],
+      "wikiTitle": "Shale",
+      "manualPopularity": 4
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "aliases": [],
+      "wikiTitle": "Obsidian",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pumice",
+      "name": "Pumice",
+      "aliases": [],
+      "wikiTitle": "Pumice",
+      "manualPopularity": 4
+    },
+    {
+      "id": "quartzite",
+      "name": "Quartzite",
+      "aliases": [],
+      "wikiTitle": "Quartzite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gneiss",
+      "name": "Gneiss",
+      "aliases": [],
+      "wikiTitle": "Gneiss",
+      "manualPopularity": 2
+    },
+    {
+      "id": "schist",
+      "name": "Schist",
+      "aliases": [],
+      "wikiTitle": "Schist",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "aliases": [],
+      "wikiTitle": "Chalk",
+      "manualPopularity": 4
+    },
+    {
+      "id": "flint",
+      "name": "Flint",
+      "aliases": [],
+      "wikiTitle": "Flint",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chert",
+      "name": "Chert",
+      "aliases": [],
+      "wikiTitle": "Chert",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "aliases": [],
+      "wikiTitle": "Coal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "conglomerate",
+      "name": "Conglomerate",
+      "aliases": [],
+      "wikiTitle": "Conglomerate (geology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "breccia",
+      "name": "Breccia",
+      "aliases": [],
+      "wikiTitle": "Breccia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gabbro",
+      "name": "Gabbro",
+      "aliases": [],
+      "wikiTitle": "Gabbro",
+      "manualPopularity": 1
+    },
+    {
+      "id": "diorite",
+      "name": "Diorite",
+      "aliases": [],
+      "wikiTitle": "Diorite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "andesite",
+      "name": "Andesite",
+      "aliases": [],
+      "wikiTitle": "Andesite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rhyolite",
+      "name": "Rhyolite",
+      "aliases": [],
+      "wikiTitle": "Rhyolite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dolomite",
+      "name": "Dolomite",
+      "aliases": [
+        "dolostone"
+      ],
+      "wikiTitle": "Dolomite (rock)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mudstone",
+      "name": "Mudstone",
+      "aliases": [],
+      "wikiTitle": "Mudstone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "siltstone",
+      "name": "Siltstone",
+      "aliases": [],
+      "wikiTitle": "Siltstone",
+      "manualPopularity": 1
+    },
+    {
+      "id": "claystone",
+      "name": "Claystone",
+      "aliases": [],
+      "wikiTitle": "Claystone",
+      "manualPopularity": 1
+    },
+    {
+      "id": "travertine",
+      "name": "Travertine",
+      "aliases": [],
+      "wikiTitle": "Travertine",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tufa",
+      "name": "Tufa",
+      "aliases": [],
+      "wikiTitle": "Tufa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tuff",
+      "name": "Tuff",
+      "aliases": [],
+      "wikiTitle": "Tuff",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scoria",
+      "name": "Scoria",
+      "aliases": [],
+      "wikiTitle": "Scoria",
+      "manualPopularity": 1
+    },
+    {
+      "id": "peridotite",
+      "name": "Peridotite",
+      "aliases": [],
+      "wikiTitle": "Peridotite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "komatiite",
+      "name": "Komatiite",
+      "aliases": [],
+      "wikiTitle": "Komatiite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "phyllite",
+      "name": "Phyllite",
+      "aliases": [],
+      "wikiTitle": "Phyllite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hornfels",
+      "name": "Hornfels",
+      "aliases": [],
+      "wikiTitle": "Hornfels",
+      "manualPopularity": 1
+    },
+    {
+      "id": "soapstone",
+      "name": "Soapstone",
+      "aliases": [
+        "steatite"
+      ],
+      "wikiTitle": "Soapstone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "serpentinite",
+      "name": "Serpentinite",
+      "aliases": [],
+      "wikiTitle": "Serpentinite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "anthracite",
+      "name": "Anthracite",
+      "aliases": [],
+      "wikiTitle": "Anthracite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lignite",
+      "name": "Lignite",
+      "aliases": [
+        "brown coal"
+      ],
+      "wikiTitle": "Lignite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "marl",
+      "name": "Marl",
+      "aliases": [],
+      "wikiTitle": "Marl",
+      "manualPopularity": 1
+    },
+    {
+      "id": "coquina",
+      "name": "Coquina",
+      "aliases": [],
+      "wikiTitle": "Coquina",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "greywacke",
+      "name": "Greywacke",
+      "aliases": [
+        "graywacke"
+      ],
+      "wikiTitle": "Greywacke",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arkose",
+      "name": "Arkose",
+      "aliases": [],
+      "wikiTitle": "Arkose",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rock-salt",
+      "name": "Rock salt",
+      "aliases": [
+        "halite rock"
+      ],
+      "wikiTitle": "Halite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pegmatite",
+      "name": "Pegmatite",
+      "aliases": [],
+      "wikiTitle": "Pegmatite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "granodiorite",
+      "name": "Granodiorite",
+      "aliases": [],
+      "wikiTitle": "Granodiorite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dacite",
+      "name": "Dacite",
+      "aliases": [],
+      "wikiTitle": "Dacite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "eclogite",
+      "name": "Eclogite",
+      "aliases": [],
+      "wikiTitle": "Eclogite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "migmatite",
+      "name": "Migmatite",
+      "aliases": [],
+      "wikiTitle": "Migmatite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oolite",
+      "name": "Oolite",
+      "aliases": [],
+      "wikiTitle": "Oolite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "porphyry",
+      "name": "Porphyry",
+      "aliases": [],
+      "wikiTitle": "Porphyry (geology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trachyte",
+      "name": "Trachyte",
+      "aliases": [],
+      "wikiTitle": "Trachyte",
+      "manualPopularity": 1
+    },
+    {
+      "id": "phonolite",
+      "name": "Phonolite",
+      "aliases": [],
+      "wikiTitle": "Phonolite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lapis-lazuli",
+      "name": "Lapis lazuli",
+      "aliases": [
+        "lapis"
+      ],
+      "wikiTitle": "Lapis lazuli",
+      "manualPopularity": 3
+    },
+    {
+      "id": "flagstone",
+      "name": "Flagstone",
+      "aliases": [],
+      "wikiTitle": "Flagstone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ironstone",
+      "name": "Ironstone",
+      "aliases": [],
+      "wikiTitle": "Ironstone",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "aliases": [],
+      "wikiTitle": "Jasper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bluestone",
+      "name": "Bluestone",
+      "aliases": [],
+      "wikiTitle": "Bluestone",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ignimbrite",
+      "name": "Ignimbrite",
+      "aliases": [],
+      "wikiTitle": "Ignimbrite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "diatomite",
+      "name": "Diatomite",
+      "aliases": [
+        "diatomaceous earth"
+      ],
+      "wikiTitle": "Diatomite",
+      "manualPopularity": 1
+    }
+  ]
+}

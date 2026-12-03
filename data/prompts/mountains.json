@@ -1,0 +1,679 @@
+{
+  "id": "mountains",
+  "text": "Name a mountain",
+  "category": "geography",
+  "notes": "A named mountain or peak.",
+  "answers": [
+    {
+      "id": "mount-everest",
+      "name": "Mount Everest",
+      "aliases": [
+        "everest",
+        "chomolungma",
+        "sagarmatha",
+        "mt everest"
+      ],
+      "wikiTitle": "Mount Everest",
+      "manualPopularity": 5
+    },
+    {
+      "id": "k2",
+      "name": "K2",
+      "aliases": [
+        "mount godwin austen",
+        "mt godwin austen"
+      ],
+      "wikiTitle": "K2",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kangchenjunga",
+      "name": "Kangchenjunga",
+      "aliases": [
+        "kanchenjunga"
+      ],
+      "wikiTitle": "Kangchenjunga",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lhotse",
+      "name": "Lhotse",
+      "aliases": [],
+      "wikiTitle": "Lhotse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "makalu",
+      "name": "Makalu",
+      "aliases": [],
+      "wikiTitle": "Makalu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cho-oyu",
+      "name": "Cho Oyu",
+      "aliases": [],
+      "wikiTitle": "Cho Oyu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dhaulagiri",
+      "name": "Dhaulagiri",
+      "aliases": [],
+      "wikiTitle": "Dhaulagiri",
+      "manualPopularity": 1
+    },
+    {
+      "id": "manaslu",
+      "name": "Manaslu",
+      "aliases": [],
+      "wikiTitle": "Manaslu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nanga-parbat",
+      "name": "Nanga Parbat",
+      "aliases": [],
+      "wikiTitle": "Nanga Parbat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "annapurna",
+      "name": "Annapurna",
+      "aliases": [
+        "annapurna i"
+      ],
+      "wikiTitle": "Annapurna Massif",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gasherbrum-i",
+      "name": "Gasherbrum I",
+      "aliases": [],
+      "wikiTitle": "Gasherbrum I",
+      "manualPopularity": 1
+    },
+    {
+      "id": "broad-peak",
+      "name": "Broad Peak",
+      "aliases": [],
+      "wikiTitle": "Broad Peak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shishapangma",
+      "name": "Shishapangma",
+      "aliases": [
+        "shisha pangma"
+      ],
+      "wikiTitle": "Shishapangma",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aconcagua",
+      "name": "Aconcagua",
+      "aliases": [],
+      "wikiTitle": "Aconcagua",
+      "manualPopularity": 3
+    },
+    {
+      "id": "denali",
+      "name": "Denali",
+      "aliases": [
+        "mount mckinley",
+        "mt mckinley"
+      ],
+      "wikiTitle": "Denali",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mount-kilimanjaro",
+      "name": "Mount Kilimanjaro",
+      "aliases": [
+        "kilimanjaro",
+        "mt kilimanjaro"
+      ],
+      "wikiTitle": "Mount Kilimanjaro",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mount-kenya",
+      "name": "Mount Kenya",
+      "aliases": [
+        "mt kenya"
+      ],
+      "wikiTitle": "Mount Kenya",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Mont Blanc",
+      "aliases": [
+        "monte bianco"
+      ],
+      "wikiTitle": "Mont Blanc",
+      "manualPopularity": 4
+    },
+    {
+      "id": "matterhorn",
+      "name": "Matterhorn",
+      "aliases": [
+        "monte cervino",
+        "cervin"
+      ],
+      "wikiTitle": "Matterhorn",
+      "manualPopularity": 4
+    },
+    {
+      "id": "eiger",
+      "name": "Eiger",
+      "aliases": [],
+      "wikiTitle": "Eiger",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jungfrau",
+      "name": "Jungfrau",
+      "aliases": [],
+      "wikiTitle": "Jungfrau",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-elbrus",
+      "name": "Mount Elbrus",
+      "aliases": [
+        "elbrus",
+        "mt elbrus"
+      ],
+      "wikiTitle": "Mount Elbrus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-olympus",
+      "name": "Mount Olympus",
+      "aliases": [
+        "olympus",
+        "mt olympus"
+      ],
+      "wikiTitle": "Mount Olympus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mount-etna",
+      "name": "Mount Etna",
+      "aliases": [
+        "etna",
+        "mt etna"
+      ],
+      "wikiTitle": "Mount Etna",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mount-vesuvius",
+      "name": "Mount Vesuvius",
+      "aliases": [
+        "vesuvius",
+        "mt vesuvius"
+      ],
+      "wikiTitle": "Mount Vesuvius",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mount-fuji",
+      "name": "Mount Fuji",
+      "aliases": [
+        "fuji",
+        "fujiyama",
+        "fuji san",
+        "mt fuji"
+      ],
+      "wikiTitle": "Mount Fuji",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mount-rainier",
+      "name": "Mount Rainier",
+      "aliases": [
+        "rainier",
+        "tahoma",
+        "mt rainier"
+      ],
+      "wikiTitle": "Mount Rainier",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-st-helens",
+      "name": "Mount St. Helens",
+      "aliases": [
+        "mount saint helens",
+        "st helens",
+        "saint helens",
+        "mt st. helens",
+        "mt saint helens"
+      ],
+      "wikiTitle": "Mount St. Helens",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mount-whitney",
+      "name": "Mount Whitney",
+      "aliases": [
+        "whitney",
+        "mt whitney"
+      ],
+      "wikiTitle": "Mount Whitney",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-hood",
+      "name": "Mount Hood",
+      "aliases": [
+        "mt hood"
+      ],
+      "wikiTitle": "Mount Hood",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-shasta",
+      "name": "Mount Shasta",
+      "aliases": [
+        "shasta",
+        "mt shasta"
+      ],
+      "wikiTitle": "Mount Shasta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pikes-peak",
+      "name": "Pikes Peak",
+      "aliases": [],
+      "wikiTitle": "Pikes Peak",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-washington",
+      "name": "Mount Washington",
+      "aliases": [
+        "mt washington"
+      ],
+      "wikiTitle": "Mount Washington (New Hampshire)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-rushmore",
+      "name": "Mount Rushmore",
+      "aliases": [
+        "rushmore",
+        "mt rushmore"
+      ],
+      "wikiTitle": "Mount Rushmore",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mount-kosciuszko",
+      "name": "Mount Kosciuszko",
+      "aliases": [
+        "kosciuszko",
+        "kosciusko",
+        "mt kosciuszko"
+      ],
+      "wikiTitle": "Mount Kosciuszko",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aoraki-mount-cook",
+      "name": "Aoraki / Mount Cook",
+      "aliases": [
+        "aoraki",
+        "mount cook",
+        "aoraki / mt cook",
+        "mt cook"
+      ],
+      "wikiTitle": "Aoraki / Mount Cook",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-ararat",
+      "name": "Mount Ararat",
+      "aliases": [
+        "ararat",
+        "agri dagi",
+        "mt ararat"
+      ],
+      "wikiTitle": "Mount Ararat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-sinai",
+      "name": "Mount Sinai",
+      "aliases": [
+        "sinai",
+        "jebel musa",
+        "mt sinai"
+      ],
+      "wikiTitle": "Mount Sinai",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ben-nevis",
+      "name": "Ben Nevis",
+      "aliases": [],
+      "wikiTitle": "Ben Nevis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "snowdon",
+      "name": "Snowdon",
+      "aliases": [
+        "yr wyddfa"
+      ],
+      "wikiTitle": "Snowdon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scafell-pike",
+      "name": "Scafell Pike",
+      "aliases": [],
+      "wikiTitle": "Scafell Pike",
+      "manualPopularity": 2
+    },
+    {
+      "id": "table-mountain",
+      "name": "Table Mountain",
+      "aliases": [],
+      "wikiTitle": "Table Mountain",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mauna-kea",
+      "name": "Mauna Kea",
+      "aliases": [],
+      "wikiTitle": "Mauna Kea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mauna-loa",
+      "name": "Mauna Loa",
+      "aliases": [],
+      "wikiTitle": "Mauna Loa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-logan",
+      "name": "Mount Logan",
+      "aliases": [
+        "logan",
+        "mt logan"
+      ],
+      "wikiTitle": "Mount Logan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-robson",
+      "name": "Mount Robson",
+      "aliases": [
+        "mt robson"
+      ],
+      "wikiTitle": "Mount Robson",
+      "manualPopularity": 1
+    },
+    {
+      "id": "popocatepetl",
+      "name": "Popocatépetl",
+      "aliases": [
+        "popocatepetl",
+        "popo"
+      ],
+      "wikiTitle": "Popocatépetl",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pico-de-orizaba",
+      "name": "Pico de Orizaba",
+      "aliases": [
+        "citlaltepetl"
+      ],
+      "wikiTitle": "Pico de Orizaba",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chimborazo",
+      "name": "Chimborazo",
+      "aliases": [],
+      "wikiTitle": "Chimborazo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cotopaxi",
+      "name": "Cotopaxi",
+      "aliases": [],
+      "wikiTitle": "Cotopaxi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "huascaran",
+      "name": "Huascarán",
+      "aliases": [
+        "huascaran"
+      ],
+      "wikiTitle": "Huascarán",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ojos-del-salado",
+      "name": "Ojos del Salado",
+      "aliases": [],
+      "wikiTitle": "Ojos del Salado",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "mount-vinson",
+      "name": "Mount Vinson",
+      "aliases": [
+        "vinson massif",
+        "vinson",
+        "mt vinson"
+      ],
+      "wikiTitle": "Vinson Massif",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-erebus",
+      "name": "Mount Erebus",
+      "aliases": [
+        "erebus",
+        "mt erebus"
+      ],
+      "wikiTitle": "Mount Erebus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "puncak-jaya",
+      "name": "Puncak Jaya",
+      "aliases": [
+        "carstensz pyramid"
+      ],
+      "wikiTitle": "Puncak Jaya",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-kinabalu",
+      "name": "Mount Kinabalu",
+      "aliases": [
+        "kinabalu",
+        "mt kinabalu"
+      ],
+      "wikiTitle": "Mount Kinabalu",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-pinatubo",
+      "name": "Mount Pinatubo",
+      "aliases": [
+        "pinatubo",
+        "mt pinatubo"
+      ],
+      "wikiTitle": "Mount Pinatubo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-tambora",
+      "name": "Mount Tambora",
+      "aliases": [
+        "tambora",
+        "mt tambora"
+      ],
+      "wikiTitle": "Mount Tambora",
+      "manualPopularity": 2
+    },
+    {
+      "id": "krakatoa",
+      "name": "Krakatoa",
+      "aliases": [
+        "krakatau"
+      ],
+      "wikiTitle": "Krakatoa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zugspitze",
+      "name": "Zugspitze",
+      "aliases": [],
+      "wikiTitle": "Zugspitze",
+      "manualPopularity": 2
+    },
+    {
+      "id": "grossglockner",
+      "name": "Grossglockner",
+      "aliases": [
+        "großglockner"
+      ],
+      "wikiTitle": "Grossglockner",
+      "manualPopularity": 1
+    },
+    {
+      "id": "monte-rosa",
+      "name": "Monte Rosa",
+      "aliases": [],
+      "wikiTitle": "Monte Rosa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dom",
+      "name": "Dom",
+      "aliases": [],
+      "wikiTitle": "Dom (mountain)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-teide",
+      "name": "Mount Teide",
+      "aliases": [
+        "teide",
+        "pico del teide",
+        "mt teide"
+      ],
+      "wikiTitle": "Mount Teide",
+      "manualPopularity": 2
+    },
+    {
+      "id": "stromboli",
+      "name": "Stromboli",
+      "aliases": [],
+      "wikiTitle": "Stromboli",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-athos",
+      "name": "Mount Athos",
+      "aliases": [
+        "athos",
+        "mt athos"
+      ],
+      "wikiTitle": "Mount Athos",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-hermon",
+      "name": "Mount Hermon",
+      "aliases": [
+        "hermon",
+        "mt hermon"
+      ],
+      "wikiTitle": "Mount Hermon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "half-dome",
+      "name": "Half Dome",
+      "aliases": [],
+      "wikiTitle": "Half Dome",
+      "manualPopularity": 3
+    },
+    {
+      "id": "el-capitan",
+      "name": "El Capitan",
+      "aliases": [],
+      "wikiTitle": "El Capitan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mount-mitchell",
+      "name": "Mount Mitchell",
+      "aliases": [
+        "mt mitchell"
+      ],
+      "wikiTitle": "Mount Mitchell",
+      "manualPopularity": 1
+    },
+    {
+      "id": "grand-teton",
+      "name": "Grand Teton",
+      "aliases": [],
+      "wikiTitle": "Grand Teton",
+      "manualPopularity": 2
+    },
+    {
+      "id": "longs-peak",
+      "name": "Longs Peak",
+      "aliases": [],
+      "wikiTitle": "Longs Peak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-elbert",
+      "name": "Mount Elbert",
+      "aliases": [
+        "elbert",
+        "mt elbert"
+      ],
+      "wikiTitle": "Mount Elbert",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-kailash",
+      "name": "Mount Kailash",
+      "aliases": [
+        "kailash",
+        "mt kailash"
+      ],
+      "wikiTitle": "Mount Kailash",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nanda-devi",
+      "name": "Nanda Devi",
+      "aliases": [],
+      "wikiTitle": "Nanda Devi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ama-dablam",
+      "name": "Ama Dablam",
+      "aliases": [],
+      "wikiTitle": "Ama Dablam",
+      "manualPopularity": 1
+    }
+  ]
+}

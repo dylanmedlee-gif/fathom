@@ -1,0 +1,363 @@
+{
+  "id": "us-state-capitals",
+  "text": "Name a US state capital",
+  "category": "geography",
+  "answers": [
+    {
+      "id": "montgomery",
+      "name": "Montgomery",
+      "aliases": [],
+      "wikiTitle": "Montgomery, Alabama",
+      "manualPopularity": 2
+    },
+    {
+      "id": "juneau",
+      "name": "Juneau",
+      "aliases": [],
+      "wikiTitle": "Juneau, Alaska",
+      "manualPopularity": 3
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "aliases": [],
+      "wikiTitle": "Phoenix, Arizona",
+      "manualPopularity": 4
+    },
+    {
+      "id": "little-rock",
+      "name": "Little Rock",
+      "aliases": [],
+      "wikiTitle": "Little Rock, Arkansas",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sacramento",
+      "name": "Sacramento",
+      "aliases": [],
+      "wikiTitle": "Sacramento, California",
+      "manualPopularity": 4
+    },
+    {
+      "id": "denver",
+      "name": "Denver",
+      "aliases": [],
+      "wikiTitle": "Denver",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hartford",
+      "name": "Hartford",
+      "aliases": [],
+      "wikiTitle": "Hartford, Connecticut",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dover",
+      "name": "Dover",
+      "aliases": [],
+      "wikiTitle": "Dover, Delaware",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tallahassee",
+      "name": "Tallahassee",
+      "aliases": [],
+      "wikiTitle": "Tallahassee, Florida",
+      "manualPopularity": 3
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "aliases": [],
+      "wikiTitle": "Atlanta",
+      "manualPopularity": 5
+    },
+    {
+      "id": "honolulu",
+      "name": "Honolulu",
+      "aliases": [],
+      "wikiTitle": "Honolulu",
+      "manualPopularity": 4
+    },
+    {
+      "id": "boise",
+      "name": "Boise",
+      "aliases": [],
+      "wikiTitle": "Boise, Idaho",
+      "manualPopularity": 3
+    },
+    {
+      "id": "springfield",
+      "name": "Springfield",
+      "aliases": [],
+      "wikiTitle": "Springfield, Illinois",
+      "manualPopularity": 3
+    },
+    {
+      "id": "indianapolis",
+      "name": "Indianapolis",
+      "aliases": [],
+      "wikiTitle": "Indianapolis",
+      "manualPopularity": 4
+    },
+    {
+      "id": "des-moines",
+      "name": "Des Moines",
+      "aliases": [],
+      "wikiTitle": "Des Moines, Iowa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "topeka",
+      "name": "Topeka",
+      "aliases": [],
+      "wikiTitle": "Topeka, Kansas",
+      "manualPopularity": 2
+    },
+    {
+      "id": "frankfort",
+      "name": "Frankfort",
+      "aliases": [],
+      "wikiTitle": "Frankfort, Kentucky",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "baton-rouge",
+      "name": "Baton Rouge",
+      "aliases": [],
+      "wikiTitle": "Baton Rouge, Louisiana",
+      "manualPopularity": 3
+    },
+    {
+      "id": "augusta",
+      "name": "Augusta",
+      "aliases": [],
+      "wikiTitle": "Augusta, Maine",
+      "manualPopularity": 2
+    },
+    {
+      "id": "annapolis",
+      "name": "Annapolis",
+      "aliases": [],
+      "wikiTitle": "Annapolis, Maryland",
+      "manualPopularity": 3
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "aliases": [],
+      "wikiTitle": "Boston",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lansing",
+      "name": "Lansing",
+      "aliases": [],
+      "wikiTitle": "Lansing, Michigan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "saint-paul",
+      "name": "Saint Paul",
+      "aliases": [
+        "st paul"
+      ],
+      "wikiTitle": "Saint Paul, Minnesota",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jackson",
+      "name": "Jackson",
+      "aliases": [],
+      "wikiTitle": "Jackson, Mississippi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jefferson-city",
+      "name": "Jefferson City",
+      "aliases": [],
+      "wikiTitle": "Jefferson City, Missouri",
+      "manualPopularity": 2
+    },
+    {
+      "id": "helena",
+      "name": "Helena",
+      "aliases": [],
+      "wikiTitle": "Helena, Montana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lincoln",
+      "name": "Lincoln",
+      "aliases": [],
+      "wikiTitle": "Lincoln, Nebraska",
+      "manualPopularity": 2
+    },
+    {
+      "id": "carson-city",
+      "name": "Carson City",
+      "aliases": [],
+      "wikiTitle": "Carson City, Nevada",
+      "manualPopularity": 2
+    },
+    {
+      "id": "concord",
+      "name": "Concord",
+      "aliases": [],
+      "wikiTitle": "Concord, New Hampshire",
+      "manualPopularity": 2
+    },
+    {
+      "id": "trenton",
+      "name": "Trenton",
+      "aliases": [],
+      "wikiTitle": "Trenton, New Jersey",
+      "manualPopularity": 2
+    },
+    {
+      "id": "santa-fe",
+      "name": "Santa Fe",
+      "aliases": [],
+      "wikiTitle": "Santa Fe, New Mexico",
+      "manualPopularity": 3
+    },
+    {
+      "id": "albany",
+      "name": "Albany",
+      "aliases": [],
+      "wikiTitle": "Albany, New York",
+      "manualPopularity": 3
+    },
+    {
+      "id": "raleigh",
+      "name": "Raleigh",
+      "aliases": [],
+      "wikiTitle": "Raleigh, North Carolina",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bismarck",
+      "name": "Bismarck",
+      "aliases": [],
+      "wikiTitle": "Bismarck, North Dakota",
+      "manualPopularity": 2
+    },
+    {
+      "id": "columbus",
+      "name": "Columbus",
+      "aliases": [],
+      "wikiTitle": "Columbus, Ohio",
+      "manualPopularity": 3
+    },
+    {
+      "id": "oklahoma-city",
+      "name": "Oklahoma City",
+      "aliases": [],
+      "wikiTitle": "Oklahoma City",
+      "manualPopularity": 3
+    },
+    {
+      "id": "salem",
+      "name": "Salem",
+      "aliases": [],
+      "wikiTitle": "Salem, Oregon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "harrisburg",
+      "name": "Harrisburg",
+      "aliases": [],
+      "wikiTitle": "Harrisburg, Pennsylvania",
+      "manualPopularity": 2
+    },
+    {
+      "id": "providence",
+      "name": "Providence",
+      "aliases": [],
+      "wikiTitle": "Providence, Rhode Island",
+      "manualPopularity": 3
+    },
+    {
+      "id": "columbia",
+      "name": "Columbia",
+      "aliases": [],
+      "wikiTitle": "Columbia, South Carolina",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pierre",
+      "name": "Pierre",
+      "aliases": [],
+      "wikiTitle": "Pierre, South Dakota",
+      "manualPopularity": 1,
+      "redHerring": true
+    },
+    {
+      "id": "nashville",
+      "name": "Nashville",
+      "aliases": [],
+      "wikiTitle": "Nashville, Tennessee",
+      "manualPopularity": 4
+    },
+    {
+      "id": "austin",
+      "name": "Austin",
+      "aliases": [],
+      "wikiTitle": "Austin, Texas",
+      "manualPopularity": 4
+    },
+    {
+      "id": "salt-lake-city",
+      "name": "Salt Lake City",
+      "aliases": [
+        "slc"
+      ],
+      "wikiTitle": "Salt Lake City",
+      "manualPopularity": 4
+    },
+    {
+      "id": "montpelier",
+      "name": "Montpelier",
+      "aliases": [],
+      "wikiTitle": "Montpelier, Vermont",
+      "manualPopularity": 2
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond",
+      "aliases": [],
+      "wikiTitle": "Richmond, Virginia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia",
+      "aliases": [],
+      "wikiTitle": "Olympia, Washington",
+      "manualPopularity": 2
+    },
+    {
+      "id": "charleston",
+      "name": "Charleston",
+      "aliases": [],
+      "wikiTitle": "Charleston, West Virginia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "madison",
+      "name": "Madison",
+      "aliases": [],
+      "wikiTitle": "Madison, Wisconsin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cheyenne",
+      "name": "Cheyenne",
+      "aliases": [],
+      "wikiTitle": "Cheyenne, Wyoming",
+      "manualPopularity": 2
+    }
+  ]
+}

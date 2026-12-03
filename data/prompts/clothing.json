@@ -1,0 +1,801 @@
+{
+  "id": "clothing",
+  "text": "Name an item of clothing",
+  "category": "clothing",
+  "answers": [
+    {
+      "id": "shirt",
+      "name": "Shirt",
+      "aliases": [],
+      "wikiTitle": "Shirt",
+      "manualPopularity": 5
+    },
+    {
+      "id": "t-shirt",
+      "name": "T-shirt",
+      "aliases": [
+        "tshirt",
+        "tee",
+        "tee shirt"
+      ],
+      "wikiTitle": "T-shirt",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blouse",
+      "name": "Blouse",
+      "aliases": [],
+      "wikiTitle": "Blouse",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sweater",
+      "name": "Sweater",
+      "aliases": [
+        "jumper",
+        "pullover",
+        "jersey"
+      ],
+      "wikiTitle": "Sweater",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cardigan",
+      "name": "Cardigan",
+      "aliases": [],
+      "wikiTitle": "Cardigan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hoodie",
+      "name": "Hoodie",
+      "aliases": [
+        "hooded sweatshirt"
+      ],
+      "wikiTitle": "Hoodie",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jacket",
+      "name": "Jacket",
+      "aliases": [],
+      "wikiTitle": "Jacket",
+      "manualPopularity": 5
+    },
+    {
+      "id": "coat",
+      "name": "Coat",
+      "aliases": [],
+      "wikiTitle": "Coat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blazer",
+      "name": "Blazer",
+      "aliases": [],
+      "wikiTitle": "Blazer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "suit",
+      "name": "Suit",
+      "aliases": [],
+      "wikiTitle": "Suit",
+      "manualPopularity": 5
+    },
+    {
+      "id": "waistcoat",
+      "name": "Waistcoat",
+      "aliases": [
+        "vest"
+      ],
+      "wikiTitle": "Waistcoat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trousers",
+      "name": "Trousers",
+      "aliases": [
+        "pants",
+        "slacks"
+      ],
+      "wikiTitle": "Trousers",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jeans",
+      "name": "Jeans",
+      "aliases": [],
+      "wikiTitle": "Jeans",
+      "manualPopularity": 5
+    },
+    {
+      "id": "shorts",
+      "name": "Shorts",
+      "aliases": [],
+      "wikiTitle": "Shorts",
+      "manualPopularity": 5
+    },
+    {
+      "id": "skirt",
+      "name": "Skirt",
+      "aliases": [],
+      "wikiTitle": "Skirt",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dress",
+      "name": "Dress",
+      "aliases": [],
+      "wikiTitle": "Dress",
+      "manualPopularity": 5
+    },
+    {
+      "id": "leggings",
+      "name": "Leggings",
+      "aliases": [],
+      "wikiTitle": "Leggings",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tights",
+      "name": "Tights",
+      "aliases": [
+        "pantyhose"
+      ],
+      "wikiTitle": "Tights",
+      "manualPopularity": 3
+    },
+    {
+      "id": "socks",
+      "name": "Socks",
+      "aliases": [
+        "sock"
+      ],
+      "wikiTitle": "Socks",
+      "manualPopularity": 5
+    },
+    {
+      "id": "underwear",
+      "name": "Underwear",
+      "aliases": [
+        "knickers",
+        "panties",
+        "undies"
+      ],
+      "wikiTitle": "Underwear",
+      "manualPopularity": 4
+    },
+    {
+      "id": "boxer-shorts",
+      "name": "Boxer Shorts",
+      "aliases": [
+        "boxers"
+      ],
+      "wikiTitle": "Boxer Shorts",
+      "manualPopularity": 3
+    },
+    {
+      "id": "briefs",
+      "name": "Briefs",
+      "aliases": [],
+      "wikiTitle": "Briefs",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bra",
+      "name": "Bra",
+      "aliases": [
+        "brassiere"
+      ],
+      "wikiTitle": "Bra",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pajamas",
+      "name": "Pajamas",
+      "aliases": [
+        "pyjamas",
+        "pjs",
+        "jammies"
+      ],
+      "wikiTitle": "Pajamas",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bathrobe",
+      "name": "Bathrobe",
+      "aliases": [
+        "dressing gown",
+        "robe"
+      ],
+      "wikiTitle": "Bathrobe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "necktie",
+      "name": "Necktie",
+      "aliases": [
+        "tie"
+      ],
+      "wikiTitle": "Necktie",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bow-tie",
+      "name": "Bow Tie",
+      "aliases": [],
+      "wikiTitle": "Bow Tie",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scarf",
+      "name": "Scarf",
+      "aliases": [],
+      "wikiTitle": "Scarf",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gloves",
+      "name": "Gloves",
+      "aliases": [
+        "glove"
+      ],
+      "wikiTitle": "Gloves",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mittens",
+      "name": "Mittens",
+      "aliases": [
+        "mitten",
+        "mitts"
+      ],
+      "wikiTitle": "Mittens",
+      "manualPopularity": 3
+    },
+    {
+      "id": "belt",
+      "name": "Belt",
+      "aliases": [],
+      "wikiTitle": "Belt (clothing)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "suspenders",
+      "name": "Suspenders",
+      "aliases": [
+        "braces"
+      ],
+      "wikiTitle": "Suspenders",
+      "manualPopularity": 2
+    },
+    {
+      "id": "overalls",
+      "name": "Overalls",
+      "aliases": [
+        "dungarees"
+      ],
+      "wikiTitle": "Overalls",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jumpsuit",
+      "name": "Jumpsuit",
+      "aliases": [],
+      "wikiTitle": "Jumpsuit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "romper",
+      "name": "Romper",
+      "aliases": [
+        "playsuit",
+        "romper suit"
+      ],
+      "wikiTitle": "Romper suit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tracksuit",
+      "name": "Tracksuit",
+      "aliases": [
+        "track suit"
+      ],
+      "wikiTitle": "Tracksuit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sweatpants",
+      "name": "Sweatpants",
+      "aliases": [
+        "joggers",
+        "tracksuit bottoms",
+        "trackies"
+      ],
+      "wikiTitle": "Sweatpants",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sweatshirt",
+      "name": "Sweatshirt",
+      "aliases": [],
+      "wikiTitle": "Sweatshirt",
+      "manualPopularity": 4
+    },
+    {
+      "id": "polo-shirt",
+      "name": "Polo Shirt",
+      "aliases": [
+        "polo"
+      ],
+      "wikiTitle": "Polo Shirt",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tank-top",
+      "name": "Tank Top",
+      "aliases": [
+        "vest top",
+        "singlet",
+        "wifebeater"
+      ],
+      "wikiTitle": "Tank Top",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crop-top",
+      "name": "Crop Top",
+      "aliases": [],
+      "wikiTitle": "Crop Top",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tunic",
+      "name": "Tunic",
+      "aliases": [],
+      "wikiTitle": "Tunic",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kaftan",
+      "name": "Kaftan",
+      "aliases": [
+        "caftan"
+      ],
+      "wikiTitle": "Kaftan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kimono",
+      "name": "Kimono",
+      "aliases": [],
+      "wikiTitle": "Kimono",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sari",
+      "name": "Sari",
+      "aliases": [
+        "saree"
+      ],
+      "wikiTitle": "Sari",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kilt",
+      "name": "Kilt",
+      "aliases": [],
+      "wikiTitle": "Kilt",
+      "manualPopularity": 3
+    },
+    {
+      "id": "poncho",
+      "name": "Poncho",
+      "aliases": [],
+      "wikiTitle": "Poncho",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cape",
+      "name": "Cape",
+      "aliases": [],
+      "wikiTitle": "Cape (clothing)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cloak",
+      "name": "Cloak",
+      "aliases": [],
+      "wikiTitle": "Cloak",
+      "manualPopularity": 3
+    },
+    {
+      "id": "parka",
+      "name": "Parka",
+      "aliases": [],
+      "wikiTitle": "Parka",
+      "manualPopularity": 3
+    },
+    {
+      "id": "anorak",
+      "name": "Anorak",
+      "aliases": [],
+      "wikiTitle": "Anorak",
+      "manualPopularity": 2
+    },
+    {
+      "id": "raincoat",
+      "name": "Raincoat",
+      "aliases": [
+        "mac",
+        "mackintosh"
+      ],
+      "wikiTitle": "Raincoat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trench-coat",
+      "name": "Trench Coat",
+      "aliases": [
+        "trench"
+      ],
+      "wikiTitle": "Trench Coat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "windbreaker",
+      "name": "Windbreaker",
+      "aliases": [
+        "windcheater"
+      ],
+      "wikiTitle": "Windbreaker",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gilet",
+      "name": "Gilet",
+      "aliases": [
+        "body warmer"
+      ],
+      "wikiTitle": "Gilet",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fleece",
+      "name": "Fleece",
+      "aliases": [],
+      "wikiTitle": "Polar fleece",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tuxedo",
+      "name": "Tuxedo",
+      "aliases": [
+        "dinner jacket",
+        "tux"
+      ],
+      "wikiTitle": "Tuxedo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gown",
+      "name": "Gown",
+      "aliases": [
+        "evening gown",
+        "ball gown"
+      ],
+      "wikiTitle": "Ball gown",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sarong",
+      "name": "Sarong",
+      "aliases": [],
+      "wikiTitle": "Sarong",
+      "manualPopularity": 2
+    },
+    {
+      "id": "toga",
+      "name": "Toga",
+      "aliases": [],
+      "wikiTitle": "Toga",
+      "manualPopularity": 3
+    },
+    {
+      "id": "burqa",
+      "name": "Burqa",
+      "aliases": [
+        "burka"
+      ],
+      "wikiTitle": "Burqa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hijab",
+      "name": "Hijab",
+      "aliases": [],
+      "wikiTitle": "Hijab",
+      "manualPopularity": 3
+    },
+    {
+      "id": "abaya",
+      "name": "Abaya",
+      "aliases": [],
+      "wikiTitle": "Abaya",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dirndl",
+      "name": "Dirndl",
+      "aliases": [],
+      "wikiTitle": "Dirndl",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lederhosen",
+      "name": "Lederhosen",
+      "aliases": [],
+      "wikiTitle": "Lederhosen",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cheongsam",
+      "name": "Cheongsam",
+      "aliases": [
+        "qipao"
+      ],
+      "wikiTitle": "Cheongsam",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hanbok",
+      "name": "Hanbok",
+      "aliases": [],
+      "wikiTitle": "Hanbok",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dashiki",
+      "name": "Dashiki",
+      "aliases": [],
+      "wikiTitle": "Dashiki",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bikini",
+      "name": "Bikini",
+      "aliases": [],
+      "wikiTitle": "Bikini",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swimsuit",
+      "name": "Swimsuit",
+      "aliases": [
+        "swimming costume",
+        "bathing suit",
+        "cossie"
+      ],
+      "wikiTitle": "Swimsuit",
+      "manualPopularity": 4
+    },
+    {
+      "id": "wetsuit",
+      "name": "Wetsuit",
+      "aliases": [],
+      "wikiTitle": "Wetsuit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "leotard",
+      "name": "Leotard",
+      "aliases": [],
+      "wikiTitle": "Leotard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tutu",
+      "name": "Tutu",
+      "aliases": [],
+      "wikiTitle": "Tutu (clothing)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "corset",
+      "name": "Corset",
+      "aliases": [],
+      "wikiTitle": "Corset",
+      "manualPopularity": 3
+    },
+    {
+      "id": "camisole",
+      "name": "Camisole",
+      "aliases": [
+        "cami"
+      ],
+      "wikiTitle": "Camisole",
+      "manualPopularity": 2
+    },
+    {
+      "id": "negligee",
+      "name": "Negligee",
+      "aliases": [
+        "nightie",
+        "nightgown",
+        "nightdress"
+      ],
+      "wikiTitle": "Nightgown",
+      "manualPopularity": 2
+    },
+    {
+      "id": "onesie",
+      "name": "Onesie",
+      "aliases": [],
+      "wikiTitle": "Onesie (jumpsuit)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cummerbund",
+      "name": "Cummerbund",
+      "aliases": [],
+      "wikiTitle": "Cummerbund",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cravat",
+      "name": "Cravat",
+      "aliases": [],
+      "wikiTitle": "Cravat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "culottes",
+      "name": "Culottes",
+      "aliases": [],
+      "wikiTitle": "Culottes",
+      "manualPopularity": 1
+    },
+    {
+      "id": "capri-pants",
+      "name": "Capri Pants",
+      "aliases": [
+        "capris",
+        "capri"
+      ],
+      "wikiTitle": "Capri Pants",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chinos",
+      "name": "Chinos",
+      "aliases": [],
+      "wikiTitle": "Chinos",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cargo-pants",
+      "name": "Cargo Pants",
+      "aliases": [
+        "cargos",
+        "cargo trousers"
+      ],
+      "wikiTitle": "Cargo Pants",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bell-bottoms",
+      "name": "Bell-bottoms",
+      "aliases": [
+        "bell bottoms",
+        "flares"
+      ],
+      "wikiTitle": "Bell-bottoms",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jodhpurs",
+      "name": "Jodhpurs",
+      "aliases": [],
+      "wikiTitle": "Jodhpurs",
+      "manualPopularity": 1
+    },
+    {
+      "id": "plus-fours",
+      "name": "Plus Fours",
+      "aliases": [
+        "plus-fours",
+        "knickerbockers"
+      ],
+      "wikiTitle": "Plus fours",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "lungi",
+      "name": "Lungi",
+      "aliases": [],
+      "wikiTitle": "Lungi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dhoti",
+      "name": "Dhoti",
+      "aliases": [],
+      "wikiTitle": "Dhoti",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kurta",
+      "name": "Kurta",
+      "aliases": [],
+      "wikiTitle": "Kurta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "salwar-kameez",
+      "name": "Salwar Kameez",
+      "aliases": [
+        "shalwar kameez"
+      ],
+      "wikiTitle": "Salwar Kameez",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thobe",
+      "name": "Thobe",
+      "aliases": [
+        "thawb"
+      ],
+      "wikiTitle": "Thawb",
+      "manualPopularity": 1
+    },
+    {
+      "id": "muumuu",
+      "name": "Muumuu",
+      "aliases": [
+        "mumu"
+      ],
+      "wikiTitle": "Muumuu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mankini",
+      "name": "Mankini",
+      "aliases": [],
+      "wikiTitle": "Mankini",
+      "manualPopularity": 1,
+      "redHerring": true
+    },
+    {
+      "id": "shawl",
+      "name": "Shawl",
+      "aliases": [],
+      "wikiTitle": "Shawl",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pashmina",
+      "name": "Pashmina",
+      "aliases": [],
+      "wikiTitle": "Pashmina",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sports-bra",
+      "name": "Sports Bra",
+      "aliases": [],
+      "wikiTitle": "Sports Bra",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lab-coat",
+      "name": "Lab Coat",
+      "aliases": [
+        "white coat"
+      ],
+      "wikiTitle": "White coat",
+      "manualPopularity": 2
+    }
+  ]
+}

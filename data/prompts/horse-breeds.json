@@ -1,0 +1,432 @@
+{
+  "id": "horse-breeds",
+  "text": "Name a horse breed",
+  "category": "animals",
+  "notes": "Horse and pony breeds.",
+  "answers": [
+    {
+      "id": "arabian",
+      "name": "Arabian",
+      "aliases": [
+        "arab"
+      ],
+      "wikiTitle": "Arabian horse",
+      "manualPopularity": 5
+    },
+    {
+      "id": "thoroughbred",
+      "name": "Thoroughbred",
+      "aliases": [],
+      "wikiTitle": "Thoroughbred",
+      "manualPopularity": 5
+    },
+    {
+      "id": "quarter-horse",
+      "name": "Quarter Horse",
+      "aliases": [
+        "american quarter horse"
+      ],
+      "wikiTitle": "American Quarter Horse",
+      "manualPopularity": 4
+    },
+    {
+      "id": "appaloosa",
+      "name": "Appaloosa",
+      "aliases": [],
+      "wikiTitle": "Appaloosa",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mustang",
+      "name": "Mustang",
+      "aliases": [],
+      "wikiTitle": "Mustang (horse)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "clydesdale",
+      "name": "Clydesdale",
+      "aliases": [],
+      "wikiTitle": "Clydesdale horse",
+      "manualPopularity": 5
+    },
+    {
+      "id": "shire",
+      "name": "Shire",
+      "aliases": [
+        "shire horse"
+      ],
+      "wikiTitle": "Shire horse",
+      "manualPopularity": 3
+    },
+    {
+      "id": "percheron",
+      "name": "Percheron",
+      "aliases": [],
+      "wikiTitle": "Percheron",
+      "manualPopularity": 2
+    },
+    {
+      "id": "belgian-draft",
+      "name": "Belgian Draft",
+      "aliases": [
+        "belgian",
+        "brabant"
+      ],
+      "wikiTitle": "Brabant horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "friesian",
+      "name": "Friesian",
+      "aliases": [
+        "friesian horse"
+      ],
+      "wikiTitle": "Friesian horse",
+      "manualPopularity": 3
+    },
+    {
+      "id": "andalusian",
+      "name": "Andalusian",
+      "aliases": [
+        "pura raza espanola"
+      ],
+      "wikiTitle": "Andalusian horse",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lipizzaner",
+      "name": "Lipizzaner",
+      "aliases": [
+        "lipizzan"
+      ],
+      "wikiTitle": "Lipizzan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "morgan",
+      "name": "Morgan",
+      "aliases": [
+        "morgan horse"
+      ],
+      "wikiTitle": "Morgan horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tennessee-walking-horse",
+      "name": "Tennessee Walking Horse",
+      "aliases": [
+        "tennessee walker"
+      ],
+      "wikiTitle": "Tennessee Walking Horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "american-paint-horse",
+      "name": "American Paint Horse",
+      "aliases": [
+        "paint horse",
+        "paint"
+      ],
+      "wikiTitle": "American Paint Horse",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shetland-pony",
+      "name": "Shetland Pony",
+      "aliases": [
+        "shetland"
+      ],
+      "wikiTitle": "Shetland Pony",
+      "manualPopularity": 4
+    },
+    {
+      "id": "welsh-pony",
+      "name": "Welsh Pony",
+      "aliases": [
+        "welsh cob",
+        "welsh pony and cob"
+      ],
+      "wikiTitle": "Welsh Pony and Cob",
+      "manualPopularity": 2
+    },
+    {
+      "id": "connemara-pony",
+      "name": "Connemara Pony",
+      "aliases": [
+        "connemara"
+      ],
+      "wikiTitle": "Connemara Pony",
+      "manualPopularity": 2
+    },
+    {
+      "id": "icelandic-horse",
+      "name": "Icelandic Horse",
+      "aliases": [
+        "icelandic"
+      ],
+      "wikiTitle": "Icelandic Horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "norwegian-fjord",
+      "name": "Norwegian Fjord",
+      "aliases": [
+        "fjord horse",
+        "fjord"
+      ],
+      "wikiTitle": "Fjord horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "haflinger",
+      "name": "Haflinger",
+      "aliases": [],
+      "wikiTitle": "Haflinger",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hanoverian",
+      "name": "Hanoverian",
+      "aliases": [],
+      "wikiTitle": "Hanoverian horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "trakehner",
+      "name": "Trakehner",
+      "aliases": [],
+      "wikiTitle": "Trakehner",
+      "manualPopularity": 1
+    },
+    {
+      "id": "holsteiner",
+      "name": "Holsteiner",
+      "aliases": [],
+      "wikiTitle": "Holsteiner",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oldenburg",
+      "name": "Oldenburg",
+      "aliases": [],
+      "wikiTitle": "Oldenburg horse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "akhal-teke",
+      "name": "Akhal-Teke",
+      "aliases": [
+        "akhal teke"
+      ],
+      "wikiTitle": "Akhal-Teke",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lusitano",
+      "name": "Lusitano",
+      "aliases": [],
+      "wikiTitle": "Lusitano",
+      "manualPopularity": 2
+    },
+    {
+      "id": "paso-fino",
+      "name": "Paso Fino",
+      "aliases": [],
+      "wikiTitle": "Paso Fino",
+      "manualPopularity": 2
+    },
+    {
+      "id": "standardbred",
+      "name": "Standardbred",
+      "aliases": [],
+      "wikiTitle": "Standardbred",
+      "manualPopularity": 2
+    },
+    {
+      "id": "missouri-fox-trotter",
+      "name": "Missouri Fox Trotter",
+      "aliases": [],
+      "wikiTitle": "Missouri Fox Trotter",
+      "manualPopularity": 1
+    },
+    {
+      "id": "falabella",
+      "name": "Falabella",
+      "aliases": [],
+      "wikiTitle": "Falabella",
+      "manualPopularity": 2
+    },
+    {
+      "id": "exmoor-pony",
+      "name": "Exmoor Pony",
+      "aliases": [
+        "exmoor"
+      ],
+      "wikiTitle": "Exmoor Pony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dartmoor-pony",
+      "name": "Dartmoor Pony",
+      "aliases": [
+        "dartmoor"
+      ],
+      "wikiTitle": "Dartmoor Pony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "new-forest-pony",
+      "name": "New Forest Pony",
+      "aliases": [],
+      "wikiTitle": "New Forest Pony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "highland-pony",
+      "name": "Highland Pony",
+      "aliases": [],
+      "wikiTitle": "Highland Pony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fell-pony",
+      "name": "Fell Pony",
+      "aliases": [],
+      "wikiTitle": "Fell Pony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dales-pony",
+      "name": "Dales Pony",
+      "aliases": [],
+      "wikiTitle": "Dales Pony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "suffolk-punch",
+      "name": "Suffolk Punch",
+      "aliases": [
+        "suffolk horse"
+      ],
+      "wikiTitle": "Suffolk Punch",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gypsy-vanner",
+      "name": "Gypsy Vanner",
+      "aliases": [
+        "gypsy cob",
+        "irish cob",
+        "gypsy horse"
+      ],
+      "wikiTitle": "Gypsy horse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "irish-draught",
+      "name": "Irish Draught",
+      "aliases": [
+        "irish draft"
+      ],
+      "wikiTitle": "Irish Draught",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cleveland-bay",
+      "name": "Cleveland Bay",
+      "aliases": [],
+      "wikiTitle": "Cleveland Bay",
+      "manualPopularity": 1
+    },
+    {
+      "id": "knabstrupper",
+      "name": "Knabstrupper",
+      "aliases": [],
+      "wikiTitle": "Knabstrupper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "marwari",
+      "name": "Marwari",
+      "aliases": [],
+      "wikiTitle": "Marwari horse",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "mongolian-horse",
+      "name": "Mongolian Horse",
+      "aliases": [],
+      "wikiTitle": "Mongolian Horse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "camargue",
+      "name": "Camargue",
+      "aliases": [],
+      "wikiTitle": "Camargue horse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hackney",
+      "name": "Hackney",
+      "aliases": [],
+      "wikiTitle": "Hackney horse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "american-saddlebred",
+      "name": "American Saddlebred",
+      "aliases": [
+        "saddlebred"
+      ],
+      "wikiTitle": "American Saddlebred",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kladruber",
+      "name": "Kladruber",
+      "aliases": [],
+      "wikiTitle": "Kladruber",
+      "manualPopularity": 1
+    },
+    {
+      "id": "noriker",
+      "name": "Noriker",
+      "aliases": [],
+      "wikiTitle": "Noriker horse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "selle-francais",
+      "name": "Selle Français",
+      "aliases": [
+        "selle francais"
+      ],
+      "wikiTitle": "Selle Français",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dutch-warmblood",
+      "name": "Dutch Warmblood",
+      "aliases": [],
+      "wikiTitle": "Dutch Warmblood",
+      "manualPopularity": 1
+    },
+    {
+      "id": "criollo",
+      "name": "Criollo",
+      "aliases": [],
+      "wikiTitle": "Criollo horse",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caspian",
+      "name": "Caspian",
+      "aliases": [],
+      "wikiTitle": "Caspian horse",
+      "manualPopularity": 1
+    }
+  ]
+}

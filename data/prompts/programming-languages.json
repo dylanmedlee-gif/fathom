@@ -1,0 +1,494 @@
+{
+  "id": "programming-languages",
+  "text": "Name a programming language",
+  "category": "technology",
+  "answers": [
+    {
+      "id": "python",
+      "name": "Python",
+      "aliases": [],
+      "wikiTitle": "Python (programming language)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "aliases": [
+        "js",
+        "ecmascript"
+      ],
+      "wikiTitle": "JavaScript",
+      "manualPopularity": 5
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "aliases": [],
+      "wikiTitle": "Java (programming language)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "aliases": [],
+      "wikiTitle": "C (programming language)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "c-plus-plus",
+      "name": "C++",
+      "aliases": [
+        "cpp",
+        "c plus plus"
+      ],
+      "wikiTitle": "C++",
+      "manualPopularity": 4
+    },
+    {
+      "id": "c-sharp",
+      "name": "C#",
+      "aliases": [
+        "c sharp",
+        "csharp"
+      ],
+      "wikiTitle": "C Sharp (programming language)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "aliases": [],
+      "wikiTitle": "Ruby (programming language)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "aliases": [],
+      "wikiTitle": "PHP",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "aliases": [],
+      "wikiTitle": "Swift (programming language)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "aliases": [],
+      "wikiTitle": "Kotlin (programming language)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "aliases": [
+        "golang"
+      ],
+      "wikiTitle": "Go (programming language)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "aliases": [],
+      "wikiTitle": "Rust (programming language)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "aliases": [
+        "ts"
+      ],
+      "wikiTitle": "TypeScript",
+      "manualPopularity": 3
+    },
+    {
+      "id": "perl",
+      "name": "Perl",
+      "aliases": [],
+      "wikiTitle": "Perl (programming language)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "aliases": [],
+      "wikiTitle": "R (programming language)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "matlab",
+      "name": "MATLAB",
+      "aliases": [],
+      "wikiTitle": "MATLAB",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "aliases": [],
+      "wikiTitle": "Scala (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "aliases": [],
+      "wikiTitle": "Haskell (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lisp",
+      "name": "Lisp",
+      "aliases": [],
+      "wikiTitle": "Lisp (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "common-lisp",
+      "name": "Common Lisp",
+      "aliases": [],
+      "wikiTitle": "Common Lisp",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scheme",
+      "name": "Scheme",
+      "aliases": [],
+      "wikiTitle": "Scheme (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "clojure",
+      "name": "Clojure",
+      "aliases": [],
+      "wikiTitle": "Clojure",
+      "manualPopularity": 1
+    },
+    {
+      "id": "erlang",
+      "name": "Erlang",
+      "aliases": [],
+      "wikiTitle": "Erlang (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "aliases": [],
+      "wikiTitle": "Elixir (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "f-sharp",
+      "name": "F#",
+      "aliases": [
+        "f sharp",
+        "fsharp"
+      ],
+      "wikiTitle": "F Sharp (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ocaml",
+      "name": "OCaml",
+      "aliases": [],
+      "wikiTitle": "OCaml",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fortran",
+      "name": "Fortran",
+      "aliases": [],
+      "wikiTitle": "Fortran",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cobol",
+      "name": "COBOL",
+      "aliases": [],
+      "wikiTitle": "COBOL",
+      "manualPopularity": 2
+    },
+    {
+      "id": "basic",
+      "name": "BASIC",
+      "aliases": [],
+      "wikiTitle": "BASIC",
+      "manualPopularity": 2
+    },
+    {
+      "id": "visual-basic",
+      "name": "Visual Basic",
+      "aliases": [
+        "vb",
+        "vba",
+        "vb net"
+      ],
+      "wikiTitle": "Visual Basic (.NET)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pascal",
+      "name": "Pascal",
+      "aliases": [],
+      "wikiTitle": "Pascal (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "delphi",
+      "name": "Delphi",
+      "aliases": [
+        "object pascal"
+      ],
+      "wikiTitle": "Delphi (software)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ada",
+      "name": "Ada",
+      "aliases": [],
+      "wikiTitle": "Ada (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "aliases": [
+        "assembly language",
+        "asm"
+      ],
+      "wikiTitle": "Assembly language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lua",
+      "name": "Lua",
+      "aliases": [],
+      "wikiTitle": "Lua (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "aliases": [],
+      "wikiTitle": "Dart (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "aliases": [],
+      "wikiTitle": "Julia (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "objective-c",
+      "name": "Objective-C",
+      "aliases": [
+        "objective c",
+        "objc"
+      ],
+      "wikiTitle": "Objective-C",
+      "manualPopularity": 2
+    },
+    {
+      "id": "groovy",
+      "name": "Groovy",
+      "aliases": [
+        "apache groovy"
+      ],
+      "wikiTitle": "Apache Groovy",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "aliases": [
+        "shell",
+        "shell script"
+      ],
+      "wikiTitle": "Bash (Unix shell)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "aliases": [],
+      "wikiTitle": "PowerShell",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "aliases": [],
+      "wikiTitle": "SQL",
+      "manualPopularity": 3
+    },
+    {
+      "id": "prolog",
+      "name": "Prolog",
+      "aliases": [],
+      "wikiTitle": "Prolog",
+      "manualPopularity": 1
+    },
+    {
+      "id": "smalltalk",
+      "name": "Smalltalk",
+      "aliases": [],
+      "wikiTitle": "Smalltalk",
+      "manualPopularity": 1
+    },
+    {
+      "id": "simula",
+      "name": "Simula",
+      "aliases": [],
+      "wikiTitle": "Simula",
+      "manualPopularity": 1
+    },
+    {
+      "id": "algol",
+      "name": "ALGOL",
+      "aliases": [
+        "algol 60",
+        "algol 68"
+      ],
+      "wikiTitle": "ALGOL",
+      "manualPopularity": 1
+    },
+    {
+      "id": "apl",
+      "name": "APL",
+      "aliases": [],
+      "wikiTitle": "APL (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "forth",
+      "name": "Forth",
+      "aliases": [],
+      "wikiTitle": "Forth (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "logo",
+      "name": "Logo",
+      "aliases": [],
+      "wikiTitle": "Logo (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scratch",
+      "name": "Scratch",
+      "aliases": [],
+      "wikiTitle": "Scratch (programming language)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "racket",
+      "name": "Racket",
+      "aliases": [],
+      "wikiTitle": "Racket (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "aliases": [],
+      "wikiTitle": "Elm (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "aliases": [],
+      "wikiTitle": "Crystal (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nim",
+      "name": "Nim",
+      "aliases": [],
+      "wikiTitle": "Nim (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "aliases": [],
+      "wikiTitle": "Zig (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "aliases": [],
+      "wikiTitle": "D (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "solidity",
+      "name": "Solidity",
+      "aliases": [],
+      "wikiTitle": "Solidity",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vhdl",
+      "name": "VHDL",
+      "aliases": [],
+      "wikiTitle": "VHDL",
+      "manualPopularity": 1
+    },
+    {
+      "id": "verilog",
+      "name": "Verilog",
+      "aliases": [],
+      "wikiTitle": "Verilog",
+      "manualPopularity": 1
+    },
+    {
+      "id": "malbolge",
+      "name": "Malbolge",
+      "aliases": [],
+      "wikiTitle": "Malbolge",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "abap",
+      "name": "ABAP",
+      "aliases": [],
+      "wikiTitle": "ABAP",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hack",
+      "name": "Hack",
+      "aliases": [],
+      "wikiTitle": "Hack (programming language)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "haxe",
+      "name": "Haxe",
+      "aliases": [],
+      "wikiTitle": "Haxe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "elisp",
+      "name": "Elisp",
+      "aliases": [
+        "emacs lisp"
+      ],
+      "wikiTitle": "Emacs Lisp",
+      "manualPopularity": 1
+    }
+  ]
+}

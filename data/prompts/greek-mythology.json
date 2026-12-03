@@ -1,0 +1,773 @@
+{
+  "id": "greek-mythology",
+  "text": "Name a figure from Greek mythology",
+  "category": "mythology",
+  "notes": "Gods, titans, heroes, monsters and mortals from Greek myth (Latin names like Hercules accepted).",
+  "answers": [
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "aliases": [],
+      "wikiTitle": "Zeus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hera",
+      "name": "Hera",
+      "aliases": [],
+      "wikiTitle": "Hera",
+      "manualPopularity": 4
+    },
+    {
+      "id": "poseidon",
+      "name": "Poseidon",
+      "aliases": [],
+      "wikiTitle": "Poseidon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "aliases": [],
+      "wikiTitle": "Hades",
+      "manualPopularity": 5
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "aliases": [
+        "athene"
+      ],
+      "wikiTitle": "Athena",
+      "manualPopularity": 5
+    },
+    {
+      "id": "apollo",
+      "name": "Apollo",
+      "aliases": [],
+      "wikiTitle": "Apollo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "artemis",
+      "name": "Artemis",
+      "aliases": [],
+      "wikiTitle": "Artemis",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ares",
+      "name": "Ares",
+      "aliases": [],
+      "wikiTitle": "Ares",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aphrodite",
+      "name": "Aphrodite",
+      "aliases": [],
+      "wikiTitle": "Aphrodite",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hephaestus",
+      "name": "Hephaestus",
+      "aliases": [
+        "hephaistos"
+      ],
+      "wikiTitle": "Hephaestus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "aliases": [],
+      "wikiTitle": "Hermes",
+      "manualPopularity": 4
+    },
+    {
+      "id": "demeter",
+      "name": "Demeter",
+      "aliases": [],
+      "wikiTitle": "Demeter",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dionysus",
+      "name": "Dionysus",
+      "aliases": [
+        "dionysos"
+      ],
+      "wikiTitle": "Dionysus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hestia",
+      "name": "Hestia",
+      "aliases": [],
+      "wikiTitle": "Hestia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "persephone",
+      "name": "Persephone",
+      "aliases": [],
+      "wikiTitle": "Persephone",
+      "manualPopularity": 4
+    },
+    {
+      "id": "eros",
+      "name": "Eros",
+      "aliases": [],
+      "wikiTitle": "Eros",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "aliases": [],
+      "wikiTitle": "Nike (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "aliases": [],
+      "wikiTitle": "Pan (god)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gaia",
+      "name": "Gaia",
+      "aliases": [
+        "gaea"
+      ],
+      "wikiTitle": "Gaia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "aliases": [
+        "ouranos"
+      ],
+      "wikiTitle": "Uranus (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cronus",
+      "name": "Cronus",
+      "aliases": [
+        "kronos",
+        "cronos"
+      ],
+      "wikiTitle": "Cronus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhea",
+      "name": "Rhea",
+      "aliases": [],
+      "wikiTitle": "Rhea (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "aliases": [],
+      "wikiTitle": "Atlas (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "aliases": [],
+      "wikiTitle": "Prometheus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "epimetheus",
+      "name": "Epimetheus",
+      "aliases": [],
+      "wikiTitle": "Epimetheus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hyperion",
+      "name": "Hyperion",
+      "aliases": [],
+      "wikiTitle": "Hyperion (Titan)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oceanus",
+      "name": "Oceanus",
+      "aliases": [],
+      "wikiTitle": "Oceanus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tethys",
+      "name": "Tethys",
+      "aliases": [],
+      "wikiTitle": "Tethys (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "themis",
+      "name": "Themis",
+      "aliases": [],
+      "wikiTitle": "Themis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mnemosyne",
+      "name": "Mnemosyne",
+      "aliases": [],
+      "wikiTitle": "Mnemosyne",
+      "manualPopularity": 1
+    },
+    {
+      "id": "helios",
+      "name": "Helios",
+      "aliases": [],
+      "wikiTitle": "Helios",
+      "manualPopularity": 2
+    },
+    {
+      "id": "selene",
+      "name": "Selene",
+      "aliases": [],
+      "wikiTitle": "Selene",
+      "manualPopularity": 2
+    },
+    {
+      "id": "eos",
+      "name": "Eos",
+      "aliases": [],
+      "wikiTitle": "Eos",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nemesis",
+      "name": "Nemesis",
+      "aliases": [],
+      "wikiTitle": "Nemesis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hecate",
+      "name": "Hecate",
+      "aliases": [
+        "hekate"
+      ],
+      "wikiTitle": "Hecate",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hypnos",
+      "name": "Hypnos",
+      "aliases": [],
+      "wikiTitle": "Hypnos",
+      "manualPopularity": 2
+    },
+    {
+      "id": "thanatos",
+      "name": "Thanatos",
+      "aliases": [],
+      "wikiTitle": "Thanatos",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx",
+      "aliases": [],
+      "wikiTitle": "Nyx",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "aliases": [],
+      "wikiTitle": "Chaos (cosmogony)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tyche",
+      "name": "Tyche",
+      "aliases": [],
+      "wikiTitle": "Tyche",
+      "manualPopularity": 1
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "aliases": [],
+      "wikiTitle": "Iris (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hebe",
+      "name": "Hebe",
+      "aliases": [],
+      "wikiTitle": "Hebe (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "asclepius",
+      "name": "Asclepius",
+      "aliases": [
+        "asklepios"
+      ],
+      "wikiTitle": "Asclepius",
+      "manualPopularity": 2
+    },
+    {
+      "id": "heracles",
+      "name": "Heracles",
+      "aliases": [
+        "hercules",
+        "herakles"
+      ],
+      "wikiTitle": "Heracles",
+      "manualPopularity": 5
+    },
+    {
+      "id": "perseus",
+      "name": "Perseus",
+      "aliases": [],
+      "wikiTitle": "Perseus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "theseus",
+      "name": "Theseus",
+      "aliases": [],
+      "wikiTitle": "Theseus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "achilles",
+      "name": "Achilles",
+      "aliases": [],
+      "wikiTitle": "Achilles",
+      "manualPopularity": 5
+    },
+    {
+      "id": "odysseus",
+      "name": "Odysseus",
+      "aliases": [
+        "ulysses"
+      ],
+      "wikiTitle": "Odysseus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jason",
+      "name": "Jason",
+      "aliases": [],
+      "wikiTitle": "Jason",
+      "manualPopularity": 4
+    },
+    {
+      "id": "orpheus",
+      "name": "Orpheus",
+      "aliases": [],
+      "wikiTitle": "Orpheus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "eurydice",
+      "name": "Eurydice",
+      "aliases": [],
+      "wikiTitle": "Eurydice",
+      "manualPopularity": 2
+    },
+    {
+      "id": "medusa",
+      "name": "Medusa",
+      "aliases": [],
+      "wikiTitle": "Medusa",
+      "manualPopularity": 5
+    },
+    {
+      "id": "medea",
+      "name": "Medea",
+      "aliases": [],
+      "wikiTitle": "Medea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "aliases": [],
+      "wikiTitle": "Pandora",
+      "manualPopularity": 4
+    },
+    {
+      "id": "helen-of-troy",
+      "name": "Helen of Troy",
+      "aliases": [
+        "helen"
+      ],
+      "wikiTitle": "Helen of Troy",
+      "manualPopularity": 4
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "aliases": [],
+      "wikiTitle": "Paris (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hector",
+      "name": "Hector",
+      "aliases": [],
+      "wikiTitle": "Hector",
+      "manualPopularity": 3
+    },
+    {
+      "id": "agamemnon",
+      "name": "Agamemnon",
+      "aliases": [],
+      "wikiTitle": "Agamemnon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "menelaus",
+      "name": "Menelaus",
+      "aliases": [],
+      "wikiTitle": "Menelaus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ajax",
+      "name": "Ajax",
+      "aliases": [
+        "ajax the great"
+      ],
+      "wikiTitle": "Ajax the Great",
+      "manualPopularity": 2
+    },
+    {
+      "id": "patroclus",
+      "name": "Patroclus",
+      "aliases": [],
+      "wikiTitle": "Patroclus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "priam",
+      "name": "Priam",
+      "aliases": [],
+      "wikiTitle": "Priam",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cassandra",
+      "name": "Cassandra",
+      "aliases": [],
+      "wikiTitle": "Cassandra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "penelope",
+      "name": "Penelope",
+      "aliases": [],
+      "wikiTitle": "Penelope",
+      "manualPopularity": 2
+    },
+    {
+      "id": "telemachus",
+      "name": "Telemachus",
+      "aliases": [],
+      "wikiTitle": "Telemachus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oedipus",
+      "name": "Oedipus",
+      "aliases": [],
+      "wikiTitle": "Oedipus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "antigone",
+      "name": "Antigone",
+      "aliases": [],
+      "wikiTitle": "Antigone",
+      "manualPopularity": 3
+    },
+    {
+      "id": "narcissus",
+      "name": "Narcissus",
+      "aliases": [],
+      "wikiTitle": "Narcissus (mythology)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "aliases": [],
+      "wikiTitle": "Echo (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "icarus",
+      "name": "Icarus",
+      "aliases": [],
+      "wikiTitle": "Icarus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "daedalus",
+      "name": "Daedalus",
+      "aliases": [],
+      "wikiTitle": "Daedalus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "minos",
+      "name": "Minos",
+      "aliases": [],
+      "wikiTitle": "Minos",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ariadne",
+      "name": "Ariadne",
+      "aliases": [],
+      "wikiTitle": "Ariadne",
+      "manualPopularity": 2
+    },
+    {
+      "id": "midas",
+      "name": "Midas",
+      "aliases": [
+        "king midas"
+      ],
+      "wikiTitle": "Midas",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sisyphus",
+      "name": "Sisyphus",
+      "aliases": [],
+      "wikiTitle": "Sisyphus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tantalus",
+      "name": "Tantalus",
+      "aliases": [],
+      "wikiTitle": "Tantalus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bellerophon",
+      "name": "Bellerophon",
+      "aliases": [],
+      "wikiTitle": "Bellerophon",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "atalanta",
+      "name": "Atalanta",
+      "aliases": [],
+      "wikiTitle": "Atalanta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "calypso",
+      "name": "Calypso",
+      "aliases": [],
+      "wikiTitle": "Calypso (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "circe",
+      "name": "Circe",
+      "aliases": [],
+      "wikiTitle": "Circe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "charon",
+      "name": "Charon",
+      "aliases": [],
+      "wikiTitle": "Charon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cerberus",
+      "name": "Cerberus",
+      "aliases": [],
+      "wikiTitle": "Cerberus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "minotaur",
+      "name": "Minotaur",
+      "aliases": [],
+      "wikiTitle": "Minotaur",
+      "manualPopularity": 5
+    },
+    {
+      "id": "polyphemus",
+      "name": "Polyphemus",
+      "aliases": [
+        "cyclops"
+      ],
+      "wikiTitle": "Polyphemus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "aliases": [
+        "lernaean hydra"
+      ],
+      "wikiTitle": "Lernaean Hydra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus",
+      "aliases": [],
+      "wikiTitle": "Pegasus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chimera",
+      "name": "Chimera",
+      "aliases": [],
+      "wikiTitle": "Chimera (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "typhon",
+      "name": "Typhon",
+      "aliases": [],
+      "wikiTitle": "Typhon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scylla",
+      "name": "Scylla",
+      "aliases": [],
+      "wikiTitle": "Scylla",
+      "manualPopularity": 2
+    },
+    {
+      "id": "charybdis",
+      "name": "Charybdis",
+      "aliases": [],
+      "wikiTitle": "Charybdis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "adonis",
+      "name": "Adonis",
+      "aliases": [],
+      "wikiTitle": "Adonis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "psyche",
+      "name": "Psyche",
+      "aliases": [],
+      "wikiTitle": "Psyche (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "arachne",
+      "name": "Arachne",
+      "aliases": [],
+      "wikiTitle": "Arachne",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cadmus",
+      "name": "Cadmus",
+      "aliases": [],
+      "wikiTitle": "Cadmus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "aliases": [],
+      "wikiTitle": "Europa (consort of Zeus)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "io",
+      "name": "Io",
+      "aliases": [],
+      "wikiTitle": "Io (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leda",
+      "name": "Leda",
+      "aliases": [],
+      "wikiTitle": "Leda (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "danae",
+      "name": "Danaë",
+      "aliases": [
+        "danae"
+      ],
+      "wikiTitle": "Danaë",
+      "manualPopularity": 1
+    },
+    {
+      "id": "phaethon",
+      "name": "Phaethon",
+      "aliases": [],
+      "wikiTitle": "Phaethon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pygmalion",
+      "name": "Pygmalion",
+      "aliases": [],
+      "wikiTitle": "Pygmalion (mythology)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "galatea",
+      "name": "Galatea",
+      "aliases": [],
+      "wikiTitle": "Galatea (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tiresias",
+      "name": "Tiresias",
+      "aliases": [
+        "teiresias"
+      ],
+      "wikiTitle": "Tiresias",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ganymede",
+      "name": "Ganymede",
+      "aliases": [],
+      "wikiTitle": "Ganymede (mythology)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hermaphroditus",
+      "name": "Hermaphroditus",
+      "aliases": [],
+      "wikiTitle": "Hermaphroditus",
+      "manualPopularity": 1
+    }
+  ]
+}

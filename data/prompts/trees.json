@@ -1,0 +1,805 @@
+{
+  "id": "trees",
+  "text": "Name a tree",
+  "category": "plants",
+  "answers": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "aliases": [
+        "oak tree"
+      ],
+      "wikiTitle": "Oak",
+      "manualPopularity": 5
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "aliases": [
+        "maple tree"
+      ],
+      "wikiTitle": "Maple",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "aliases": [
+        "pine tree"
+      ],
+      "wikiTitle": "Pine",
+      "manualPopularity": 5
+    },
+    {
+      "id": "birch",
+      "name": "Birch",
+      "aliases": [
+        "birch tree"
+      ],
+      "wikiTitle": "Birch",
+      "manualPopularity": 4
+    },
+    {
+      "id": "willow",
+      "name": "Willow",
+      "aliases": [
+        "willow tree"
+      ],
+      "wikiTitle": "Willow",
+      "manualPopularity": 4
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "aliases": [
+        "elm tree"
+      ],
+      "wikiTitle": "Elm",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "aliases": [
+        "ash tree"
+      ],
+      "wikiTitle": "Fraxinus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "beech",
+      "name": "Beech",
+      "aliases": [
+        "beech tree"
+      ],
+      "wikiTitle": "Beech",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar",
+      "aliases": [
+        "cedar tree"
+      ],
+      "wikiTitle": "Cedrus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "spruce",
+      "name": "Spruce",
+      "aliases": [
+        "spruce tree"
+      ],
+      "wikiTitle": "Spruce",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fir",
+      "name": "Fir",
+      "aliases": [
+        "fir tree"
+      ],
+      "wikiTitle": "Fir",
+      "manualPopularity": 3
+    },
+    {
+      "id": "redwood",
+      "name": "Redwood",
+      "aliases": [
+        "coast redwood",
+        "redwood tree",
+        "coast redwood tree"
+      ],
+      "wikiTitle": "Sequoia sempervirens",
+      "manualPopularity": 4
+    },
+    {
+      "id": "giant-sequoia",
+      "name": "Giant Sequoia",
+      "aliases": [
+        "sequoia",
+        "giant sequoia tree",
+        "sequoia tree"
+      ],
+      "wikiTitle": "Giant Sequoia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cypress",
+      "name": "Cypress",
+      "aliases": [
+        "cypress tree"
+      ],
+      "wikiTitle": "Cupressaceae",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yew",
+      "name": "Yew",
+      "aliases": [
+        "yew tree"
+      ],
+      "wikiTitle": "Taxus baccata",
+      "manualPopularity": 3
+    },
+    {
+      "id": "holly",
+      "name": "Holly",
+      "aliases": [
+        "holly tree"
+      ],
+      "wikiTitle": "Ilex aquifolium",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sweet-chestnut",
+      "name": "Sweet Chestnut",
+      "aliases": [
+        "chestnut",
+        "sweet chestnut tree",
+        "chestnut tree"
+      ],
+      "wikiTitle": "Castanea sativa",
+      "manualPopularity": 3
+    },
+    {
+      "id": "horse-chestnut",
+      "name": "Horse Chestnut",
+      "aliases": [
+        "conker tree",
+        "conker",
+        "horse chestnut tree"
+      ],
+      "wikiTitle": "Aesculus hippocastanum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "aliases": [
+        "walnut tree"
+      ],
+      "wikiTitle": "Juglans",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel",
+      "aliases": [
+        "hazel tree"
+      ],
+      "wikiTitle": "Hazel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alder",
+      "name": "Alder",
+      "aliases": [
+        "alder tree"
+      ],
+      "wikiTitle": "Alder",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aspen",
+      "name": "Aspen",
+      "aliases": [
+        "aspen tree"
+      ],
+      "wikiTitle": "Aspen",
+      "manualPopularity": 2
+    },
+    {
+      "id": "poplar",
+      "name": "Poplar",
+      "aliases": [
+        "poplar tree"
+      ],
+      "wikiTitle": "Populus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sycamore",
+      "name": "Sycamore",
+      "aliases": [
+        "sycamore tree"
+      ],
+      "wikiTitle": "Acer pseudoplatanus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "london-plane",
+      "name": "London Plane",
+      "aliases": [
+        "plane",
+        "plane tree",
+        "london plane tree"
+      ],
+      "wikiTitle": "Platanus × hispanica",
+      "manualPopularity": 2
+    },
+    {
+      "id": "linden",
+      "name": "Linden",
+      "aliases": [
+        "lime tree",
+        "basswood",
+        "linden tree",
+        "basswood tree"
+      ],
+      "wikiTitle": "Tilia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hawthorn",
+      "name": "Hawthorn",
+      "aliases": [
+        "may tree",
+        "hawthorn tree"
+      ],
+      "wikiTitle": "Crataegus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rowan",
+      "name": "Rowan",
+      "aliases": [
+        "mountain ash",
+        "rowan tree",
+        "mountain ash tree"
+      ],
+      "wikiTitle": "Sorbus aucuparia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "larch",
+      "name": "Larch",
+      "aliases": [
+        "larch tree"
+      ],
+      "wikiTitle": "Larch",
+      "manualPopularity": 2
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "aliases": [
+        "juniper tree"
+      ],
+      "wikiTitle": "Juniperus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hemlock",
+      "name": "Hemlock",
+      "aliases": [
+        "hemlock tree"
+      ],
+      "wikiTitle": "Tsuga",
+      "manualPopularity": 1
+    },
+    {
+      "id": "magnolia",
+      "name": "Magnolia",
+      "aliases": [
+        "magnolia tree"
+      ],
+      "wikiTitle": "Magnolia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dogwood",
+      "name": "Dogwood",
+      "aliases": [
+        "dogwood tree"
+      ],
+      "wikiTitle": "Cornus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "aliases": [
+        "cherry blossom",
+        "cherry tree",
+        "cherry blossom tree"
+      ],
+      "wikiTitle": "Prunus avium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "aliases": [
+        "apple tree"
+      ],
+      "wikiTitle": "Apple",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pear",
+      "name": "Pear",
+      "aliases": [
+        "pear tree"
+      ],
+      "wikiTitle": "Pear",
+      "manualPopularity": 3
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "aliases": [
+        "plum tree"
+      ],
+      "wikiTitle": "Plum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "aliases": [
+        "olive tree"
+      ],
+      "wikiTitle": "Olive",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fig",
+      "name": "Fig",
+      "aliases": [
+        "fig tree"
+      ],
+      "wikiTitle": "Common fig",
+      "manualPopularity": 3
+    },
+    {
+      "id": "palm",
+      "name": "Palm",
+      "aliases": [
+        "palm tree"
+      ],
+      "wikiTitle": "Arecaceae",
+      "manualPopularity": 5
+    },
+    {
+      "id": "coconut-palm",
+      "name": "Coconut Palm",
+      "aliases": [
+        "coconut",
+        "coconut palm tree",
+        "coconut tree"
+      ],
+      "wikiTitle": "Coconut",
+      "manualPopularity": 3
+    },
+    {
+      "id": "date-palm",
+      "name": "Date Palm",
+      "aliases": [
+        "date palm tree"
+      ],
+      "wikiTitle": "Date palm",
+      "manualPopularity": 2
+    },
+    {
+      "id": "banyan",
+      "name": "Banyan",
+      "aliases": [
+        "banyan tree"
+      ],
+      "wikiTitle": "Banyan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "baobab",
+      "name": "Baobab",
+      "aliases": [
+        "baobab tree"
+      ],
+      "wikiTitle": "Adansonia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "eucalyptus",
+      "name": "Eucalyptus",
+      "aliases": [
+        "gum tree",
+        "eucalyptus tree"
+      ],
+      "wikiTitle": "Eucalyptus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "acacia",
+      "name": "Acacia",
+      "aliases": [
+        "acacia tree"
+      ],
+      "wikiTitle": "Acacia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jacaranda",
+      "name": "Jacaranda",
+      "aliases": [
+        "jacaranda tree"
+      ],
+      "wikiTitle": "Jacaranda",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mahogany",
+      "name": "Mahogany",
+      "aliases": [
+        "mahogany tree"
+      ],
+      "wikiTitle": "Mahogany",
+      "manualPopularity": 2
+    },
+    {
+      "id": "teak",
+      "name": "Teak",
+      "aliases": [
+        "teak tree"
+      ],
+      "wikiTitle": "Teak",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "aliases": [
+        "ebony tree"
+      ],
+      "wikiTitle": "Ebony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "balsa",
+      "name": "Balsa",
+      "aliases": [
+        "balsa tree"
+      ],
+      "wikiTitle": "Ochroma",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rubber-tree",
+      "name": "Rubber Tree",
+      "aliases": [
+        "rubber",
+        "para rubber tree"
+      ],
+      "wikiTitle": "Hevea brasiliensis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cork-oak",
+      "name": "Cork Oak",
+      "aliases": [
+        "cork oak tree"
+      ],
+      "wikiTitle": "Quercus suber",
+      "manualPopularity": 1
+    },
+    {
+      "id": "monkey-puzzle",
+      "name": "Monkey Puzzle",
+      "aliases": [
+        "monkey puzzle tree"
+      ],
+      "wikiTitle": "Araucaria araucana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ginkgo",
+      "name": "Ginkgo",
+      "aliases": [
+        "ginkgo biloba",
+        "maidenhair tree",
+        "ginkgo tree",
+        "ginkgo biloba tree"
+      ],
+      "wikiTitle": "Ginkgo biloba",
+      "manualPopularity": 2
+    },
+    {
+      "id": "joshua-tree",
+      "name": "Joshua Tree",
+      "aliases": [],
+      "wikiTitle": "Yucca brevifolia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dragon-s-blood-tree",
+      "name": "Dragon's Blood Tree",
+      "aliases": [
+        "dragon blood tree",
+        "dragons blood tree"
+      ],
+      "wikiTitle": "Dracaena cinnabari",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "bristlecone-pine",
+      "name": "Bristlecone Pine",
+      "aliases": [
+        "bristlecone",
+        "bristlecone pine tree",
+        "bristlecone tree"
+      ],
+      "wikiTitle": "Pinus longaeva",
+      "manualPopularity": 1
+    },
+    {
+      "id": "douglas-fir",
+      "name": "Douglas Fir",
+      "aliases": [
+        "douglas fir tree"
+      ],
+      "wikiTitle": "Douglas fir",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hickory",
+      "name": "Hickory",
+      "aliases": [
+        "hickory tree"
+      ],
+      "wikiTitle": "Hickory",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pecan",
+      "name": "Pecan",
+      "aliases": [
+        "pecan tree"
+      ],
+      "wikiTitle": "Pecan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "almond",
+      "name": "Almond",
+      "aliases": [
+        "almond tree"
+      ],
+      "wikiTitle": "Almond",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sandalwood",
+      "name": "Sandalwood",
+      "aliases": [
+        "sandalwood tree"
+      ],
+      "wikiTitle": "Sandalwood",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rosewood",
+      "name": "Rosewood",
+      "aliases": [
+        "rosewood tree"
+      ],
+      "wikiTitle": "Rosewood",
+      "manualPopularity": 1
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "aliases": [
+        "boxwood",
+        "box tree",
+        "boxwood tree"
+      ],
+      "wikiTitle": "Buxus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mulberry",
+      "name": "Mulberry",
+      "aliases": [
+        "mulberry tree"
+      ],
+      "wikiTitle": "Morus (plant)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tulip-tree",
+      "name": "Tulip Tree",
+      "aliases": [
+        "tulip poplar",
+        "tulip poplar tree"
+      ],
+      "wikiTitle": "Liriodendron tulipifera",
+      "manualPopularity": 1
+    },
+    {
+      "id": "catalpa",
+      "name": "Catalpa",
+      "aliases": [
+        "catalpa tree"
+      ],
+      "wikiTitle": "Catalpa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "black-locust",
+      "name": "Black Locust",
+      "aliases": [
+        "locust",
+        "black locust tree",
+        "locust tree"
+      ],
+      "wikiTitle": "Robinia pseudoacacia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cottonwood",
+      "name": "Cottonwood",
+      "aliases": [
+        "cottonwood tree"
+      ],
+      "wikiTitle": "Cottonwood",
+      "manualPopularity": 1
+    },
+    {
+      "id": "buckeye",
+      "name": "Buckeye",
+      "aliases": [
+        "ohio buckeye",
+        "buckeye tree",
+        "ohio buckeye tree"
+      ],
+      "wikiTitle": "Aesculus glabra",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sassafras",
+      "name": "Sassafras",
+      "aliases": [
+        "sassafras tree"
+      ],
+      "wikiTitle": "Sassafras",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sweetgum",
+      "name": "Sweetgum",
+      "aliases": [
+        "sweet gum",
+        "liquidambar",
+        "sweetgum tree",
+        "sweet gum tree",
+        "liquidambar tree"
+      ],
+      "wikiTitle": "Liquidambar styraciflua",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kauri",
+      "name": "Kauri",
+      "aliases": [
+        "kauri tree"
+      ],
+      "wikiTitle": "Agathis australis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "wollemi-pine",
+      "name": "Wollemi Pine",
+      "aliases": [
+        "wollemi",
+        "wollemi pine tree",
+        "wollemi tree"
+      ],
+      "wikiTitle": "Wollemia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "norfolk-island-pine",
+      "name": "Norfolk Island Pine",
+      "aliases": [
+        "norfolk island pine tree"
+      ],
+      "wikiTitle": "Araucaria heterophylla",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scots-pine",
+      "name": "Scots Pine",
+      "aliases": [
+        "scotch pine",
+        "scots pine tree",
+        "scotch pine tree"
+      ],
+      "wikiTitle": "Pinus sylvestris",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "aliases": [
+        "lemon tree"
+      ],
+      "wikiTitle": "Lemon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "aliases": [
+        "orange tree"
+      ],
+      "wikiTitle": "Orange (fruit)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "aliases": [
+        "avocado tree"
+      ],
+      "wikiTitle": "Avocado",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "aliases": [
+        "mango tree"
+      ],
+      "wikiTitle": "Mango",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "aliases": [
+        "cinnamon tree"
+      ],
+      "wikiTitle": "Cinnamomum verum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tamarind",
+      "name": "Tamarind",
+      "aliases": [
+        "tamarind tree"
+      ],
+      "wikiTitle": "Tamarind",
+      "manualPopularity": 1
+    },
+    {
+      "id": "neem",
+      "name": "Neem",
+      "aliases": [
+        "neem tree"
+      ],
+      "wikiTitle": "Azadirachta indica",
+      "manualPopularity": 1
+    }
+  ]
+}

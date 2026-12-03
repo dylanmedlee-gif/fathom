@@ -1,0 +1,494 @@
+{
+  "id": "weather-phenomena",
+  "text": "Name a weather phenomenon",
+  "category": "science",
+  "answers": [
+    {
+      "id": "rain",
+      "name": "Rain",
+      "aliases": [],
+      "wikiTitle": "Rain",
+      "manualPopularity": 5
+    },
+    {
+      "id": "snow",
+      "name": "Snow",
+      "aliases": [],
+      "wikiTitle": "Snow",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hail",
+      "name": "Hail",
+      "aliases": [],
+      "wikiTitle": "Hail",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sleet",
+      "name": "Sleet",
+      "aliases": [],
+      "wikiTitle": "Sleet",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fog",
+      "name": "Fog",
+      "aliases": [],
+      "wikiTitle": "Fog",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mist",
+      "name": "Mist",
+      "aliases": [],
+      "wikiTitle": "Mist",
+      "manualPopularity": 3
+    },
+    {
+      "id": "thunderstorm",
+      "name": "Thunderstorm",
+      "aliases": [
+        "storm"
+      ],
+      "wikiTitle": "Thunderstorm",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning",
+      "aliases": [],
+      "wikiTitle": "Lightning",
+      "manualPopularity": 5
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder",
+      "aliases": [],
+      "wikiTitle": "Thunder",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado",
+      "aliases": [
+        "twister"
+      ],
+      "wikiTitle": "Tornado",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hurricane",
+      "name": "Hurricane",
+      "aliases": [],
+      "wikiTitle": "Tropical cyclone",
+      "manualPopularity": 5
+    },
+    {
+      "id": "typhoon",
+      "name": "Typhoon",
+      "aliases": [],
+      "wikiTitle": "Typhoon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cyclone",
+      "name": "Cyclone",
+      "aliases": [],
+      "wikiTitle": "Cyclone",
+      "manualPopularity": 4
+    },
+    {
+      "id": "blizzard",
+      "name": "Blizzard",
+      "aliases": [],
+      "wikiTitle": "Blizzard",
+      "manualPopularity": 4
+    },
+    {
+      "id": "drizzle",
+      "name": "Drizzle",
+      "aliases": [],
+      "wikiTitle": "Drizzle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "frost",
+      "name": "Frost",
+      "aliases": [],
+      "wikiTitle": "Frost",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dew",
+      "name": "Dew",
+      "aliases": [],
+      "wikiTitle": "Dew",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow",
+      "aliases": [],
+      "wikiTitle": "Rainbow",
+      "manualPopularity": 4
+    },
+    {
+      "id": "monsoon",
+      "name": "Monsoon",
+      "aliases": [],
+      "wikiTitle": "Monsoon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "heatwave",
+      "name": "Heatwave",
+      "aliases": [
+        "heat wave"
+      ],
+      "wikiTitle": "Heatwave",
+      "manualPopularity": 4
+    },
+    {
+      "id": "drought",
+      "name": "Drought",
+      "aliases": [],
+      "wikiTitle": "Drought",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sandstorm",
+      "name": "Sandstorm",
+      "aliases": [
+        "dust storm"
+      ],
+      "wikiTitle": "Dust storm",
+      "manualPopularity": 3
+    },
+    {
+      "id": "haboob",
+      "name": "Haboob",
+      "aliases": [],
+      "wikiTitle": "Haboob",
+      "manualPopularity": 1
+    },
+    {
+      "id": "waterspout",
+      "name": "Waterspout",
+      "aliases": [],
+      "wikiTitle": "Waterspout",
+      "manualPopularity": 2
+    },
+    {
+      "id": "derecho",
+      "name": "Derecho",
+      "aliases": [],
+      "wikiTitle": "Derecho",
+      "manualPopularity": 2
+    },
+    {
+      "id": "squall",
+      "name": "Squall",
+      "aliases": [],
+      "wikiTitle": "Squall",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gale",
+      "name": "Gale",
+      "aliases": [],
+      "wikiTitle": "Gale",
+      "manualPopularity": 2
+    },
+    {
+      "id": "freezing-rain",
+      "name": "Freezing rain",
+      "aliases": [],
+      "wikiTitle": "Freezing rain",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hoarfrost",
+      "name": "Hoarfrost",
+      "aliases": [],
+      "wikiTitle": "Hoarfrost",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rime",
+      "name": "Rime",
+      "aliases": [
+        "rime ice"
+      ],
+      "wikiTitle": "Rime ice",
+      "manualPopularity": 1
+    },
+    {
+      "id": "graupel",
+      "name": "Graupel",
+      "aliases": [
+        "snow pellets"
+      ],
+      "wikiTitle": "Graupel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ice-storm",
+      "name": "Ice storm",
+      "aliases": [],
+      "wikiTitle": "Ice storm",
+      "manualPopularity": 2
+    },
+    {
+      "id": "microburst",
+      "name": "Microburst",
+      "aliases": [],
+      "wikiTitle": "Microburst",
+      "manualPopularity": 2
+    },
+    {
+      "id": "downburst",
+      "name": "Downburst",
+      "aliases": [],
+      "wikiTitle": "Downburst",
+      "manualPopularity": 1
+    },
+    {
+      "id": "heat-burst",
+      "name": "Heat burst",
+      "aliases": [],
+      "wikiTitle": "Heat burst",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "virga",
+      "name": "Virga",
+      "aliases": [],
+      "wikiTitle": "Virga",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sun-dog",
+      "name": "Sun dog",
+      "aliases": [
+        "sundog",
+        "parhelion"
+      ],
+      "wikiTitle": "Sun dog",
+      "manualPopularity": 1
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "aliases": [],
+      "wikiTitle": "Halo (optical phenomenon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fogbow",
+      "name": "Fogbow",
+      "aliases": [],
+      "wikiTitle": "Fogbow",
+      "manualPopularity": 1
+    },
+    {
+      "id": "moonbow",
+      "name": "Moonbow",
+      "aliases": [
+        "lunar rainbow"
+      ],
+      "wikiTitle": "Moonbow",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dust-devil",
+      "name": "Dust devil",
+      "aliases": [],
+      "wikiTitle": "Dust devil",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fire-whirl",
+      "name": "Fire whirl",
+      "aliases": [
+        "firenado"
+      ],
+      "wikiTitle": "Fire whirl",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chinook",
+      "name": "Chinook",
+      "aliases": [
+        "chinook wind"
+      ],
+      "wikiTitle": "Chinook",
+      "manualPopularity": 1
+    },
+    {
+      "id": "foehn",
+      "name": "Foehn",
+      "aliases": [
+        "föhn",
+        "foehn wind"
+      ],
+      "wikiTitle": "Foehn wind",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "aliases": [],
+      "wikiTitle": "Mistral (wind)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sirocco",
+      "name": "Sirocco",
+      "aliases": [
+        "scirocco"
+      ],
+      "wikiTitle": "Sirocco",
+      "manualPopularity": 1
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "aliases": [],
+      "wikiTitle": "Haze",
+      "manualPopularity": 2
+    },
+    {
+      "id": "smog",
+      "name": "Smog",
+      "aliases": [],
+      "wikiTitle": "Smog",
+      "manualPopularity": 3
+    },
+    {
+      "id": "whiteout",
+      "name": "Whiteout",
+      "aliases": [],
+      "wikiTitle": "Whiteout (weather)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "polar-vortex",
+      "name": "Polar vortex",
+      "aliases": [],
+      "wikiTitle": "Polar vortex",
+      "manualPopularity": 3
+    },
+    {
+      "id": "el-nino",
+      "name": "El Niño",
+      "aliases": [
+        "el nino"
+      ],
+      "wikiTitle": "El Niño",
+      "manualPopularity": 3
+    },
+    {
+      "id": "la-nina",
+      "name": "La Niña",
+      "aliases": [
+        "la nina"
+      ],
+      "wikiTitle": "La Niña",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snow-squall",
+      "name": "Snow squall",
+      "aliases": [],
+      "wikiTitle": "Snow squall",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-effect-snow",
+      "name": "Lake-effect snow",
+      "aliases": [
+        "lake effect snow"
+      ],
+      "wikiTitle": "Lake-effect snow",
+      "manualPopularity": 2
+    },
+    {
+      "id": "thundersnow",
+      "name": "Thundersnow",
+      "aliases": [],
+      "wikiTitle": "Thundersnow",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ball-lightning",
+      "name": "Ball lightning",
+      "aliases": [],
+      "wikiTitle": "Ball lightning",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "st-elmo-s-fire",
+      "name": "St. Elmo's fire",
+      "aliases": [
+        "saint elmos fire",
+        "st elmos fire"
+      ],
+      "wikiTitle": "St. Elmo's fire",
+      "manualPopularity": 1
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "aliases": [],
+      "wikiTitle": "Wind",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gust",
+      "name": "Gust",
+      "aliases": [],
+      "wikiTitle": "Wind gust",
+      "manualPopularity": 2
+    },
+    {
+      "id": "storm-surge",
+      "name": "Storm surge",
+      "aliases": [],
+      "wikiTitle": "Storm surge",
+      "manualPopularity": 2
+    },
+    {
+      "id": "black-ice",
+      "name": "Black ice",
+      "aliases": [],
+      "wikiTitle": "Black ice",
+      "manualPopularity": 2
+    },
+    {
+      "id": "supercell",
+      "name": "Supercell",
+      "aliases": [],
+      "wikiTitle": "Supercell",
+      "manualPopularity": 2
+    },
+    {
+      "id": "funnel-cloud",
+      "name": "Funnel cloud",
+      "aliases": [],
+      "wikiTitle": "Funnel cloud",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mammatus-cloud",
+      "name": "Mammatus cloud",
+      "aliases": [
+        "mammatus"
+      ],
+      "wikiTitle": "Mammatus cloud",
+      "manualPopularity": 1
+    }
+  ]
+}

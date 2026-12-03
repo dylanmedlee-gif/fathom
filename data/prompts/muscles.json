@@ -1,0 +1,493 @@
+{
+  "id": "muscles",
+  "text": "Name a muscle in the human body",
+  "category": "body",
+  "answers": [
+    {
+      "id": "biceps",
+      "name": "Biceps",
+      "aliases": [
+        "bicep",
+        "biceps brachii"
+      ],
+      "wikiTitle": "Biceps",
+      "manualPopularity": 5
+    },
+    {
+      "id": "triceps",
+      "name": "Triceps",
+      "aliases": [
+        "tricep",
+        "triceps brachii"
+      ],
+      "wikiTitle": "Triceps",
+      "manualPopularity": 5
+    },
+    {
+      "id": "deltoid",
+      "name": "Deltoid",
+      "aliases": [
+        "delts",
+        "deltoid muscle"
+      ],
+      "wikiTitle": "Deltoid muscle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pectoralis-major",
+      "name": "Pectoralis major",
+      "aliases": [
+        "pecs",
+        "pectorals",
+        "pectoral"
+      ],
+      "wikiTitle": "Pectoralis major",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pectoralis-minor",
+      "name": "Pectoralis minor",
+      "aliases": [],
+      "wikiTitle": "Pectoralis minor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "latissimus-dorsi",
+      "name": "Latissimus dorsi",
+      "aliases": [
+        "lats"
+      ],
+      "wikiTitle": "Latissimus dorsi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trapezius",
+      "name": "Trapezius",
+      "aliases": [
+        "traps"
+      ],
+      "wikiTitle": "Trapezius",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhomboids",
+      "name": "Rhomboids",
+      "aliases": [
+        "rhomboid",
+        "rhomboid major",
+        "rhomboid minor"
+      ],
+      "wikiTitle": "Rhomboid muscles",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rectus-abdominis",
+      "name": "Rectus abdominis",
+      "aliases": [
+        "abs",
+        "abdominals",
+        "six pack"
+      ],
+      "wikiTitle": "Rectus abdominis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "external-oblique",
+      "name": "External oblique",
+      "aliases": [
+        "obliques",
+        "oblique",
+        "external obliques"
+      ],
+      "wikiTitle": "Abdominal external oblique muscle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "transversus-abdominis",
+      "name": "Transversus abdominis",
+      "aliases": [
+        "transverse abdominis"
+      ],
+      "wikiTitle": "Transversus abdominis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "erector-spinae",
+      "name": "Erector spinae",
+      "aliases": [],
+      "wikiTitle": "Erector spinae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gluteus-maximus",
+      "name": "Gluteus maximus",
+      "aliases": [
+        "glutes",
+        "glute",
+        "gluteus maximus muscle"
+      ],
+      "wikiTitle": "Gluteus maximus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "gluteus-medius",
+      "name": "Gluteus medius",
+      "aliases": [],
+      "wikiTitle": "Gluteus medius",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gluteus-minimus",
+      "name": "Gluteus minimus",
+      "aliases": [],
+      "wikiTitle": "Gluteus minimus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "quadriceps",
+      "name": "Quadriceps",
+      "aliases": [
+        "quads",
+        "quad",
+        "quadriceps femoris"
+      ],
+      "wikiTitle": "Quadriceps femoris muscle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rectus-femoris",
+      "name": "Rectus femoris",
+      "aliases": [],
+      "wikiTitle": "Rectus femoris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vastus-lateralis",
+      "name": "Vastus lateralis",
+      "aliases": [],
+      "wikiTitle": "Vastus lateralis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vastus-medialis",
+      "name": "Vastus medialis",
+      "aliases": [],
+      "wikiTitle": "Vastus medialis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hamstrings",
+      "name": "Hamstrings",
+      "aliases": [
+        "hamstring"
+      ],
+      "wikiTitle": "Hamstring",
+      "manualPopularity": 4
+    },
+    {
+      "id": "biceps-femoris",
+      "name": "Biceps femoris",
+      "aliases": [],
+      "wikiTitle": "Biceps femoris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sartorius",
+      "name": "Sartorius",
+      "aliases": [],
+      "wikiTitle": "Sartorius",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gracilis",
+      "name": "Gracilis",
+      "aliases": [],
+      "wikiTitle": "Gracilis muscle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "adductor-longus",
+      "name": "Adductor longus",
+      "aliases": [
+        "adductors",
+        "adductor"
+      ],
+      "wikiTitle": "Adductor longus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gastrocnemius",
+      "name": "Gastrocnemius",
+      "aliases": [
+        "calf muscle",
+        "calf"
+      ],
+      "wikiTitle": "Gastrocnemius muscle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "soleus",
+      "name": "Soleus",
+      "aliases": [],
+      "wikiTitle": "Soleus muscle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tibialis-anterior",
+      "name": "Tibialis anterior",
+      "aliases": [],
+      "wikiTitle": "Tibialis anterior",
+      "manualPopularity": 1
+    },
+    {
+      "id": "diaphragm",
+      "name": "Diaphragm",
+      "aliases": [],
+      "wikiTitle": "Thoracic diaphragm",
+      "manualPopularity": 4
+    },
+    {
+      "id": "masseter",
+      "name": "Masseter",
+      "aliases": [],
+      "wikiTitle": "Masseter muscle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "temporalis",
+      "name": "Temporalis",
+      "aliases": [],
+      "wikiTitle": "Temporal muscle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sternocleidomastoid",
+      "name": "Sternocleidomastoid",
+      "aliases": [],
+      "wikiTitle": "Sternocleidomastoid",
+      "manualPopularity": 2
+    },
+    {
+      "id": "platysma",
+      "name": "Platysma",
+      "aliases": [],
+      "wikiTitle": "Platysma",
+      "manualPopularity": 1
+    },
+    {
+      "id": "orbicularis-oculi",
+      "name": "Orbicularis oculi",
+      "aliases": [],
+      "wikiTitle": "Orbicularis oculi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "orbicularis-oris",
+      "name": "Orbicularis oris",
+      "aliases": [],
+      "wikiTitle": "Orbicularis oris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "buccinator",
+      "name": "Buccinator",
+      "aliases": [],
+      "wikiTitle": "Buccinator",
+      "manualPopularity": 1
+    },
+    {
+      "id": "frontalis",
+      "name": "Frontalis",
+      "aliases": [],
+      "wikiTitle": "Frontalis muscle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zygomaticus-major",
+      "name": "Zygomaticus major",
+      "aliases": [],
+      "wikiTitle": "Zygomaticus major",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brachialis",
+      "name": "Brachialis",
+      "aliases": [],
+      "wikiTitle": "Brachialis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brachioradialis",
+      "name": "Brachioradialis",
+      "aliases": [],
+      "wikiTitle": "Brachioradialis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pronator-teres",
+      "name": "Pronator teres",
+      "aliases": [],
+      "wikiTitle": "Pronator teres",
+      "manualPopularity": 1
+    },
+    {
+      "id": "supinator",
+      "name": "Supinator",
+      "aliases": [],
+      "wikiTitle": "Supinator muscle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "serratus-anterior",
+      "name": "Serratus anterior",
+      "aliases": [],
+      "wikiTitle": "Serratus anterior",
+      "manualPopularity": 2
+    },
+    {
+      "id": "infraspinatus",
+      "name": "Infraspinatus",
+      "aliases": [],
+      "wikiTitle": "Infraspinatus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "supraspinatus",
+      "name": "Supraspinatus",
+      "aliases": [],
+      "wikiTitle": "Supraspinatus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "teres-major",
+      "name": "Teres major",
+      "aliases": [],
+      "wikiTitle": "Teres major",
+      "manualPopularity": 1
+    },
+    {
+      "id": "teres-minor",
+      "name": "Teres minor",
+      "aliases": [],
+      "wikiTitle": "Teres minor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "subscapularis",
+      "name": "Subscapularis",
+      "aliases": [],
+      "wikiTitle": "Subscapularis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "psoas",
+      "name": "Psoas",
+      "aliases": [
+        "psoas major",
+        "psoas major muscle"
+      ],
+      "wikiTitle": "Psoas major muscle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iliacus",
+      "name": "Iliacus",
+      "aliases": [],
+      "wikiTitle": "Iliacus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "piriformis",
+      "name": "Piriformis",
+      "aliases": [],
+      "wikiTitle": "Piriformis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tensor-fasciae-latae",
+      "name": "Tensor fasciae latae",
+      "aliases": [],
+      "wikiTitle": "Tensor fasciae latae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fibularis-longus",
+      "name": "Fibularis longus",
+      "aliases": [
+        "peroneus longus"
+      ],
+      "wikiTitle": "Fibularis longus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stapedius",
+      "name": "Stapedius",
+      "aliases": [],
+      "wikiTitle": "Stapedius",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "levator-scapulae",
+      "name": "Levator scapulae",
+      "aliases": [],
+      "wikiTitle": "Levator scapulae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "intercostals",
+      "name": "Intercostals",
+      "aliases": [
+        "intercostal muscles",
+        "intercostal"
+      ],
+      "wikiTitle": "Intercostal muscles",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coracobrachialis",
+      "name": "Coracobrachialis",
+      "aliases": [],
+      "wikiTitle": "Coracobrachialis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "anconeus",
+      "name": "Anconeus",
+      "aliases": [],
+      "wikiTitle": "Anconeus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "popliteus",
+      "name": "Popliteus",
+      "aliases": [],
+      "wikiTitle": "Popliteus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "plantaris",
+      "name": "Plantaris",
+      "aliases": [],
+      "wikiTitle": "Plantaris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "aliases": [
+        "myocardium",
+        "cardiac muscle"
+      ],
+      "wikiTitle": "Cardiac muscle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tongue",
+      "name": "Tongue",
+      "aliases": [],
+      "wikiTitle": "Tongue",
+      "manualPopularity": 3
+    }
+  ]
+}

@@ -1,0 +1,1079 @@
+{
+  "id": "birds",
+  "text": "Name a bird",
+  "category": "animals",
+  "notes": "A kind of bird, general (eagle) or specific (bald eagle).",
+  "answers": [
+    {
+      "id": "robin",
+      "name": "Robin",
+      "aliases": [],
+      "wikiTitle": "European robin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "american-robin",
+      "name": "American Robin",
+      "aliases": [],
+      "wikiTitle": "American Robin",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sparrow",
+      "name": "Sparrow",
+      "aliases": [],
+      "wikiTitle": "Sparrow",
+      "manualPopularity": 5
+    },
+    {
+      "id": "house-sparrow",
+      "name": "House Sparrow",
+      "aliases": [],
+      "wikiTitle": "House Sparrow",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crow",
+      "name": "Crow",
+      "aliases": [],
+      "wikiTitle": "Crow",
+      "manualPopularity": 5
+    },
+    {
+      "id": "raven",
+      "name": "Raven",
+      "aliases": [],
+      "wikiTitle": "Common raven",
+      "manualPopularity": 4
+    },
+    {
+      "id": "magpie",
+      "name": "Magpie",
+      "aliases": [],
+      "wikiTitle": "Magpie",
+      "manualPopularity": 4
+    },
+    {
+      "id": "blue-jay",
+      "name": "Blue Jay",
+      "aliases": [],
+      "wikiTitle": "Blue Jay",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jay",
+      "name": "Jay",
+      "aliases": [],
+      "wikiTitle": "Eurasian jay",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cardinal",
+      "name": "Cardinal",
+      "aliases": [
+        "northern cardinal"
+      ],
+      "wikiTitle": "Northern cardinal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "eagle",
+      "name": "Eagle",
+      "aliases": [],
+      "wikiTitle": "Eagle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bald-eagle",
+      "name": "Bald Eagle",
+      "aliases": [],
+      "wikiTitle": "Bald Eagle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "golden-eagle",
+      "name": "Golden Eagle",
+      "aliases": [],
+      "wikiTitle": "Golden Eagle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "harpy-eagle",
+      "name": "Harpy Eagle",
+      "aliases": [],
+      "wikiTitle": "Harpy Eagle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hawk",
+      "name": "Hawk",
+      "aliases": [],
+      "wikiTitle": "Hawk",
+      "manualPopularity": 5
+    },
+    {
+      "id": "red-tailed-hawk",
+      "name": "Red-tailed Hawk",
+      "aliases": [
+        "red tailed hawk"
+      ],
+      "wikiTitle": "Red-tailed Hawk",
+      "manualPopularity": 2
+    },
+    {
+      "id": "falcon",
+      "name": "Falcon",
+      "aliases": [],
+      "wikiTitle": "Falcon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "peregrine-falcon",
+      "name": "Peregrine Falcon",
+      "aliases": [
+        "peregrine"
+      ],
+      "wikiTitle": "Peregrine Falcon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "owl",
+      "name": "Owl",
+      "aliases": [],
+      "wikiTitle": "Owl",
+      "manualPopularity": 5
+    },
+    {
+      "id": "barn-owl",
+      "name": "Barn Owl",
+      "aliases": [],
+      "wikiTitle": "Barn Owl",
+      "manualPopularity": 4
+    },
+    {
+      "id": "snowy-owl",
+      "name": "Snowy Owl",
+      "aliases": [],
+      "wikiTitle": "Snowy Owl",
+      "manualPopularity": 3
+    },
+    {
+      "id": "great-horned-owl",
+      "name": "Great Horned Owl",
+      "aliases": [],
+      "wikiTitle": "Great Horned Owl",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vulture",
+      "name": "Vulture",
+      "aliases": [],
+      "wikiTitle": "Vulture",
+      "manualPopularity": 4
+    },
+    {
+      "id": "condor",
+      "name": "Condor",
+      "aliases": [
+        "andean condor",
+        "california condor"
+      ],
+      "wikiTitle": "Condor",
+      "manualPopularity": 3
+    },
+    {
+      "id": "albatross",
+      "name": "Albatross",
+      "aliases": [],
+      "wikiTitle": "Albatross",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pelican",
+      "name": "Pelican",
+      "aliases": [],
+      "wikiTitle": "Pelican",
+      "manualPopularity": 4
+    },
+    {
+      "id": "penguin",
+      "name": "Penguin",
+      "aliases": [],
+      "wikiTitle": "Penguin",
+      "manualPopularity": 5
+    },
+    {
+      "id": "emperor-penguin",
+      "name": "Emperor Penguin",
+      "aliases": [],
+      "wikiTitle": "Emperor Penguin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "puffin",
+      "name": "Puffin",
+      "aliases": [
+        "atlantic puffin"
+      ],
+      "wikiTitle": "Atlantic puffin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "seagull",
+      "name": "Seagull",
+      "aliases": [
+        "gull"
+      ],
+      "wikiTitle": "Gull",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tern",
+      "name": "Tern",
+      "aliases": [],
+      "wikiTitle": "Tern",
+      "manualPopularity": 2
+    },
+    {
+      "id": "arctic-tern",
+      "name": "Arctic Tern",
+      "aliases": [],
+      "wikiTitle": "Arctic Tern",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cormorant",
+      "name": "Cormorant",
+      "aliases": [],
+      "wikiTitle": "Cormorant",
+      "manualPopularity": 2
+    },
+    {
+      "id": "heron",
+      "name": "Heron",
+      "aliases": [
+        "grey heron",
+        "great blue heron"
+      ],
+      "wikiTitle": "Heron",
+      "manualPopularity": 3
+    },
+    {
+      "id": "egret",
+      "name": "Egret",
+      "aliases": [],
+      "wikiTitle": "Egret",
+      "manualPopularity": 2
+    },
+    {
+      "id": "stork",
+      "name": "Stork",
+      "aliases": [
+        "white stork"
+      ],
+      "wikiTitle": "Stork",
+      "manualPopularity": 3
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "aliases": [],
+      "wikiTitle": "Flamingo",
+      "manualPopularity": 5
+    },
+    {
+      "id": "crane",
+      "name": "Crane",
+      "aliases": [],
+      "wikiTitle": "Crane (bird)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ibis",
+      "name": "Ibis",
+      "aliases": [],
+      "wikiTitle": "Ibis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spoonbill",
+      "name": "Spoonbill",
+      "aliases": [
+        "roseate spoonbill"
+      ],
+      "wikiTitle": "Spoonbill",
+      "manualPopularity": 2
+    },
+    {
+      "id": "swan",
+      "name": "Swan",
+      "aliases": [
+        "mute swan",
+        "black swan"
+      ],
+      "wikiTitle": "Swan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "goose",
+      "name": "Goose",
+      "aliases": [
+        "canada goose"
+      ],
+      "wikiTitle": "Goose",
+      "manualPopularity": 4
+    },
+    {
+      "id": "duck",
+      "name": "Duck",
+      "aliases": [],
+      "wikiTitle": "Duck",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mallard",
+      "name": "Mallard",
+      "aliases": [],
+      "wikiTitle": "Mallard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kingfisher",
+      "name": "Kingfisher",
+      "aliases": [],
+      "wikiTitle": "Kingfisher",
+      "manualPopularity": 3
+    },
+    {
+      "id": "woodpecker",
+      "name": "Woodpecker",
+      "aliases": [],
+      "wikiTitle": "Woodpecker",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hummingbird",
+      "name": "Hummingbird",
+      "aliases": [],
+      "wikiTitle": "Hummingbird",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swallow",
+      "name": "Swallow",
+      "aliases": [
+        "barn swallow"
+      ],
+      "wikiTitle": "Swallow",
+      "manualPopularity": 3
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "aliases": [],
+      "wikiTitle": "Swift (bird)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "starling",
+      "name": "Starling",
+      "aliases": [
+        "common starling"
+      ],
+      "wikiTitle": "Starling",
+      "manualPopularity": 3
+    },
+    {
+      "id": "blackbird",
+      "name": "Blackbird",
+      "aliases": [
+        "common blackbird",
+        "red-winged blackbird"
+      ],
+      "wikiTitle": "Blackbird",
+      "manualPopularity": 3
+    },
+    {
+      "id": "thrush",
+      "name": "Thrush",
+      "aliases": [
+        "song thrush"
+      ],
+      "wikiTitle": "Thrush",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nightingale",
+      "name": "Nightingale",
+      "aliases": [
+        "common nightingale"
+      ],
+      "wikiTitle": "Common nightingale",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wren",
+      "name": "Wren",
+      "aliases": [],
+      "wikiTitle": "Wren",
+      "manualPopularity": 3
+    },
+    {
+      "id": "finch",
+      "name": "Finch",
+      "aliases": [],
+      "wikiTitle": "Finch",
+      "manualPopularity": 3
+    },
+    {
+      "id": "goldfinch",
+      "name": "Goldfinch",
+      "aliases": [],
+      "wikiTitle": "Goldfinch",
+      "manualPopularity": 3
+    },
+    {
+      "id": "canary",
+      "name": "Canary",
+      "aliases": [],
+      "wikiTitle": "Domestic canary",
+      "manualPopularity": 4
+    },
+    {
+      "id": "parrot",
+      "name": "Parrot",
+      "aliases": [],
+      "wikiTitle": "Parrot",
+      "manualPopularity": 5
+    },
+    {
+      "id": "macaw",
+      "name": "Macaw",
+      "aliases": [],
+      "wikiTitle": "Macaw",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cockatoo",
+      "name": "Cockatoo",
+      "aliases": [],
+      "wikiTitle": "Cockatoo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cockatiel",
+      "name": "Cockatiel",
+      "aliases": [],
+      "wikiTitle": "Cockatiel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "budgerigar",
+      "name": "Budgerigar",
+      "aliases": [
+        "budgie",
+        "parakeet"
+      ],
+      "wikiTitle": "Budgerigar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lovebird",
+      "name": "Lovebird",
+      "aliases": [],
+      "wikiTitle": "Lovebird",
+      "manualPopularity": 3
+    },
+    {
+      "id": "toucan",
+      "name": "Toucan",
+      "aliases": [],
+      "wikiTitle": "Toucan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hornbill",
+      "name": "Hornbill",
+      "aliases": [],
+      "wikiTitle": "Hornbill",
+      "manualPopularity": 2
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "aliases": [
+        "peafowl",
+        "peahen"
+      ],
+      "wikiTitle": "Peafowl",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pheasant",
+      "name": "Pheasant",
+      "aliases": [],
+      "wikiTitle": "Pheasant",
+      "manualPopularity": 3
+    },
+    {
+      "id": "partridge",
+      "name": "Partridge",
+      "aliases": [],
+      "wikiTitle": "Partridge",
+      "manualPopularity": 2
+    },
+    {
+      "id": "quail",
+      "name": "Quail",
+      "aliases": [],
+      "wikiTitle": "Quail",
+      "manualPopularity": 3
+    },
+    {
+      "id": "grouse",
+      "name": "Grouse",
+      "aliases": [],
+      "wikiTitle": "Grouse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "aliases": [],
+      "wikiTitle": "Wild turkey",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "aliases": [
+        "hen",
+        "rooster",
+        "cockerel"
+      ],
+      "wikiTitle": "Chicken",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ostrich",
+      "name": "Ostrich",
+      "aliases": [],
+      "wikiTitle": "Ostrich",
+      "manualPopularity": 5
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "aliases": [],
+      "wikiTitle": "Emu",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cassowary",
+      "name": "Cassowary",
+      "aliases": [],
+      "wikiTitle": "Cassowary",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "aliases": [],
+      "wikiTitle": "Kiwi (bird)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rhea",
+      "name": "Rhea",
+      "aliases": [],
+      "wikiTitle": "Rhea (bird)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dodo",
+      "name": "Dodo",
+      "aliases": [],
+      "wikiTitle": "Dodo",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pigeon",
+      "name": "Pigeon",
+      "aliases": [
+        "rock dove",
+        "rock pigeon"
+      ],
+      "wikiTitle": "Rock dove",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "aliases": [
+        "mourning dove"
+      ],
+      "wikiTitle": "Dove",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cuckoo",
+      "name": "Cuckoo",
+      "aliases": [],
+      "wikiTitle": "Cuckoo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "roadrunner",
+      "name": "Roadrunner",
+      "aliases": [],
+      "wikiTitle": "Roadrunner",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kookaburra",
+      "name": "Kookaburra",
+      "aliases": [],
+      "wikiTitle": "Kookaburra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lyrebird",
+      "name": "Lyrebird",
+      "aliases": [],
+      "wikiTitle": "Lyrebird",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bowerbird",
+      "name": "Bowerbird",
+      "aliases": [],
+      "wikiTitle": "Bowerbird",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bird-of-paradise",
+      "name": "Bird-of-paradise",
+      "aliases": [
+        "bird of paradise"
+      ],
+      "wikiTitle": "Bird-of-paradise",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oriole",
+      "name": "Oriole",
+      "aliases": [
+        "baltimore oriole"
+      ],
+      "wikiTitle": "Oriole",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tanager",
+      "name": "Tanager",
+      "aliases": [
+        "scarlet tanager"
+      ],
+      "wikiTitle": "Tanager",
+      "manualPopularity": 1
+    },
+    {
+      "id": "warbler",
+      "name": "Warbler",
+      "aliases": [],
+      "wikiTitle": "Warbler",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chickadee",
+      "name": "Chickadee",
+      "aliases": [
+        "black-capped chickadee"
+      ],
+      "wikiTitle": "Chickadee",
+      "manualPopularity": 3
+    },
+    {
+      "id": "great-tit",
+      "name": "Great Tit",
+      "aliases": [
+        "tit",
+        "titmouse"
+      ],
+      "wikiTitle": "Great Tit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blue-tit",
+      "name": "Blue Tit",
+      "aliases": [
+        "eurasian blue tit"
+      ],
+      "wikiTitle": "Eurasian blue tit",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nuthatch",
+      "name": "Nuthatch",
+      "aliases": [],
+      "wikiTitle": "Nuthatch",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mockingbird",
+      "name": "Mockingbird",
+      "aliases": [
+        "northern mockingbird"
+      ],
+      "wikiTitle": "Mockingbird",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bluebird",
+      "name": "Bluebird",
+      "aliases": [
+        "eastern bluebird"
+      ],
+      "wikiTitle": "Bluebird",
+      "manualPopularity": 3
+    },
+    {
+      "id": "skylark",
+      "name": "Skylark",
+      "aliases": [
+        "lark"
+      ],
+      "wikiTitle": "Eurasian skylark",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wagtail",
+      "name": "Wagtail",
+      "aliases": [
+        "pied wagtail"
+      ],
+      "wikiTitle": "Wagtail",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kestrel",
+      "name": "Kestrel",
+      "aliases": [],
+      "wikiTitle": "Kestrel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "osprey",
+      "name": "Osprey",
+      "aliases": [],
+      "wikiTitle": "Osprey",
+      "manualPopularity": 3
+    },
+    {
+      "id": "red-kite",
+      "name": "Red Kite",
+      "aliases": [
+        "kite"
+      ],
+      "wikiTitle": "Red Kite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "buzzard",
+      "name": "Buzzard",
+      "aliases": [
+        "common buzzard"
+      ],
+      "wikiTitle": "Buzzard",
+      "manualPopularity": 3
+    },
+    {
+      "id": "merlin",
+      "name": "Merlin",
+      "aliases": [],
+      "wikiTitle": "Merlin (bird)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sandpiper",
+      "name": "Sandpiper",
+      "aliases": [],
+      "wikiTitle": "Sandpiper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "plover",
+      "name": "Plover",
+      "aliases": [],
+      "wikiTitle": "Plover",
+      "manualPopularity": 2
+    },
+    {
+      "id": "curlew",
+      "name": "Curlew",
+      "aliases": [],
+      "wikiTitle": "Curlew",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "aliases": [],
+      "wikiTitle": "Snipe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "aliases": [],
+      "wikiTitle": "Woodcock",
+      "manualPopularity": 2
+    },
+    {
+      "id": "avocet",
+      "name": "Avocet",
+      "aliases": [
+        "pied avocet"
+      ],
+      "wikiTitle": "Avocet",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oystercatcher",
+      "name": "Oystercatcher",
+      "aliases": [],
+      "wikiTitle": "Oystercatcher",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gannet",
+      "name": "Gannet",
+      "aliases": [
+        "northern gannet"
+      ],
+      "wikiTitle": "Gannet",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blue-footed-booby",
+      "name": "Blue-footed Booby",
+      "aliases": [
+        "booby"
+      ],
+      "wikiTitle": "Blue-footed Booby",
+      "manualPopularity": 3
+    },
+    {
+      "id": "frigatebird",
+      "name": "Frigatebird",
+      "aliases": [
+        "frigate bird"
+      ],
+      "wikiTitle": "Frigatebird",
+      "manualPopularity": 2
+    },
+    {
+      "id": "petrel",
+      "name": "Petrel",
+      "aliases": [],
+      "wikiTitle": "Petrel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shearwater",
+      "name": "Shearwater",
+      "aliases": [],
+      "wikiTitle": "Shearwater",
+      "manualPopularity": 1
+    },
+    {
+      "id": "loon",
+      "name": "Loon",
+      "aliases": [
+        "common loon",
+        "great northern diver",
+        "diver"
+      ],
+      "wikiTitle": "Loon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "grebe",
+      "name": "Grebe",
+      "aliases": [],
+      "wikiTitle": "Grebe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coot",
+      "name": "Coot",
+      "aliases": [],
+      "wikiTitle": "Coot",
+      "manualPopularity": 2
+    },
+    {
+      "id": "moorhen",
+      "name": "Moorhen",
+      "aliases": [
+        "common moorhen"
+      ],
+      "wikiTitle": "Moorhen",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bittern",
+      "name": "Bittern",
+      "aliases": [],
+      "wikiTitle": "Bittern",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hoopoe",
+      "name": "Hoopoe",
+      "aliases": [
+        "eurasian hoopoe"
+      ],
+      "wikiTitle": "Hoopoe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bee-eater",
+      "name": "Bee-eater",
+      "aliases": [
+        "bee eater"
+      ],
+      "wikiTitle": "Bee-eater",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shoebill",
+      "name": "Shoebill",
+      "aliases": [
+        "shoebill stork",
+        "whalehead"
+      ],
+      "wikiTitle": "Shoebill",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "secretary-bird",
+      "name": "Secretary Bird",
+      "aliases": [
+        "secretarybird"
+      ],
+      "wikiTitle": "Secretary Bird",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hoatzin",
+      "name": "Hoatzin",
+      "aliases": [],
+      "wikiTitle": "Hoatzin",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "quetzal",
+      "name": "Quetzal",
+      "aliases": [
+        "resplendent quetzal"
+      ],
+      "wikiTitle": "Quetzal",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kakapo",
+      "name": "Kakapo",
+      "aliases": [
+        "kākāpō"
+      ],
+      "wikiTitle": "Kakapo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kea",
+      "name": "Kea",
+      "aliases": [],
+      "wikiTitle": "Kea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "weaver",
+      "name": "Weaver",
+      "aliases": [
+        "weaverbird",
+        "weaver bird"
+      ],
+      "wikiTitle": "Ploceidae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sunbird",
+      "name": "Sunbird",
+      "aliases": [],
+      "wikiTitle": "Sunbird",
+      "manualPopularity": 1
+    },
+    {
+      "id": "myna",
+      "name": "Myna",
+      "aliases": [
+        "mynah",
+        "common myna"
+      ],
+      "wikiTitle": "Myna",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jackdaw",
+      "name": "Jackdaw",
+      "aliases": [
+        "western jackdaw"
+      ],
+      "wikiTitle": "Jackdaw",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rook",
+      "name": "Rook",
+      "aliases": [],
+      "wikiTitle": "Rook (bird)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bullfinch",
+      "name": "Bullfinch",
+      "aliases": [
+        "eurasian bullfinch"
+      ],
+      "wikiTitle": "Bullfinch",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chaffinch",
+      "name": "Chaffinch",
+      "aliases": [
+        "common chaffinch"
+      ],
+      "wikiTitle": "Chaffinch",
+      "manualPopularity": 2
+    },
+    {
+      "id": "crossbill",
+      "name": "Crossbill",
+      "aliases": [],
+      "wikiTitle": "Crossbill",
+      "manualPopularity": 1
+    },
+    {
+      "id": "waxwing",
+      "name": "Waxwing",
+      "aliases": [
+        "cedar waxwing"
+      ],
+      "wikiTitle": "Waxwing",
+      "manualPopularity": 1
+    }
+  ]
+}

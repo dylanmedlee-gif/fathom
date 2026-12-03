@@ -1,0 +1,440 @@
+{
+  "id": "gemstones",
+  "text": "Name a gemstone",
+  "category": "science",
+  "answers": [
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "aliases": [],
+      "wikiTitle": "Diamond",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "aliases": [],
+      "wikiTitle": "Ruby",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "aliases": [],
+      "wikiTitle": "Sapphire",
+      "manualPopularity": 5
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "aliases": [],
+      "wikiTitle": "Emerald",
+      "manualPopularity": 5
+    },
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "aliases": [],
+      "wikiTitle": "Amethyst",
+      "manualPopularity": 4
+    },
+    {
+      "id": "topaz",
+      "name": "Topaz",
+      "aliases": [],
+      "wikiTitle": "Topaz",
+      "manualPopularity": 4
+    },
+    {
+      "id": "opal",
+      "name": "Opal",
+      "aliases": [],
+      "wikiTitle": "Opal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "aliases": [],
+      "wikiTitle": "Pearl",
+      "manualPopularity": 4
+    },
+    {
+      "id": "garnet",
+      "name": "Garnet",
+      "aliases": [],
+      "wikiTitle": "Garnet",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aquamarine",
+      "name": "Aquamarine",
+      "aliases": [],
+      "wikiTitle": "Aquamarine (gem)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "peridot",
+      "name": "Peridot",
+      "aliases": [],
+      "wikiTitle": "Peridot",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tourmaline",
+      "name": "Tourmaline",
+      "aliases": [],
+      "wikiTitle": "Tourmaline",
+      "manualPopularity": 3
+    },
+    {
+      "id": "turquoise",
+      "name": "Turquoise",
+      "aliases": [],
+      "wikiTitle": "Turquoise",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "aliases": [],
+      "wikiTitle": "Jade",
+      "manualPopularity": 4
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "aliases": [],
+      "wikiTitle": "Onyx",
+      "manualPopularity": 3
+    },
+    {
+      "id": "agate",
+      "name": "Agate",
+      "aliases": [],
+      "wikiTitle": "Agate",
+      "manualPopularity": 3
+    },
+    {
+      "id": "citrine",
+      "name": "Citrine",
+      "aliases": [],
+      "wikiTitle": "Citrine (quartz)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lapis-lazuli",
+      "name": "Lapis lazuli",
+      "aliases": [
+        "lapis"
+      ],
+      "wikiTitle": "Lapis lazuli",
+      "manualPopularity": 3
+    },
+    {
+      "id": "moonstone",
+      "name": "Moonstone",
+      "aliases": [],
+      "wikiTitle": "Moonstone (gemstone)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tanzanite",
+      "name": "Tanzanite",
+      "aliases": [],
+      "wikiTitle": "Tanzanite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zircon",
+      "name": "Zircon",
+      "aliases": [],
+      "wikiTitle": "Zircon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spinel",
+      "name": "Spinel",
+      "aliases": [],
+      "wikiTitle": "Spinel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alexandrite",
+      "name": "Alexandrite",
+      "aliases": [],
+      "wikiTitle": "Alexandrite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "aliases": [],
+      "wikiTitle": "Jasper",
+      "manualPopularity": 2
+    },
+    {
+      "id": "malachite",
+      "name": "Malachite",
+      "aliases": [],
+      "wikiTitle": "Malachite",
+      "manualPopularity": 2
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "aliases": [],
+      "wikiTitle": "Amber",
+      "manualPopularity": 3
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "aliases": [
+        "precious coral"
+      ],
+      "wikiTitle": "Precious coral",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jet",
+      "name": "Jet",
+      "aliases": [],
+      "wikiTitle": "Jet (lignite)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bloodstone",
+      "name": "Bloodstone",
+      "aliases": [
+        "heliotrope"
+      ],
+      "wikiTitle": "Heliotrope (mineral)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carnelian",
+      "name": "Carnelian",
+      "aliases": [
+        "cornelian"
+      ],
+      "wikiTitle": "Carnelian",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chrysoberyl",
+      "name": "Chrysoberyl",
+      "aliases": [],
+      "wikiTitle": "Chrysoberyl",
+      "manualPopularity": 1
+    },
+    {
+      "id": "morganite",
+      "name": "Morganite",
+      "aliases": [],
+      "wikiTitle": "Morganite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kunzite",
+      "name": "Kunzite",
+      "aliases": [],
+      "wikiTitle": "Kunzite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "iolite",
+      "name": "Iolite",
+      "aliases": [
+        "cordierite"
+      ],
+      "wikiTitle": "Cordierite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tiger-s-eye",
+      "name": "Tiger's eye",
+      "aliases": [
+        "tigers eye",
+        "tiger eye"
+      ],
+      "wikiTitle": "Tiger's eye",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sunstone",
+      "name": "Sunstone",
+      "aliases": [],
+      "wikiTitle": "Sunstone",
+      "manualPopularity": 1
+    },
+    {
+      "id": "labradorite",
+      "name": "Labradorite",
+      "aliases": [],
+      "wikiTitle": "Labradorite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chalcedony",
+      "name": "Chalcedony",
+      "aliases": [],
+      "wikiTitle": "Chalcedony",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chrysoprase",
+      "name": "Chrysoprase",
+      "aliases": [],
+      "wikiTitle": "Chrysoprase",
+      "manualPopularity": 1
+    },
+    {
+      "id": "heliodor",
+      "name": "Heliodor",
+      "aliases": [
+        "golden beryl"
+      ],
+      "wikiTitle": "Heliodor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "beryl",
+      "name": "Beryl",
+      "aliases": [],
+      "wikiTitle": "Beryl",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose quartz",
+      "aliases": [],
+      "wikiTitle": "Rose quartz",
+      "manualPopularity": 2
+    },
+    {
+      "id": "smoky-quartz",
+      "name": "Smoky quartz",
+      "aliases": [],
+      "wikiTitle": "Smoky quartz",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rhodochrosite",
+      "name": "Rhodochrosite",
+      "aliases": [],
+      "wikiTitle": "Rhodochrosite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sodalite",
+      "name": "Sodalite",
+      "aliases": [],
+      "wikiTitle": "Sodalite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fluorite",
+      "name": "Fluorite",
+      "aliases": [],
+      "wikiTitle": "Fluorite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "apatite",
+      "name": "Apatite",
+      "aliases": [],
+      "wikiTitle": "Apatite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "benitoite",
+      "name": "Benitoite",
+      "aliases": [],
+      "wikiTitle": "Benitoite",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "painite",
+      "name": "Painite",
+      "aliases": [],
+      "wikiTitle": "Painite",
+      "manualPopularity": 1,
+      "redHerring": true
+    },
+    {
+      "id": "taaffeite",
+      "name": "Taaffeite",
+      "aliases": [],
+      "wikiTitle": "Taaffeite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "larimar",
+      "name": "Larimar",
+      "aliases": [],
+      "wikiTitle": "Larimar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ammolite",
+      "name": "Ammolite",
+      "aliases": [],
+      "wikiTitle": "Ammolite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hematite",
+      "name": "Hematite",
+      "aliases": [
+        "haematite"
+      ],
+      "wikiTitle": "Hematite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rhodolite",
+      "name": "Rhodolite",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "tsavorite",
+      "name": "Tsavorite",
+      "aliases": [],
+      "wikiTitle": "Tsavorite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "demantoid",
+      "name": "Demantoid",
+      "aliases": [],
+      "wikiTitle": "Demantoid",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kyanite",
+      "name": "Kyanite",
+      "aliases": [],
+      "wikiTitle": "Kyanite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "andalusite",
+      "name": "Andalusite",
+      "aliases": [],
+      "wikiTitle": "Andalusite",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sphene",
+      "name": "Sphene",
+      "aliases": [
+        "titanite"
+      ],
+      "wikiTitle": "Titanite",
+      "manualPopularity": 1
+    }
+  ]
+}

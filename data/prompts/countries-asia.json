@@ -1,0 +1,392 @@
+{
+  "id": "countries-asia",
+  "text": "Name a country in Asia",
+  "category": "geography",
+  "notes": "UN members and observer states, plus Taiwan. Transcontinental countries count.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "china",
+      "name": "China",
+      "aliases": [
+        "prc",
+        "peoples republic of china"
+      ],
+      "wikiTitle": "China",
+      "manualPopularity": 5
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "aliases": [],
+      "wikiTitle": "Japan",
+      "manualPopularity": 5
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "aliases": [],
+      "wikiTitle": "India",
+      "manualPopularity": 5
+    },
+    {
+      "id": "south-korea",
+      "name": "South Korea",
+      "aliases": [
+        "korea",
+        "republic of korea"
+      ],
+      "wikiTitle": "South Korea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "north-korea",
+      "name": "North Korea",
+      "aliases": [
+        "dprk"
+      ],
+      "wikiTitle": "North Korea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mongolia",
+      "name": "Mongolia",
+      "aliases": [],
+      "wikiTitle": "Mongolia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "aliases": [],
+      "wikiTitle": "Taiwan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam",
+      "aliases": [
+        "viet nam"
+      ],
+      "wikiTitle": "Vietnam",
+      "manualPopularity": 5
+    },
+    {
+      "id": "thailand",
+      "name": "Thailand",
+      "aliases": [],
+      "wikiTitle": "Thailand",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cambodia",
+      "name": "Cambodia",
+      "aliases": [],
+      "wikiTitle": "Cambodia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "laos",
+      "name": "Laos",
+      "aliases": [],
+      "wikiTitle": "Laos",
+      "manualPopularity": 3
+    },
+    {
+      "id": "myanmar",
+      "name": "Myanmar",
+      "aliases": [
+        "burma"
+      ],
+      "wikiTitle": "Myanmar",
+      "manualPopularity": 3
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia",
+      "aliases": [],
+      "wikiTitle": "Malaysia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "aliases": [],
+      "wikiTitle": "Singapore",
+      "manualPopularity": 4
+    },
+    {
+      "id": "indonesia",
+      "name": "Indonesia",
+      "aliases": [],
+      "wikiTitle": "Indonesia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "philippines",
+      "name": "Philippines",
+      "aliases": [],
+      "wikiTitle": "Philippines",
+      "manualPopularity": 4
+    },
+    {
+      "id": "brunei",
+      "name": "Brunei",
+      "aliases": [],
+      "wikiTitle": "Brunei",
+      "manualPopularity": 2
+    },
+    {
+      "id": "east-timor",
+      "name": "East Timor",
+      "aliases": [
+        "timor leste"
+      ],
+      "wikiTitle": "East Timor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bangladesh",
+      "name": "Bangladesh",
+      "aliases": [],
+      "wikiTitle": "Bangladesh",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bhutan",
+      "name": "Bhutan",
+      "aliases": [],
+      "wikiTitle": "Bhutan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nepal",
+      "name": "Nepal",
+      "aliases": [],
+      "wikiTitle": "Nepal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sri-lanka",
+      "name": "Sri Lanka",
+      "aliases": [],
+      "wikiTitle": "Sri Lanka",
+      "manualPopularity": 4
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "aliases": [],
+      "wikiTitle": "Maldives",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "aliases": [],
+      "wikiTitle": "Pakistan",
+      "manualPopularity": 5
+    },
+    {
+      "id": "afghanistan",
+      "name": "Afghanistan",
+      "aliases": [],
+      "wikiTitle": "Afghanistan",
+      "manualPopularity": 5
+    },
+    {
+      "id": "iran",
+      "name": "Iran",
+      "aliases": [],
+      "wikiTitle": "Iran",
+      "manualPopularity": 5
+    },
+    {
+      "id": "iraq",
+      "name": "Iraq",
+      "aliases": [],
+      "wikiTitle": "Iraq",
+      "manualPopularity": 5
+    },
+    {
+      "id": "syria",
+      "name": "Syria",
+      "aliases": [],
+      "wikiTitle": "Syria",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lebanon",
+      "name": "Lebanon",
+      "aliases": [],
+      "wikiTitle": "Lebanon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "aliases": [],
+      "wikiTitle": "Jordan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "aliases": [],
+      "wikiTitle": "Israel",
+      "manualPopularity": 5
+    },
+    {
+      "id": "state-of-palestine",
+      "name": "State of Palestine",
+      "aliases": [
+        "palestine"
+      ],
+      "wikiTitle": "State of Palestine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "aliases": [],
+      "wikiTitle": "Saudi Arabia",
+      "manualPopularity": 5
+    },
+    {
+      "id": "yemen",
+      "name": "Yemen",
+      "aliases": [],
+      "wikiTitle": "Yemen",
+      "manualPopularity": 4
+    },
+    {
+      "id": "oman",
+      "name": "Oman",
+      "aliases": [],
+      "wikiTitle": "Oman",
+      "manualPopularity": 3
+    },
+    {
+      "id": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "aliases": [
+        "uae",
+        "emirates"
+      ],
+      "wikiTitle": "United Arab Emirates",
+      "manualPopularity": 4
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar",
+      "aliases": [],
+      "wikiTitle": "Qatar",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bahrain",
+      "name": "Bahrain",
+      "aliases": [],
+      "wikiTitle": "Bahrain",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kuwait",
+      "name": "Kuwait",
+      "aliases": [],
+      "wikiTitle": "Kuwait",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "aliases": [],
+      "wikiTitle": "Kazakhstan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "uzbekistan",
+      "name": "Uzbekistan",
+      "aliases": [],
+      "wikiTitle": "Uzbekistan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "turkmenistan",
+      "name": "Turkmenistan",
+      "aliases": [],
+      "wikiTitle": "Turkmenistan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "aliases": [
+        "kyrgyz republic"
+      ],
+      "wikiTitle": "Kyrgyzstan",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "tajikistan",
+      "name": "Tajikistan",
+      "aliases": [],
+      "wikiTitle": "Tajikistan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "aliases": [
+        "russian federation"
+      ],
+      "wikiTitle": "Russia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "aliases": [
+        "turkiye"
+      ],
+      "wikiTitle": "Turkey",
+      "manualPopularity": 4
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "aliases": [],
+      "wikiTitle": "Georgia (country)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "aliases": [],
+      "wikiTitle": "Armenia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Azerbaijan",
+      "aliases": [],
+      "wikiTitle": "Azerbaijan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus",
+      "aliases": [],
+      "wikiTitle": "Cyprus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "aliases": [],
+      "wikiTitle": "Egypt",
+      "manualPopularity": 2
+    }
+  ]
+}

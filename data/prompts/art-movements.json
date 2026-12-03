@@ -1,0 +1,537 @@
+{
+  "id": "art-movements",
+  "text": "Name an art movement",
+  "category": "art",
+  "answers": [
+    {
+      "id": "impressionism",
+      "name": "Impressionism",
+      "aliases": [],
+      "wikiTitle": "Impressionism",
+      "manualPopularity": 5
+    },
+    {
+      "id": "post-impressionism",
+      "name": "Post-Impressionism",
+      "aliases": [
+        "post impressionism"
+      ],
+      "wikiTitle": "Post-Impressionism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cubism",
+      "name": "Cubism",
+      "aliases": [],
+      "wikiTitle": "Cubism",
+      "manualPopularity": 5
+    },
+    {
+      "id": "surrealism",
+      "name": "Surrealism",
+      "aliases": [],
+      "wikiTitle": "Surrealism",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dada",
+      "name": "Dada",
+      "aliases": [
+        "dadaism"
+      ],
+      "wikiTitle": "Dada",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pop-art",
+      "name": "Pop Art",
+      "aliases": [],
+      "wikiTitle": "Pop Art",
+      "manualPopularity": 5
+    },
+    {
+      "id": "abstract-expressionism",
+      "name": "Abstract Expressionism",
+      "aliases": [],
+      "wikiTitle": "Abstract Expressionism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "expressionism",
+      "name": "Expressionism",
+      "aliases": [],
+      "wikiTitle": "Expressionism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fauvism",
+      "name": "Fauvism",
+      "aliases": [
+        "fauves",
+        "les fauves"
+      ],
+      "wikiTitle": "Fauvism",
+      "manualPopularity": 2
+    },
+    {
+      "id": "futurism",
+      "name": "Futurism",
+      "aliases": [],
+      "wikiTitle": "Futurism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "art-nouveau",
+      "name": "Art Nouveau",
+      "aliases": [
+        "jugendstil"
+      ],
+      "wikiTitle": "Art Nouveau",
+      "manualPopularity": 4
+    },
+    {
+      "id": "art-deco",
+      "name": "Art Deco",
+      "aliases": [],
+      "wikiTitle": "Art Deco",
+      "manualPopularity": 4
+    },
+    {
+      "id": "baroque",
+      "name": "Baroque",
+      "aliases": [],
+      "wikiTitle": "Baroque",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rococo",
+      "name": "Rococo",
+      "aliases": [],
+      "wikiTitle": "Rococo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance",
+      "aliases": [
+        "renaissance art"
+      ],
+      "wikiTitle": "Renaissance art",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mannerism",
+      "name": "Mannerism",
+      "aliases": [],
+      "wikiTitle": "Mannerism",
+      "manualPopularity": 2
+    },
+    {
+      "id": "romanticism",
+      "name": "Romanticism",
+      "aliases": [],
+      "wikiTitle": "Romanticism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "realism",
+      "name": "Realism",
+      "aliases": [],
+      "wikiTitle": "Realism (art movement)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "neoclassicism",
+      "name": "Neoclassicism",
+      "aliases": [
+        "neoclassical"
+      ],
+      "wikiTitle": "Neoclassicism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "minimalism",
+      "name": "Minimalism",
+      "aliases": [
+        "minimal art"
+      ],
+      "wikiTitle": "Minimalism (visual arts)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "conceptual-art",
+      "name": "Conceptual Art",
+      "aliases": [],
+      "wikiTitle": "Conceptual Art",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bauhaus",
+      "name": "Bauhaus",
+      "aliases": [],
+      "wikiTitle": "Bauhaus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "de-stijl",
+      "name": "De Stijl",
+      "aliases": [
+        "neoplasticism"
+      ],
+      "wikiTitle": "De Stijl",
+      "manualPopularity": 2
+    },
+    {
+      "id": "constructivism",
+      "name": "Constructivism",
+      "aliases": [],
+      "wikiTitle": "Constructivism (art)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "suprematism",
+      "name": "Suprematism",
+      "aliases": [],
+      "wikiTitle": "Suprematism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pointillism",
+      "name": "Pointillism",
+      "aliases": [],
+      "wikiTitle": "Pointillism",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pre-raphaelite-brotherhood",
+      "name": "Pre-Raphaelite Brotherhood",
+      "aliases": [
+        "pre-raphaelites",
+        "pre raphaelites",
+        "pre-raphaelitism"
+      ],
+      "wikiTitle": "Pre-Raphaelite Brotherhood",
+      "manualPopularity": 2
+    },
+    {
+      "id": "symbolism",
+      "name": "Symbolism",
+      "aliases": [],
+      "wikiTitle": "Symbolism (arts)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "op-art",
+      "name": "Op Art",
+      "aliases": [
+        "optical art"
+      ],
+      "wikiTitle": "Op Art",
+      "manualPopularity": 2
+    },
+    {
+      "id": "street-art",
+      "name": "Street Art",
+      "aliases": [],
+      "wikiTitle": "Street Art",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gothic-art",
+      "name": "Gothic Art",
+      "aliases": [
+        "gothic"
+      ],
+      "wikiTitle": "Gothic Art",
+      "manualPopularity": 2
+    },
+    {
+      "id": "byzantine-art",
+      "name": "Byzantine Art",
+      "aliases": [],
+      "wikiTitle": "Byzantine Art",
+      "manualPopularity": 2
+    },
+    {
+      "id": "neo-expressionism",
+      "name": "Neo-expressionism",
+      "aliases": [],
+      "wikiTitle": "Neo-expressionism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "photorealism",
+      "name": "Photorealism",
+      "aliases": [],
+      "wikiTitle": "Photorealism",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hyperrealism",
+      "name": "Hyperrealism",
+      "aliases": [],
+      "wikiTitle": "Hyperrealism (visual arts)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "land-art",
+      "name": "Land Art",
+      "aliases": [
+        "earth art",
+        "earthworks"
+      ],
+      "wikiTitle": "Land Art",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fluxus",
+      "name": "Fluxus",
+      "aliases": [],
+      "wikiTitle": "Fluxus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arte-povera",
+      "name": "Arte Povera",
+      "aliases": [],
+      "wikiTitle": "Arte Povera",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vorticism",
+      "name": "Vorticism",
+      "aliases": [],
+      "wikiTitle": "Vorticism",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "der-blaue-reiter",
+      "name": "Der Blaue Reiter",
+      "aliases": [
+        "blue rider",
+        "the blue rider"
+      ],
+      "wikiTitle": "Der Blaue Reiter",
+      "manualPopularity": 1
+    },
+    {
+      "id": "die-brucke",
+      "name": "Die Brücke",
+      "aliases": [
+        "die brucke",
+        "the bridge"
+      ],
+      "wikiTitle": "Die Brücke",
+      "manualPopularity": 1
+    },
+    {
+      "id": "orphism",
+      "name": "Orphism",
+      "aliases": [],
+      "wikiTitle": "Orphism (art)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "precisionism",
+      "name": "Precisionism",
+      "aliases": [],
+      "wikiTitle": "Precisionism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "harlem-renaissance",
+      "name": "Harlem Renaissance",
+      "aliases": [],
+      "wikiTitle": "Harlem Renaissance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hudson-river-school",
+      "name": "Hudson River School",
+      "aliases": [],
+      "wikiTitle": "Hudson River School",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ashcan-school",
+      "name": "Ashcan School",
+      "aliases": [],
+      "wikiTitle": "Ashcan School",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tonalism",
+      "name": "Tonalism",
+      "aliases": [],
+      "wikiTitle": "Tonalism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "naive-art",
+      "name": "Naïve Art",
+      "aliases": [
+        "naive art"
+      ],
+      "wikiTitle": "Naïve Art",
+      "manualPopularity": 1
+    },
+    {
+      "id": "outsider-art",
+      "name": "Outsider Art",
+      "aliases": [
+        "art brut"
+      ],
+      "wikiTitle": "Outsider Art",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lowbrow",
+      "name": "Lowbrow",
+      "aliases": [],
+      "wikiTitle": "Lowbrow (art movement)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kinetic-art",
+      "name": "Kinetic Art",
+      "aliases": [],
+      "wikiTitle": "Kinetic Art",
+      "manualPopularity": 1
+    },
+    {
+      "id": "performance-art",
+      "name": "Performance Art",
+      "aliases": [],
+      "wikiTitle": "Performance Art",
+      "manualPopularity": 2
+    },
+    {
+      "id": "young-british-artists",
+      "name": "Young British Artists",
+      "aliases": [
+        "yba",
+        "ybas"
+      ],
+      "wikiTitle": "Young British Artists",
+      "manualPopularity": 1
+    },
+    {
+      "id": "les-nabis",
+      "name": "Les Nabis",
+      "aliases": [
+        "nabis"
+      ],
+      "wikiTitle": "Les Nabis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "barbizon-school",
+      "name": "Barbizon School",
+      "aliases": [],
+      "wikiTitle": "Barbizon School",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aestheticism",
+      "name": "Aestheticism",
+      "aliases": [],
+      "wikiTitle": "Aestheticism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arts-and-crafts-movement",
+      "name": "Arts and Crafts Movement",
+      "aliases": [
+        "arts and crafts"
+      ],
+      "wikiTitle": "Arts and Crafts Movement",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vienna-secession",
+      "name": "Vienna Secession",
+      "aliases": [],
+      "wikiTitle": "Vienna Secession",
+      "manualPopularity": 1
+    },
+    {
+      "id": "neo-impressionism",
+      "name": "Neo-impressionism",
+      "aliases": [],
+      "wikiTitle": "Neo-impressionism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rayonism",
+      "name": "Rayonism",
+      "aliases": [],
+      "wikiTitle": "Rayonism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tachisme",
+      "name": "Tachisme",
+      "aliases": [],
+      "wikiTitle": "Tachisme",
+      "manualPopularity": 1
+    },
+    {
+      "id": "color-field",
+      "name": "Color Field",
+      "aliases": [
+        "colour field"
+      ],
+      "wikiTitle": "Color Field",
+      "manualPopularity": 1
+    },
+    {
+      "id": "postmodernism",
+      "name": "Postmodernism",
+      "aliases": [
+        "postmodern art"
+      ],
+      "wikiTitle": "Postmodernism",
+      "manualPopularity": 2
+    },
+    {
+      "id": "superflat",
+      "name": "Superflat",
+      "aliases": [],
+      "wikiTitle": "Superflat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stuckism",
+      "name": "Stuckism",
+      "aliases": [],
+      "wikiTitle": "Stuckism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "socialist-realism",
+      "name": "Socialist Realism",
+      "aliases": [],
+      "wikiTitle": "Socialist Realism",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mexican-muralism",
+      "name": "Mexican Muralism",
+      "aliases": [
+        "muralism"
+      ],
+      "wikiTitle": "Mexican Muralism",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ukiyo-e",
+      "name": "Ukiyo-e",
+      "aliases": [
+        "ukiyoe"
+      ],
+      "wikiTitle": "Ukiyo-e",
+      "manualPopularity": 2
+    }
+  ]
+}

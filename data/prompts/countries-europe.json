@@ -1,0 +1,389 @@
+{
+  "id": "countries-europe",
+  "text": "Name a country in Europe",
+  "category": "geography",
+  "notes": "Sovereign states, including transcontinental ones like Russia and Turkey.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "france",
+      "name": "France",
+      "aliases": [],
+      "wikiTitle": "France",
+      "manualPopularity": 5
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "aliases": [],
+      "wikiTitle": "Germany",
+      "manualPopularity": 5
+    },
+    {
+      "id": "italy",
+      "name": "Italy",
+      "aliases": [],
+      "wikiTitle": "Italy",
+      "manualPopularity": 5
+    },
+    {
+      "id": "spain",
+      "name": "Spain",
+      "aliases": [],
+      "wikiTitle": "Spain",
+      "manualPopularity": 5
+    },
+    {
+      "id": "united-kingdom",
+      "name": "United Kingdom",
+      "aliases": [
+        "uk",
+        "great britain",
+        "britain"
+      ],
+      "wikiTitle": "United Kingdom",
+      "manualPopularity": 5
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "aliases": [],
+      "wikiTitle": "Portugal",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "aliases": [
+        "republic of ireland",
+        "eire"
+      ],
+      "wikiTitle": "Republic of Ireland",
+      "manualPopularity": 5
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "aliases": [
+        "holland"
+      ],
+      "wikiTitle": "Netherlands",
+      "manualPopularity": 5
+    },
+    {
+      "id": "belgium",
+      "name": "Belgium",
+      "aliases": [],
+      "wikiTitle": "Belgium",
+      "manualPopularity": 4
+    },
+    {
+      "id": "luxembourg",
+      "name": "Luxembourg",
+      "aliases": [],
+      "wikiTitle": "Luxembourg",
+      "manualPopularity": 4
+    },
+    {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "aliases": [],
+      "wikiTitle": "Switzerland",
+      "manualPopularity": 5
+    },
+    {
+      "id": "austria",
+      "name": "Austria",
+      "aliases": [],
+      "wikiTitle": "Austria",
+      "manualPopularity": 4
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "aliases": [],
+      "wikiTitle": "Poland",
+      "manualPopularity": 5
+    },
+    {
+      "id": "czech-republic",
+      "name": "Czech Republic",
+      "aliases": [
+        "czechia"
+      ],
+      "wikiTitle": "Czech Republic",
+      "manualPopularity": 4
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "aliases": [],
+      "wikiTitle": "Slovakia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hungary",
+      "name": "Hungary",
+      "aliases": [],
+      "wikiTitle": "Hungary",
+      "manualPopularity": 4
+    },
+    {
+      "id": "slovenia",
+      "name": "Slovenia",
+      "aliases": [],
+      "wikiTitle": "Slovenia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "croatia",
+      "name": "Croatia",
+      "aliases": [],
+      "wikiTitle": "Croatia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bosnia-and-herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "aliases": [
+        "bosnia"
+      ],
+      "wikiTitle": "Bosnia and Herzegovina",
+      "manualPopularity": 3
+    },
+    {
+      "id": "serbia",
+      "name": "Serbia",
+      "aliases": [],
+      "wikiTitle": "Serbia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "montenegro",
+      "name": "Montenegro",
+      "aliases": [],
+      "wikiTitle": "Montenegro",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kosovo",
+      "name": "Kosovo",
+      "aliases": [],
+      "wikiTitle": "Kosovo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "albania",
+      "name": "Albania",
+      "aliases": [],
+      "wikiTitle": "Albania",
+      "manualPopularity": 3
+    },
+    {
+      "id": "north-macedonia",
+      "name": "North Macedonia",
+      "aliases": [
+        "macedonia"
+      ],
+      "wikiTitle": "North Macedonia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "greece",
+      "name": "Greece",
+      "aliases": [],
+      "wikiTitle": "Greece",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bulgaria",
+      "name": "Bulgaria",
+      "aliases": [],
+      "wikiTitle": "Bulgaria",
+      "manualPopularity": 3
+    },
+    {
+      "id": "romania",
+      "name": "Romania",
+      "aliases": [],
+      "wikiTitle": "Romania",
+      "manualPopularity": 4
+    },
+    {
+      "id": "moldova",
+      "name": "Moldova",
+      "aliases": [],
+      "wikiTitle": "Moldova",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "aliases": [],
+      "wikiTitle": "Ukraine",
+      "manualPopularity": 5
+    },
+    {
+      "id": "belarus",
+      "name": "Belarus",
+      "aliases": [],
+      "wikiTitle": "Belarus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "aliases": [
+        "russian federation"
+      ],
+      "wikiTitle": "Russia",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lithuania",
+      "name": "Lithuania",
+      "aliases": [],
+      "wikiTitle": "Lithuania",
+      "manualPopularity": 3
+    },
+    {
+      "id": "latvia",
+      "name": "Latvia",
+      "aliases": [],
+      "wikiTitle": "Latvia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "estonia",
+      "name": "Estonia",
+      "aliases": [],
+      "wikiTitle": "Estonia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "finland",
+      "name": "Finland",
+      "aliases": [],
+      "wikiTitle": "Finland",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sweden",
+      "name": "Sweden",
+      "aliases": [],
+      "wikiTitle": "Sweden",
+      "manualPopularity": 5
+    },
+    {
+      "id": "norway",
+      "name": "Norway",
+      "aliases": [],
+      "wikiTitle": "Norway",
+      "manualPopularity": 5
+    },
+    {
+      "id": "denmark",
+      "name": "Denmark",
+      "aliases": [],
+      "wikiTitle": "Denmark",
+      "manualPopularity": 5
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "aliases": [],
+      "wikiTitle": "Iceland",
+      "manualPopularity": 4
+    },
+    {
+      "id": "malta",
+      "name": "Malta",
+      "aliases": [],
+      "wikiTitle": "Malta",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cyprus",
+      "name": "Cyprus",
+      "aliases": [],
+      "wikiTitle": "Cyprus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "andorra",
+      "name": "Andorra",
+      "aliases": [],
+      "wikiTitle": "Andorra",
+      "manualPopularity": 3
+    },
+    {
+      "id": "monaco",
+      "name": "Monaco",
+      "aliases": [],
+      "wikiTitle": "Monaco",
+      "manualPopularity": 4
+    },
+    {
+      "id": "liechtenstein",
+      "name": "Liechtenstein",
+      "aliases": [],
+      "wikiTitle": "Liechtenstein",
+      "manualPopularity": 3,
+      "pearl": true
+    },
+    {
+      "id": "san-marino",
+      "name": "San Marino",
+      "aliases": [],
+      "wikiTitle": "San Marino",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vatican-city",
+      "name": "Vatican City",
+      "aliases": [
+        "vatican",
+        "holy see"
+      ],
+      "wikiTitle": "Vatican City",
+      "manualPopularity": 4
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "aliases": [
+        "turkiye"
+      ],
+      "wikiTitle": "Turkey",
+      "manualPopularity": 4
+    },
+    {
+      "id": "georgia",
+      "name": "Georgia",
+      "aliases": [],
+      "wikiTitle": "Georgia (country)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "armenia",
+      "name": "Armenia",
+      "aliases": [],
+      "wikiTitle": "Armenia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Azerbaijan",
+      "aliases": [],
+      "wikiTitle": "Azerbaijan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Kazakhstan",
+      "aliases": [],
+      "wikiTitle": "Kazakhstan",
+      "manualPopularity": 2
+    }
+  ]
+}

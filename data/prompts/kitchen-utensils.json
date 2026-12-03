@@ -1,0 +1,506 @@
+{
+  "id": "kitchen-utensils",
+  "text": "Name a kitchen utensil",
+  "category": "household",
+  "notes": "Hand-held kitchen tools and gadgets, including cutlery. Not appliances.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "spatula",
+      "name": "Spatula",
+      "aliases": [
+        "turner",
+        "fish slice"
+      ],
+      "wikiTitle": "Spatula",
+      "manualPopularity": 5
+    },
+    {
+      "id": "whisk",
+      "name": "Whisk",
+      "aliases": [],
+      "wikiTitle": "Whisk",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ladle",
+      "name": "Ladle",
+      "aliases": [],
+      "wikiTitle": "Ladle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tongs",
+      "name": "Tongs",
+      "aliases": [],
+      "wikiTitle": "Tongs",
+      "manualPopularity": 4
+    },
+    {
+      "id": "peeler",
+      "name": "Peeler",
+      "aliases": [
+        "vegetable peeler",
+        "potato peeler"
+      ],
+      "wikiTitle": "Peeler",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grater",
+      "name": "Grater",
+      "aliases": [
+        "cheese grater"
+      ],
+      "wikiTitle": "Grater",
+      "manualPopularity": 4
+    },
+    {
+      "id": "colander",
+      "name": "Colander",
+      "aliases": [],
+      "wikiTitle": "Colander",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sieve",
+      "name": "Sieve",
+      "aliases": [
+        "strainer"
+      ],
+      "wikiTitle": "Sieve",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rolling-pin",
+      "name": "Rolling Pin",
+      "aliases": [],
+      "wikiTitle": "Rolling Pin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "can-opener",
+      "name": "Can Opener",
+      "aliases": [
+        "tin opener"
+      ],
+      "wikiTitle": "Can Opener",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bottle-opener",
+      "name": "Bottle Opener",
+      "aliases": [],
+      "wikiTitle": "Bottle Opener",
+      "manualPopularity": 3
+    },
+    {
+      "id": "corkscrew",
+      "name": "Corkscrew",
+      "aliases": [],
+      "wikiTitle": "Corkscrew",
+      "manualPopularity": 3
+    },
+    {
+      "id": "garlic-press",
+      "name": "Garlic Press",
+      "aliases": [],
+      "wikiTitle": "Garlic Press",
+      "manualPopularity": 3
+    },
+    {
+      "id": "potato-masher",
+      "name": "Potato Masher",
+      "aliases": [
+        "masher"
+      ],
+      "wikiTitle": "Potato Masher",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wooden-spoon",
+      "name": "Wooden Spoon",
+      "aliases": [],
+      "wikiTitle": "Wooden Spoon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "slotted-spoon",
+      "name": "Slotted Spoon",
+      "aliases": [],
+      "wikiTitle": "Slotted Spoon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "measuring-cup",
+      "name": "Measuring Cup",
+      "aliases": [
+        "measuring jug"
+      ],
+      "wikiTitle": "Measuring Cup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "measuring-spoon",
+      "name": "Measuring Spoon",
+      "aliases": [
+        "measuring spoons"
+      ],
+      "wikiTitle": "Measuring Spoon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mixing-bowl",
+      "name": "Mixing Bowl",
+      "aliases": [
+        "bowl"
+      ],
+      "wikiTitle": "Mixing Bowl",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cutting-board",
+      "name": "Cutting Board",
+      "aliases": [
+        "chopping board"
+      ],
+      "wikiTitle": "Cutting Board",
+      "manualPopularity": 4
+    },
+    {
+      "id": "knife",
+      "name": "Knife",
+      "aliases": [
+        "chef's knife",
+        "chefs knife",
+        "kitchen knife"
+      ],
+      "wikiTitle": "Kitchen knife",
+      "manualPopularity": 5
+    },
+    {
+      "id": "paring-knife",
+      "name": "Paring Knife",
+      "aliases": [],
+      "wikiTitle": "Paring Knife",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bread-knife",
+      "name": "Bread Knife",
+      "aliases": [],
+      "wikiTitle": "Bread Knife",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cleaver",
+      "name": "Cleaver",
+      "aliases": [
+        "meat cleaver"
+      ],
+      "wikiTitle": "Cleaver",
+      "manualPopularity": 3
+    },
+    {
+      "id": "kitchen-scissors",
+      "name": "Kitchen Scissors",
+      "aliases": [
+        "kitchen shears"
+      ],
+      "wikiTitle": "Kitchen Scissors",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mortar-and-pestle",
+      "name": "Mortar and Pestle",
+      "aliases": [
+        "pestle and mortar",
+        "pestle",
+        "mortar"
+      ],
+      "wikiTitle": "Mortar and Pestle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pizza-cutter",
+      "name": "Pizza Cutter",
+      "aliases": [
+        "pizza wheel"
+      ],
+      "wikiTitle": "Pizza Cutter",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ice-cream-scoop",
+      "name": "Ice Cream Scoop",
+      "aliases": [],
+      "wikiTitle": "Ice Cream Scoop",
+      "manualPopularity": 3
+    },
+    {
+      "id": "melon-baller",
+      "name": "Melon Baller",
+      "aliases": [],
+      "wikiTitle": "Melon Baller",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zester",
+      "name": "Zester",
+      "aliases": [
+        "microplane",
+        "lemon zester"
+      ],
+      "wikiTitle": "Zester",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mandoline",
+      "name": "Mandoline",
+      "aliases": [
+        "mandolin slicer",
+        "mandoline slicer"
+      ],
+      "wikiTitle": "Mandoline",
+      "manualPopularity": 2
+    },
+    {
+      "id": "salad-spinner",
+      "name": "Salad Spinner",
+      "aliases": [],
+      "wikiTitle": "Salad Spinner",
+      "manualPopularity": 2
+    },
+    {
+      "id": "funnel",
+      "name": "Funnel",
+      "aliases": [],
+      "wikiTitle": "Funnel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "baster",
+      "name": "Baster",
+      "aliases": [
+        "turkey baster"
+      ],
+      "wikiTitle": "Baster",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pastry-brush",
+      "name": "Pastry Brush",
+      "aliases": [
+        "basting brush"
+      ],
+      "wikiTitle": "Pastry Brush",
+      "manualPopularity": 2
+    },
+    {
+      "id": "piping-bag",
+      "name": "Piping Bag",
+      "aliases": [
+        "pastry bag",
+        "icing bag"
+      ],
+      "wikiTitle": "Piping Bag",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cookie-cutter",
+      "name": "Cookie Cutter",
+      "aliases": [
+        "biscuit cutter"
+      ],
+      "wikiTitle": "Cookie Cutter",
+      "manualPopularity": 3
+    },
+    {
+      "id": "egg-slicer",
+      "name": "Egg Slicer",
+      "aliases": [],
+      "wikiTitle": "Egg Slicer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "apple-corer",
+      "name": "Apple Corer",
+      "aliases": [
+        "corer"
+      ],
+      "wikiTitle": "Apple Corer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nutcracker",
+      "name": "Nutcracker",
+      "aliases": [],
+      "wikiTitle": "Nutcracker",
+      "manualPopularity": 2
+    },
+    {
+      "id": "meat-tenderizer",
+      "name": "Meat Tenderizer",
+      "aliases": [
+        "meat mallet",
+        "tenderiser"
+      ],
+      "wikiTitle": "Meat tenderizer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "meat-thermometer",
+      "name": "Meat Thermometer",
+      "aliases": [
+        "kitchen thermometer",
+        "thermometer"
+      ],
+      "wikiTitle": "Meat thermometer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kitchen-timer",
+      "name": "Kitchen Timer",
+      "aliases": [
+        "egg timer",
+        "timer"
+      ],
+      "wikiTitle": "Egg timer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "honing-steel",
+      "name": "Honing Steel",
+      "aliases": [
+        "sharpening steel",
+        "knife steel"
+      ],
+      "wikiTitle": "Honing Steel",
+      "manualPopularity": 1
+    },
+    {
+      "id": "skewer",
+      "name": "Skewer",
+      "aliases": [],
+      "wikiTitle": "Skewer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "spider",
+      "name": "Spider",
+      "aliases": [
+        "spider strainer",
+        "skimmer"
+      ],
+      "wikiTitle": "Spider (cooking utensil)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chinois",
+      "name": "Chinois",
+      "aliases": [],
+      "wikiTitle": "Chinois",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mezzaluna",
+      "name": "Mezzaluna",
+      "aliases": [],
+      "wikiTitle": "Mezzaluna",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "oven-mitt",
+      "name": "Oven Mitt",
+      "aliases": [
+        "oven glove",
+        "oven gloves"
+      ],
+      "wikiTitle": "Oven Mitt",
+      "manualPopularity": 3
+    },
+    {
+      "id": "trivet",
+      "name": "Trivet",
+      "aliases": [],
+      "wikiTitle": "Trivet",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fork",
+      "name": "Fork",
+      "aliases": [],
+      "wikiTitle": "Fork",
+      "manualPopularity": 4
+    },
+    {
+      "id": "spoon",
+      "name": "Spoon",
+      "aliases": [],
+      "wikiTitle": "Spoon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chopsticks",
+      "name": "Chopsticks",
+      "aliases": [
+        "chopstick"
+      ],
+      "wikiTitle": "Chopsticks",
+      "manualPopularity": 4
+    },
+    {
+      "id": "spork",
+      "name": "Spork",
+      "aliases": [],
+      "wikiTitle": "Spork",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "ice-cube-tray",
+      "name": "Ice Cube Tray",
+      "aliases": [],
+      "wikiTitle": "Ice Cube Tray",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pastry-cutter",
+      "name": "Pastry Cutter",
+      "aliases": [
+        "pastry blender",
+        "dough cutter"
+      ],
+      "wikiTitle": "Pastry Cutter",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bench-scraper",
+      "name": "Bench Scraper",
+      "aliases": [
+        "dough scraper"
+      ],
+      "wikiTitle": "Bench Scraper",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lemon-squeezer",
+      "name": "Lemon Squeezer",
+      "aliases": [
+        "citrus press",
+        "juicer",
+        "citrus juicer"
+      ],
+      "wikiTitle": "Lemon Squeezer",
+      "manualPopularity": 2
+    },
+    {
+      "id": "butter-knife",
+      "name": "Butter Knife",
+      "aliases": [],
+      "wikiTitle": "Butter Knife",
+      "manualPopularity": 2
+    }
+  ]
+}

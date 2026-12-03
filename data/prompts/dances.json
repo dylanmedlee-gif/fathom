@@ -1,0 +1,621 @@
+{
+  "id": "dances",
+  "text": "Name a dance",
+  "category": "culture",
+  "answers": [
+    {
+      "id": "waltz",
+      "name": "Waltz",
+      "aliases": [],
+      "wikiTitle": "Waltz",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tango",
+      "name": "Tango",
+      "aliases": [],
+      "wikiTitle": "Tango",
+      "manualPopularity": 5
+    },
+    {
+      "id": "salsa",
+      "name": "Salsa",
+      "aliases": [],
+      "wikiTitle": "Salsa (dance)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "foxtrot",
+      "name": "Foxtrot",
+      "aliases": [],
+      "wikiTitle": "Foxtrot",
+      "manualPopularity": 4
+    },
+    {
+      "id": "quickstep",
+      "name": "Quickstep",
+      "aliases": [],
+      "wikiTitle": "Quickstep",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cha-cha-cha",
+      "name": "Cha-cha-cha",
+      "aliases": [
+        "cha cha",
+        "cha-cha",
+        "cha cha cha"
+      ],
+      "wikiTitle": "Cha-cha-cha (dance)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rumba",
+      "name": "Rumba",
+      "aliases": [],
+      "wikiTitle": "Rumba",
+      "manualPopularity": 3
+    },
+    {
+      "id": "samba",
+      "name": "Samba",
+      "aliases": [],
+      "wikiTitle": "Samba (ballroom dance)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "paso-doble",
+      "name": "Paso Doble",
+      "aliases": [
+        "pasodoble"
+      ],
+      "wikiTitle": "Paso Doble",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jive",
+      "name": "Jive",
+      "aliases": [],
+      "wikiTitle": "Jive (dance)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ballet",
+      "name": "Ballet",
+      "aliases": [],
+      "wikiTitle": "Ballet",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tap-dance",
+      "name": "Tap Dance",
+      "aliases": [
+        "tap",
+        "tap dancing"
+      ],
+      "wikiTitle": "Tap Dance",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jazz-dance",
+      "name": "Jazz Dance",
+      "aliases": [
+        "jazz"
+      ],
+      "wikiTitle": "Jazz Dance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hip-hop-dance",
+      "name": "Hip Hop Dance",
+      "aliases": [
+        "hip hop",
+        "hip-hop"
+      ],
+      "wikiTitle": "Hip-hop dance",
+      "manualPopularity": 3
+    },
+    {
+      "id": "breakdancing",
+      "name": "Breakdancing",
+      "aliases": [
+        "breaking",
+        "b-boying",
+        "breakdance"
+      ],
+      "wikiTitle": "Breakdancing",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swing",
+      "name": "Swing",
+      "aliases": [
+        "swing dance"
+      ],
+      "wikiTitle": "Swing (dance)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lindy-hop",
+      "name": "Lindy Hop",
+      "aliases": [
+        "lindy"
+      ],
+      "wikiTitle": "Lindy Hop",
+      "manualPopularity": 2
+    },
+    {
+      "id": "charleston",
+      "name": "Charleston",
+      "aliases": [],
+      "wikiTitle": "Charleston (dance)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jitterbug",
+      "name": "Jitterbug",
+      "aliases": [],
+      "wikiTitle": "Jitterbug",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bachata",
+      "name": "Bachata",
+      "aliases": [],
+      "wikiTitle": "Bachata (dance)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "merengue",
+      "name": "Merengue",
+      "aliases": [],
+      "wikiTitle": "Merengue (dance)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "flamenco",
+      "name": "Flamenco",
+      "aliases": [],
+      "wikiTitle": "Flamenco",
+      "manualPopularity": 4
+    },
+    {
+      "id": "polka",
+      "name": "Polka",
+      "aliases": [],
+      "wikiTitle": "Polka",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mazurka",
+      "name": "Mazurka",
+      "aliases": [],
+      "wikiTitle": "Mazurka",
+      "manualPopularity": 2
+    },
+    {
+      "id": "polonaise",
+      "name": "Polonaise",
+      "aliases": [],
+      "wikiTitle": "Polonaise",
+      "manualPopularity": 1
+    },
+    {
+      "id": "minuet",
+      "name": "Minuet",
+      "aliases": [],
+      "wikiTitle": "Minuet",
+      "manualPopularity": 2
+    },
+    {
+      "id": "quadrille",
+      "name": "Quadrille",
+      "aliases": [],
+      "wikiTitle": "Quadrille",
+      "manualPopularity": 1
+    },
+    {
+      "id": "square-dance",
+      "name": "Square Dance",
+      "aliases": [],
+      "wikiTitle": "Square Dance",
+      "manualPopularity": 3
+    },
+    {
+      "id": "line-dance",
+      "name": "Line Dance",
+      "aliases": [
+        "line dancing"
+      ],
+      "wikiTitle": "Line dance",
+      "manualPopularity": 3
+    },
+    {
+      "id": "irish-dance",
+      "name": "Irish Dance",
+      "aliases": [
+        "irish dancing",
+        "irish step dance",
+        "riverdance"
+      ],
+      "wikiTitle": "Irish dance",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jig",
+      "name": "Jig",
+      "aliases": [],
+      "wikiTitle": "Jig",
+      "manualPopularity": 2
+    },
+    {
+      "id": "reel",
+      "name": "Reel",
+      "aliases": [],
+      "wikiTitle": "Reel (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hornpipe",
+      "name": "Hornpipe",
+      "aliases": [],
+      "wikiTitle": "Hornpipe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "belly-dance",
+      "name": "Belly Dance",
+      "aliases": [
+        "belly dancing"
+      ],
+      "wikiTitle": "Belly Dance",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bhangra",
+      "name": "Bhangra",
+      "aliases": [],
+      "wikiTitle": "Bhangra (dance)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kathak",
+      "name": "Kathak",
+      "aliases": [],
+      "wikiTitle": "Kathak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bharatanatyam",
+      "name": "Bharatanatyam",
+      "aliases": [],
+      "wikiTitle": "Bharatanatyam",
+      "manualPopularity": 1
+    },
+    {
+      "id": "odissi",
+      "name": "Odissi",
+      "aliases": [],
+      "wikiTitle": "Odissi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kuchipudi",
+      "name": "Kuchipudi",
+      "aliases": [],
+      "wikiTitle": "Kuchipudi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hula",
+      "name": "Hula",
+      "aliases": [],
+      "wikiTitle": "Hula",
+      "manualPopularity": 3
+    },
+    {
+      "id": "haka",
+      "name": "Haka",
+      "aliases": [],
+      "wikiTitle": "Haka",
+      "manualPopularity": 3
+    },
+    {
+      "id": "capoeira",
+      "name": "Capoeira",
+      "aliases": [],
+      "wikiTitle": "Capoeira",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lambada",
+      "name": "Lambada",
+      "aliases": [],
+      "wikiTitle": "Lambada",
+      "manualPopularity": 2
+    },
+    {
+      "id": "macarena",
+      "name": "Macarena",
+      "aliases": [],
+      "wikiTitle": "Macarena",
+      "manualPopularity": 3
+    },
+    {
+      "id": "the-twist",
+      "name": "The Twist",
+      "aliases": [
+        "twist"
+      ],
+      "wikiTitle": "Twist (dance)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mashed-potato",
+      "name": "Mashed Potato",
+      "aliases": [],
+      "wikiTitle": "Mashed potato (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "electric-slide",
+      "name": "Electric Slide",
+      "aliases": [],
+      "wikiTitle": "Electric Slide",
+      "manualPopularity": 2
+    },
+    {
+      "id": "conga",
+      "name": "Conga",
+      "aliases": [],
+      "wikiTitle": "Conga line",
+      "manualPopularity": 2
+    },
+    {
+      "id": "limbo",
+      "name": "Limbo",
+      "aliases": [],
+      "wikiTitle": "Limbo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "can-can",
+      "name": "Can-can",
+      "aliases": [
+        "cancan",
+        "can can"
+      ],
+      "wikiTitle": "Can-can",
+      "manualPopularity": 3
+    },
+    {
+      "id": "morris-dance",
+      "name": "Morris Dance",
+      "aliases": [
+        "morris dancing"
+      ],
+      "wikiTitle": "Morris Dance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maypole-dance",
+      "name": "Maypole Dance",
+      "aliases": [
+        "maypole"
+      ],
+      "wikiTitle": "Maypole",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sirtaki",
+      "name": "Sirtaki",
+      "aliases": [],
+      "wikiTitle": "Sirtaki",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hora",
+      "name": "Hora",
+      "aliases": [],
+      "wikiTitle": "Hora (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tarantella",
+      "name": "Tarantella",
+      "aliases": [],
+      "wikiTitle": "Tarantella",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fandango",
+      "name": "Fandango",
+      "aliases": [],
+      "wikiTitle": "Fandango",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bolero",
+      "name": "Bolero",
+      "aliases": [],
+      "wikiTitle": "Bolero",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cumbia",
+      "name": "Cumbia",
+      "aliases": [],
+      "wikiTitle": "Cumbia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kizomba",
+      "name": "Kizomba",
+      "aliases": [],
+      "wikiTitle": "Kizomba",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zouk",
+      "name": "Zouk",
+      "aliases": [],
+      "wikiTitle": "Zouk",
+      "manualPopularity": 1
+    },
+    {
+      "id": "voguing",
+      "name": "Voguing",
+      "aliases": [
+        "vogue"
+      ],
+      "wikiTitle": "Voguing",
+      "manualPopularity": 2
+    },
+    {
+      "id": "krumping",
+      "name": "Krumping",
+      "aliases": [
+        "krump"
+      ],
+      "wikiTitle": "Krumping",
+      "manualPopularity": 1
+    },
+    {
+      "id": "popping",
+      "name": "Popping",
+      "aliases": [],
+      "wikiTitle": "Popping",
+      "manualPopularity": 1
+    },
+    {
+      "id": "locking",
+      "name": "Locking",
+      "aliases": [],
+      "wikiTitle": "Locking (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "twerking",
+      "name": "Twerking",
+      "aliases": [
+        "twerk"
+      ],
+      "wikiTitle": "Twerking",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shuffle",
+      "name": "Shuffle",
+      "aliases": [],
+      "wikiTitle": "Shuffle (dance)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "clogging",
+      "name": "Clogging",
+      "aliases": [
+        "clog dance"
+      ],
+      "wikiTitle": "Clogging",
+      "manualPopularity": 1
+    },
+    {
+      "id": "highland-fling",
+      "name": "Highland Fling",
+      "aliases": [
+        "highland dance"
+      ],
+      "wikiTitle": "Highland dance",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dabke",
+      "name": "Dabke",
+      "aliases": [],
+      "wikiTitle": "Dabke",
+      "manualPopularity": 1
+    },
+    {
+      "id": "viennese-waltz",
+      "name": "Viennese Waltz",
+      "aliases": [],
+      "wikiTitle": "Viennese Waltz",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mambo",
+      "name": "Mambo",
+      "aliases": [],
+      "wikiTitle": "Mambo (dance)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "the-hustle",
+      "name": "The Hustle",
+      "aliases": [
+        "hustle"
+      ],
+      "wikiTitle": "Hustle (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "balboa",
+      "name": "Balboa",
+      "aliases": [],
+      "wikiTitle": "Balboa (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "butoh",
+      "name": "Butoh",
+      "aliases": [],
+      "wikiTitle": "Butoh",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "kecak",
+      "name": "Kecak",
+      "aliases": [],
+      "wikiTitle": "Kecak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dragon-dance",
+      "name": "Dragon Dance",
+      "aliases": [],
+      "wikiTitle": "Dragon Dance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lion-dance",
+      "name": "Lion Dance",
+      "aliases": [],
+      "wikiTitle": "Lion Dance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "garba",
+      "name": "Garba",
+      "aliases": [],
+      "wikiTitle": "Garba (dance)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chicken-dance",
+      "name": "Chicken Dance",
+      "aliases": [],
+      "wikiTitle": "Chicken Dance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hokey-cokey",
+      "name": "Hokey Cokey",
+      "aliases": [
+        "hokey pokey"
+      ],
+      "wikiTitle": "Hokey Cokey",
+      "manualPopularity": 2
+    }
+  ]
+}

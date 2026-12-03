@@ -1,0 +1,552 @@
+{
+  "id": "lakes",
+  "text": "Name a lake",
+  "category": "geography",
+  "answers": [
+    {
+      "id": "lake-superior",
+      "name": "Lake Superior",
+      "aliases": [
+        "superior"
+      ],
+      "wikiTitle": "Lake Superior",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-michigan",
+      "name": "Lake Michigan",
+      "aliases": [
+        "michigan"
+      ],
+      "wikiTitle": "Lake Michigan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-huron",
+      "name": "Lake Huron",
+      "aliases": [
+        "huron"
+      ],
+      "wikiTitle": "Lake Huron",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-erie",
+      "name": "Lake Erie",
+      "aliases": [
+        "erie"
+      ],
+      "wikiTitle": "Lake Erie",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-ontario",
+      "name": "Lake Ontario",
+      "aliases": [
+        "ontario"
+      ],
+      "wikiTitle": "Lake Ontario",
+      "manualPopularity": 3
+    },
+    {
+      "id": "great-salt-lake",
+      "name": "Great Salt Lake",
+      "aliases": [],
+      "wikiTitle": "Great Salt Lake",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-tahoe",
+      "name": "Lake Tahoe",
+      "aliases": [
+        "tahoe"
+      ],
+      "wikiTitle": "Lake Tahoe",
+      "manualPopularity": 4
+    },
+    {
+      "id": "crater-lake",
+      "name": "Crater Lake",
+      "aliases": [],
+      "wikiTitle": "Crater Lake",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-okeechobee",
+      "name": "Lake Okeechobee",
+      "aliases": [
+        "okeechobee"
+      ],
+      "wikiTitle": "Lake Okeechobee",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-champlain",
+      "name": "Lake Champlain",
+      "aliases": [
+        "champlain"
+      ],
+      "wikiTitle": "Lake Champlain",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-mead",
+      "name": "Lake Mead",
+      "aliases": [
+        "mead"
+      ],
+      "wikiTitle": "Lake Mead",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-powell",
+      "name": "Lake Powell",
+      "aliases": [
+        "powell"
+      ],
+      "wikiTitle": "Lake Powell",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-placid",
+      "name": "Lake Placid",
+      "aliases": [],
+      "wikiTitle": "Lake Placid (lake)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-bear-lake",
+      "name": "Great Bear Lake",
+      "aliases": [],
+      "wikiTitle": "Great Bear Lake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "great-slave-lake",
+      "name": "Great Slave Lake",
+      "aliases": [],
+      "wikiTitle": "Great Slave Lake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-winnipeg",
+      "name": "Lake Winnipeg",
+      "aliases": [
+        "winnipeg"
+      ],
+      "wikiTitle": "Lake Winnipeg",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-louise",
+      "name": "Lake Louise",
+      "aliases": [],
+      "wikiTitle": "Lake Louise (Alberta)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-titicaca",
+      "name": "Lake Titicaca",
+      "aliases": [
+        "titicaca"
+      ],
+      "wikiTitle": "Lake Titicaca",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-nicaragua",
+      "name": "Lake Nicaragua",
+      "aliases": [
+        "cocibolca",
+        "lake cocibolca"
+      ],
+      "wikiTitle": "Lake Nicaragua",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-maracaibo",
+      "name": "Lake Maracaibo",
+      "aliases": [
+        "maracaibo"
+      ],
+      "wikiTitle": "Lake Maracaibo",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-victoria",
+      "name": "Lake Victoria",
+      "aliases": [
+        "victoria"
+      ],
+      "wikiTitle": "Lake Victoria",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-tanganyika",
+      "name": "Lake Tanganyika",
+      "aliases": [
+        "tanganyika"
+      ],
+      "wikiTitle": "Lake Tanganyika",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-malawi",
+      "name": "Lake Malawi",
+      "aliases": [
+        "lake nyasa",
+        "nyasa"
+      ],
+      "wikiTitle": "Lake Malawi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-chad",
+      "name": "Lake Chad",
+      "aliases": [],
+      "wikiTitle": "Lake Chad",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-turkana",
+      "name": "Lake Turkana",
+      "aliases": [
+        "turkana"
+      ],
+      "wikiTitle": "Lake Turkana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-volta",
+      "name": "Lake Volta",
+      "aliases": [],
+      "wikiTitle": "Lake Volta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-baikal",
+      "name": "Lake Baikal",
+      "aliases": [
+        "baikal"
+      ],
+      "wikiTitle": "Lake Baikal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "caspian-sea",
+      "name": "Caspian Sea",
+      "aliases": [
+        "caspian",
+        "lake caspian sea",
+        "lake caspian"
+      ],
+      "wikiTitle": "Caspian Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aral-sea",
+      "name": "Aral Sea",
+      "aliases": [
+        "aral",
+        "lake aral sea",
+        "lake aral"
+      ],
+      "wikiTitle": "Aral Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dead-sea",
+      "name": "Dead Sea",
+      "aliases": [
+        "lake dead sea"
+      ],
+      "wikiTitle": "Dead Sea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sea-of-galilee",
+      "name": "Sea of Galilee",
+      "aliases": [
+        "lake tiberias",
+        "kinneret",
+        "lake galilee",
+        "lake sea of galilee",
+        "lake kinneret"
+      ],
+      "wikiTitle": "Sea of Galilee",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-balkhash",
+      "name": "Lake Balkhash",
+      "aliases": [
+        "balkhash",
+        "balqash",
+        "lake balqash"
+      ],
+      "wikiTitle": "Lake Balkhash",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-issyk-kul",
+      "name": "Lake Issyk-Kul",
+      "aliases": [
+        "issyk kul",
+        "issyk-kul",
+        "lake issyk kul"
+      ],
+      "wikiTitle": "Issyk-Kul",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-geneva",
+      "name": "Lake Geneva",
+      "aliases": [
+        "lac leman",
+        "lac léman",
+        "lake lac leman",
+        "lake lac léman"
+      ],
+      "wikiTitle": "Lake Geneva",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-como",
+      "name": "Lake Como",
+      "aliases": [
+        "como"
+      ],
+      "wikiTitle": "Lake Como",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lake-garda",
+      "name": "Lake Garda",
+      "aliases": [
+        "garda"
+      ],
+      "wikiTitle": "Lake Garda",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-maggiore",
+      "name": "Lake Maggiore",
+      "aliases": [
+        "maggiore"
+      ],
+      "wikiTitle": "Lake Maggiore",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-lucerne",
+      "name": "Lake Lucerne",
+      "aliases": [
+        "lucerne"
+      ],
+      "wikiTitle": "Lake Lucerne",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-constance",
+      "name": "Lake Constance",
+      "aliases": [
+        "bodensee",
+        "lake bodensee"
+      ],
+      "wikiTitle": "Lake Constance",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-balaton",
+      "name": "Lake Balaton",
+      "aliases": [
+        "balaton"
+      ],
+      "wikiTitle": "Lake Balaton",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-ladoga",
+      "name": "Lake Ladoga",
+      "aliases": [
+        "ladoga"
+      ],
+      "wikiTitle": "Lake Ladoga",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-onega",
+      "name": "Lake Onega",
+      "aliases": [
+        "onega"
+      ],
+      "wikiTitle": "Lake Onega",
+      "manualPopularity": 1
+    },
+    {
+      "id": "loch-ness",
+      "name": "Loch Ness",
+      "aliases": [
+        "lake loch ness"
+      ],
+      "wikiTitle": "Loch Ness",
+      "manualPopularity": 5
+    },
+    {
+      "id": "loch-lomond",
+      "name": "Loch Lomond",
+      "aliases": [
+        "lake loch lomond"
+      ],
+      "wikiTitle": "Loch Lomond",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lough-neagh",
+      "name": "Lough Neagh",
+      "aliases": [
+        "lake lough neagh"
+      ],
+      "wikiTitle": "Lough Neagh",
+      "manualPopularity": 2
+    },
+    {
+      "id": "windermere",
+      "name": "Windermere",
+      "aliases": [
+        "lake windermere"
+      ],
+      "wikiTitle": "Windermere",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lake-bled",
+      "name": "Lake Bled",
+      "aliases": [
+        "bled"
+      ],
+      "wikiTitle": "Lake Bled",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-inari",
+      "name": "Lake Inari",
+      "aliases": [],
+      "wikiTitle": "Lake Inari",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-vanern",
+      "name": "Lake Vänern",
+      "aliases": [
+        "vanern",
+        "vänern",
+        "lake vanern"
+      ],
+      "wikiTitle": "Lake Vänern",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-toba",
+      "name": "Lake Toba",
+      "aliases": [
+        "toba"
+      ],
+      "wikiTitle": "Lake Toba",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tonle-sap",
+      "name": "Tonlé Sap",
+      "aliases": [
+        "tonle sap",
+        "lake tonlé sap",
+        "lake tonle sap"
+      ],
+      "wikiTitle": "Tonlé Sap",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-biwa",
+      "name": "Lake Biwa",
+      "aliases": [
+        "biwa"
+      ],
+      "wikiTitle": "Lake Biwa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "qinghai-lake",
+      "name": "Qinghai Lake",
+      "aliases": [],
+      "wikiTitle": "Qinghai Lake",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dal-lake",
+      "name": "Dal Lake",
+      "aliases": [],
+      "wikiTitle": "Dal Lake",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lake-taupo",
+      "name": "Lake Taupō",
+      "aliases": [
+        "taupo",
+        "lake taupo"
+      ],
+      "wikiTitle": "Lake Taupō",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-eyre",
+      "name": "Lake Eyre",
+      "aliases": [
+        "kati thanda",
+        "kati thanda-lake eyre",
+        "lake kati thanda"
+      ],
+      "wikiTitle": "Kati Thanda–Lake Eyre",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-natron",
+      "name": "Lake Natron",
+      "aliases": [
+        "natron"
+      ],
+      "wikiTitle": "Lake Natron",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "lake-hillier",
+      "name": "Lake Hillier",
+      "aliases": [
+        "hillier"
+      ],
+      "wikiTitle": "Lake Hillier",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lake-ohrid",
+      "name": "Lake Ohrid",
+      "aliases": [
+        "ohrid"
+      ],
+      "wikiTitle": "Lake Ohrid",
+      "manualPopularity": 1
+    },
+    {
+      "id": "plitvice-lakes",
+      "name": "Plitvice Lakes",
+      "aliases": [
+        "plitvice",
+        "lake plitvice"
+      ],
+      "wikiTitle": "Plitvice Lakes National Park",
+      "manualPopularity": 2
+    }
+  ]
+}

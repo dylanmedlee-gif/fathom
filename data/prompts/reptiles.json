@@ -1,0 +1,514 @@
+{
+  "id": "reptiles",
+  "text": "Name a reptile",
+  "category": "animals",
+  "notes": "Frogs, toads, newts and salamanders are amphibians, not reptiles.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "snake",
+      "name": "Snake",
+      "aliases": [],
+      "wikiTitle": "Snake",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lizard",
+      "name": "Lizard",
+      "aliases": [],
+      "wikiTitle": "Lizard",
+      "manualPopularity": 5
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "aliases": [],
+      "wikiTitle": "Turtle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tortoise",
+      "name": "Tortoise",
+      "aliases": [],
+      "wikiTitle": "Tortoise",
+      "manualPopularity": 5
+    },
+    {
+      "id": "crocodile",
+      "name": "Crocodile",
+      "aliases": [],
+      "wikiTitle": "Crocodile",
+      "manualPopularity": 5
+    },
+    {
+      "id": "alligator",
+      "name": "Alligator",
+      "aliases": [],
+      "wikiTitle": "Alligator",
+      "manualPopularity": 5
+    },
+    {
+      "id": "caiman",
+      "name": "Caiman",
+      "aliases": [],
+      "wikiTitle": "Caiman",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gharial",
+      "name": "Gharial",
+      "aliases": [],
+      "wikiTitle": "Gharial",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iguana",
+      "name": "Iguana",
+      "aliases": [
+        "green iguana"
+      ],
+      "wikiTitle": "Iguana",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gecko",
+      "name": "Gecko",
+      "aliases": [],
+      "wikiTitle": "Gecko",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chameleon",
+      "name": "Chameleon",
+      "aliases": [],
+      "wikiTitle": "Chameleon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "komodo-dragon",
+      "name": "Komodo Dragon",
+      "aliases": [],
+      "wikiTitle": "Komodo Dragon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "monitor-lizard",
+      "name": "Monitor Lizard",
+      "aliases": [
+        "monitor"
+      ],
+      "wikiTitle": "Monitor Lizard",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gila-monster",
+      "name": "Gila Monster",
+      "aliases": [],
+      "wikiTitle": "Gila Monster",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bearded-dragon",
+      "name": "Bearded Dragon",
+      "aliases": [],
+      "wikiTitle": "Bearded Dragon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "skink",
+      "name": "Skink",
+      "aliases": [],
+      "wikiTitle": "Skink",
+      "manualPopularity": 2
+    },
+    {
+      "id": "anole",
+      "name": "Anole",
+      "aliases": [
+        "green anole"
+      ],
+      "wikiTitle": "Anole",
+      "manualPopularity": 2
+    },
+    {
+      "id": "frilled-lizard",
+      "name": "Frilled Lizard",
+      "aliases": [
+        "frilled-neck lizard",
+        "frill-necked lizard"
+      ],
+      "wikiTitle": "Frilled Lizard",
+      "manualPopularity": 2
+    },
+    {
+      "id": "thorny-devil",
+      "name": "Thorny Devil",
+      "aliases": [],
+      "wikiTitle": "Thorny Devil",
+      "manualPopularity": 2
+    },
+    {
+      "id": "horned-lizard",
+      "name": "Horned Lizard",
+      "aliases": [
+        "horned toad",
+        "horny toad"
+      ],
+      "wikiTitle": "Horned Lizard",
+      "manualPopularity": 2
+    },
+    {
+      "id": "basilisk",
+      "name": "Basilisk",
+      "aliases": [
+        "jesus lizard"
+      ],
+      "wikiTitle": "Basiliscus (lizard)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tuatara",
+      "name": "Tuatara",
+      "aliases": [],
+      "wikiTitle": "Tuatara",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "sea-turtle",
+      "name": "Sea Turtle",
+      "aliases": [],
+      "wikiTitle": "Sea Turtle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "leatherback-turtle",
+      "name": "Leatherback Turtle",
+      "aliases": [
+        "leatherback"
+      ],
+      "wikiTitle": "Leatherback Turtle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "loggerhead-turtle",
+      "name": "Loggerhead Turtle",
+      "aliases": [
+        "loggerhead"
+      ],
+      "wikiTitle": "Loggerhead sea turtle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "green-sea-turtle",
+      "name": "Green Sea Turtle",
+      "aliases": [
+        "green turtle"
+      ],
+      "wikiTitle": "Green Sea Turtle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snapping-turtle",
+      "name": "Snapping Turtle",
+      "aliases": [
+        "snapper turtle"
+      ],
+      "wikiTitle": "Snapping Turtle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "box-turtle",
+      "name": "Box Turtle",
+      "aliases": [],
+      "wikiTitle": "Box Turtle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "terrapin",
+      "name": "Terrapin",
+      "aliases": [],
+      "wikiTitle": "Terrapin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "softshell-turtle",
+      "name": "Softshell Turtle",
+      "aliases": [
+        "soft-shelled turtle"
+      ],
+      "wikiTitle": "Trionychidae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "galapagos-tortoise",
+      "name": "Galápagos Tortoise",
+      "aliases": [
+        "galapagos tortoise",
+        "giant tortoise"
+      ],
+      "wikiTitle": "Galápagos Tortoise",
+      "manualPopularity": 3
+    },
+    {
+      "id": "aldabra-tortoise",
+      "name": "Aldabra Tortoise",
+      "aliases": [
+        "aldabra giant tortoise"
+      ],
+      "wikiTitle": "Aldabra giant tortoise",
+      "manualPopularity": 1
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "aliases": [
+        "reticulated python",
+        "burmese python",
+        "ball python"
+      ],
+      "wikiTitle": "Python",
+      "manualPopularity": 4
+    },
+    {
+      "id": "boa-constrictor",
+      "name": "Boa Constrictor",
+      "aliases": [
+        "boa"
+      ],
+      "wikiTitle": "Boa Constrictor",
+      "manualPopularity": 4
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "aliases": [
+        "green anaconda"
+      ],
+      "wikiTitle": "Anaconda",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cobra",
+      "name": "Cobra",
+      "aliases": [],
+      "wikiTitle": "Cobra",
+      "manualPopularity": 4
+    },
+    {
+      "id": "king-cobra",
+      "name": "King Cobra",
+      "aliases": [],
+      "wikiTitle": "King Cobra",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rattlesnake",
+      "name": "Rattlesnake",
+      "aliases": [],
+      "wikiTitle": "Rattlesnake",
+      "manualPopularity": 4
+    },
+    {
+      "id": "viper",
+      "name": "Viper",
+      "aliases": [],
+      "wikiTitle": "Viper",
+      "manualPopularity": 3
+    },
+    {
+      "id": "adder",
+      "name": "Adder",
+      "aliases": [
+        "common adder",
+        "european adder"
+      ],
+      "wikiTitle": "Vipera berus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "black-mamba",
+      "name": "Black Mamba",
+      "aliases": [
+        "mamba"
+      ],
+      "wikiTitle": "Black Mamba",
+      "manualPopularity": 4
+    },
+    {
+      "id": "garter-snake",
+      "name": "Garter Snake",
+      "aliases": [],
+      "wikiTitle": "Garter Snake",
+      "manualPopularity": 3
+    },
+    {
+      "id": "corn-snake",
+      "name": "Corn Snake",
+      "aliases": [],
+      "wikiTitle": "Corn Snake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sea-snake",
+      "name": "Sea Snake",
+      "aliases": [],
+      "wikiTitle": "Sea Snake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coral-snake",
+      "name": "Coral Snake",
+      "aliases": [],
+      "wikiTitle": "Coral Snake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "copperhead",
+      "name": "Copperhead",
+      "aliases": [],
+      "wikiTitle": "Agkistrodon contortrix",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cottonmouth",
+      "name": "Cottonmouth",
+      "aliases": [
+        "water moccasin"
+      ],
+      "wikiTitle": "Cottonmouth",
+      "manualPopularity": 2
+    },
+    {
+      "id": "taipan",
+      "name": "Taipan",
+      "aliases": [
+        "inland taipan"
+      ],
+      "wikiTitle": "Taipan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "krait",
+      "name": "Krait",
+      "aliases": [],
+      "wikiTitle": "Krait",
+      "manualPopularity": 1
+    },
+    {
+      "id": "boomslang",
+      "name": "Boomslang",
+      "aliases": [],
+      "wikiTitle": "Boomslang",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kingsnake",
+      "name": "Kingsnake",
+      "aliases": [
+        "king snake"
+      ],
+      "wikiTitle": "Kingsnake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "milk-snake",
+      "name": "Milk Snake",
+      "aliases": [],
+      "wikiTitle": "Milk Snake",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rat-snake",
+      "name": "Rat Snake",
+      "aliases": [],
+      "wikiTitle": "Rat Snake",
+      "manualPopularity": 1
+    },
+    {
+      "id": "slow-worm",
+      "name": "Slow Worm",
+      "aliases": [
+        "slowworm",
+        "slow-worm"
+      ],
+      "wikiTitle": "Anguis fragilis",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "worm-lizard",
+      "name": "Worm Lizard",
+      "aliases": [
+        "amphisbaenian"
+      ],
+      "wikiTitle": "Amphisbaenia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chinese-water-dragon",
+      "name": "Chinese Water Dragon",
+      "aliases": [
+        "water dragon"
+      ],
+      "wikiTitle": "Chinese water dragon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "uromastyx",
+      "name": "Uromastyx",
+      "aliases": [
+        "spiny-tailed lizard"
+      ],
+      "wikiTitle": "Uromastyx",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tegu",
+      "name": "Tegu",
+      "aliases": [],
+      "wikiTitle": "Tegu",
+      "manualPopularity": 1
+    },
+    {
+      "id": "glass-lizard",
+      "name": "Glass Lizard",
+      "aliases": [
+        "glass snake"
+      ],
+      "wikiTitle": "Glass lizard",
+      "manualPopularity": 1
+    },
+    {
+      "id": "marine-iguana",
+      "name": "Marine Iguana",
+      "aliases": [],
+      "wikiTitle": "Marine Iguana",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blue-tongued-skink",
+      "name": "Blue-tongued Skink",
+      "aliases": [
+        "bluetongue",
+        "blue tongue lizard"
+      ],
+      "wikiTitle": "Blue-tongued skink",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leopard-gecko",
+      "name": "Leopard Gecko",
+      "aliases": [],
+      "wikiTitle": "Leopard Gecko",
+      "manualPopularity": 2
+    },
+    {
+      "id": "crested-gecko",
+      "name": "Crested Gecko",
+      "aliases": [],
+      "wikiTitle": "Crested Gecko",
+      "manualPopularity": 1
+    }
+  ]
+}

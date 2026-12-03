@@ -1,0 +1,737 @@
+{
+  "id": "colours",
+  "text": "Name a colour",
+  "category": "art",
+  "notes": "Any named colour or shade.",
+  "answers": [
+    {
+      "id": "red",
+      "name": "Red",
+      "aliases": [],
+      "wikiTitle": "Red",
+      "manualPopularity": 5
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "aliases": [],
+      "wikiTitle": "Orange (colour)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "aliases": [],
+      "wikiTitle": "Yellow",
+      "manualPopularity": 5
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "aliases": [],
+      "wikiTitle": "Green",
+      "manualPopularity": 5
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "aliases": [],
+      "wikiTitle": "Blue",
+      "manualPopularity": 5
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "aliases": [],
+      "wikiTitle": "Indigo (color)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "aliases": [],
+      "wikiTitle": "Violet (color)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "aliases": [],
+      "wikiTitle": "Purple",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "aliases": [],
+      "wikiTitle": "Pink",
+      "manualPopularity": 5
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "aliases": [],
+      "wikiTitle": "Brown",
+      "manualPopularity": 5
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "aliases": [],
+      "wikiTitle": "Black",
+      "manualPopularity": 5
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "aliases": [],
+      "wikiTitle": "White",
+      "manualPopularity": 5
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "aliases": [
+        "gray"
+      ],
+      "wikiTitle": "Grey",
+      "manualPopularity": 5
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "aliases": [],
+      "wikiTitle": "Gold (color)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "aliases": [],
+      "wikiTitle": "Silver (color)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "beige",
+      "name": "Beige",
+      "aliases": [],
+      "wikiTitle": "Beige",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "aliases": [],
+      "wikiTitle": "Cream (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "aliases": [],
+      "wikiTitle": "Ivory (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "aliases": [
+        "navy blue"
+      ],
+      "wikiTitle": "Navy blue",
+      "manualPopularity": 4
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "aliases": [],
+      "wikiTitle": "Teal",
+      "manualPopularity": 4
+    },
+    {
+      "id": "turquoise",
+      "name": "Turquoise",
+      "aliases": [],
+      "wikiTitle": "Turquoise (color)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cyan",
+      "name": "Cyan",
+      "aliases": [],
+      "wikiTitle": "Cyan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "magenta",
+      "name": "Magenta",
+      "aliases": [],
+      "wikiTitle": "Magenta",
+      "manualPopularity": 4
+    },
+    {
+      "id": "maroon",
+      "name": "Maroon",
+      "aliases": [],
+      "wikiTitle": "Maroon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "aliases": [],
+      "wikiTitle": "Burgundy (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson",
+      "aliases": [],
+      "wikiTitle": "Crimson",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet",
+      "aliases": [],
+      "wikiTitle": "Scarlet (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vermilion",
+      "name": "Vermilion",
+      "aliases": [
+        "vermillion"
+      ],
+      "wikiTitle": "Vermilion",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "aliases": [],
+      "wikiTitle": "Coral (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "aliases": [],
+      "wikiTitle": "Salmon (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "aliases": [],
+      "wikiTitle": "Peach (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "apricot",
+      "name": "Apricot",
+      "aliases": [],
+      "wikiTitle": "Apricot (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "aliases": [],
+      "wikiTitle": "Amber (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "aliases": [],
+      "wikiTitle": "Mustard (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "aliases": [],
+      "wikiTitle": "Lime (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "aliases": [],
+      "wikiTitle": "Olive (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "khaki",
+      "name": "Khaki",
+      "aliases": [],
+      "wikiTitle": "Khaki (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "aliases": [
+        "mint green"
+      ],
+      "wikiTitle": "Mint (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "aliases": [],
+      "wikiTitle": "Emerald (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "aliases": [],
+      "wikiTitle": "Jade (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "aliases": [],
+      "wikiTitle": "Sage (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chartreuse",
+      "name": "Chartreuse",
+      "aliases": [],
+      "wikiTitle": "Chartreuse (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aquamarine",
+      "name": "Aquamarine",
+      "aliases": [],
+      "wikiTitle": "Aquamarine (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "aliases": [],
+      "wikiTitle": "Azure (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "aliases": [
+        "cobalt blue"
+      ],
+      "wikiTitle": "Cobalt blue",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "aliases": [],
+      "wikiTitle": "Sapphire (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cerulean",
+      "name": "Cerulean",
+      "aliases": [],
+      "wikiTitle": "Cerulean",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ultramarine",
+      "name": "Ultramarine",
+      "aliases": [],
+      "wikiTitle": "Ultramarine",
+      "manualPopularity": 2
+    },
+    {
+      "id": "periwinkle",
+      "name": "Periwinkle",
+      "aliases": [],
+      "wikiTitle": "Periwinkle (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "aliases": [],
+      "wikiTitle": "Lavender (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "aliases": [],
+      "wikiTitle": "Lilac (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mauve",
+      "name": "Mauve",
+      "aliases": [],
+      "wikiTitle": "Mauve",
+      "manualPopularity": 3
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "aliases": [],
+      "wikiTitle": "Plum (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aubergine",
+      "name": "Aubergine",
+      "aliases": [
+        "eggplant"
+      ],
+      "wikiTitle": "Aubergine (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fuchsia",
+      "name": "Fuchsia",
+      "aliases": [],
+      "wikiTitle": "Fuchsia (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "aliases": [],
+      "wikiTitle": "Rose (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "aliases": [],
+      "wikiTitle": "Blush (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "aliases": [],
+      "wikiTitle": "Taupe",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tan",
+      "name": "Tan",
+      "aliases": [],
+      "wikiTitle": "Tan (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ochre",
+      "name": "Ochre",
+      "aliases": [
+        "ocher"
+      ],
+      "wikiTitle": "Ochre",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sienna",
+      "name": "Sienna",
+      "aliases": [
+        "burnt sienna",
+        "raw sienna"
+      ],
+      "wikiTitle": "Sienna",
+      "manualPopularity": 2
+    },
+    {
+      "id": "umber",
+      "name": "Umber",
+      "aliases": [
+        "burnt umber",
+        "raw umber"
+      ],
+      "wikiTitle": "Umber",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia",
+      "aliases": [],
+      "wikiTitle": "Sepia (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mahogany",
+      "name": "Mahogany",
+      "aliases": [],
+      "wikiTitle": "Mahogany (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chestnut",
+      "name": "Chestnut",
+      "aliases": [],
+      "wikiTitle": "Chestnut (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "aliases": [],
+      "wikiTitle": "Chocolate (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "aliases": [],
+      "wikiTitle": "Charcoal (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "aliases": [
+        "slate grey",
+        "slate gray"
+      ],
+      "wikiTitle": "Slate (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "aliases": [],
+      "wikiTitle": "Ebony (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "aliases": [],
+      "wikiTitle": "Bronze (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "aliases": [],
+      "wikiTitle": "Copper (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "aliases": [],
+      "wikiTitle": "Rust (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "aliases": [
+        "terra cotta"
+      ],
+      "wikiTitle": "Terracotta (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "puce",
+      "name": "Puce",
+      "aliases": [],
+      "wikiTitle": "Puce",
+      "manualPopularity": 1
+    },
+    {
+      "id": "heliotrope",
+      "name": "Heliotrope",
+      "aliases": [],
+      "wikiTitle": "Heliotrope (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cerise",
+      "name": "Cerise",
+      "aliases": [],
+      "wikiTitle": "Cerise (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carmine",
+      "name": "Carmine",
+      "aliases": [],
+      "wikiTitle": "Carmine",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cinnabar",
+      "name": "Cinnabar",
+      "aliases": [],
+      "wikiTitle": "Cinnabar (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saffron",
+      "name": "Saffron",
+      "aliases": [],
+      "wikiTitle": "Saffron (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "buff",
+      "name": "Buff",
+      "aliases": [],
+      "wikiTitle": "Buff (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fawn",
+      "name": "Fawn",
+      "aliases": [],
+      "wikiTitle": "Fawn (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ecru",
+      "name": "Ecru",
+      "aliases": [],
+      "wikiTitle": "Ecru",
+      "manualPopularity": 1
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "aliases": [],
+      "wikiTitle": "Champagne (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "seafoam",
+      "name": "Seafoam",
+      "aliases": [
+        "seafoam green",
+        "sea green"
+      ],
+      "wikiTitle": "Seafoam (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "celadon",
+      "name": "Celadon",
+      "aliases": [],
+      "wikiTitle": "Celadon (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "viridian",
+      "name": "Viridian",
+      "aliases": [],
+      "wikiTitle": "Viridian",
+      "manualPopularity": 1
+    },
+    {
+      "id": "prussian-blue",
+      "name": "Prussian Blue",
+      "aliases": [],
+      "wikiTitle": "Prussian blue",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tyrian-purple",
+      "name": "Tyrian Purple",
+      "aliases": [],
+      "wikiTitle": "Tyrian purple",
+      "manualPopularity": 1
+    },
+    {
+      "id": "international-klein-blue",
+      "name": "International Klein Blue",
+      "aliases": [
+        "ikb",
+        "klein blue"
+      ],
+      "wikiTitle": "International Klein Blue",
+      "manualPopularity": 1
+    },
+    {
+      "id": "electric-blue",
+      "name": "Electric Blue",
+      "aliases": [],
+      "wikiTitle": "Electric Blue (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "baby-blue",
+      "name": "Baby Blue",
+      "aliases": [],
+      "wikiTitle": "Baby Blue (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sky-blue",
+      "name": "Sky Blue",
+      "aliases": [],
+      "wikiTitle": "Sky Blue (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "royal-blue",
+      "name": "Royal Blue",
+      "aliases": [],
+      "wikiTitle": "Royal Blue (color)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hot-pink",
+      "name": "Hot Pink",
+      "aliases": [],
+      "wikiTitle": "Hot Pink (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "off-white",
+      "name": "Off-white",
+      "aliases": [
+        "off white"
+      ],
+      "wikiTitle": "Off-white (color)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "eggshell",
+      "name": "Eggshell",
+      "aliases": [],
+      "wikiTitle": "Eggshell (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gamboge",
+      "name": "Gamboge",
+      "aliases": [],
+      "wikiTitle": "Gamboge",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "magnolia",
+      "name": "Magnolia",
+      "aliases": [],
+      "wikiTitle": "Magnolia (color)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "aliases": [
+        "lemon yellow"
+      ],
+      "wikiTitle": "Lemon (color)",
+      "manualPopularity": 2
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "id": "soups",
+  "text": "Name a soup",
+  "category": "food",
+  "answers": [
+    {
+      "id": "tomato-soup",
+      "name": "Tomato Soup",
+      "aliases": [
+        "tomato"
+      ],
+      "wikiTitle": "Tomato Soup",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chicken-noodle-soup",
+      "name": "Chicken Noodle Soup",
+      "aliases": [
+        "chicken noodle"
+      ],
+      "wikiTitle": "Chicken Noodle Soup",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chicken-soup",
+      "name": "Chicken Soup",
+      "aliases": [],
+      "wikiTitle": "Chicken Soup",
+      "manualPopularity": 4
+    },
+    {
+      "id": "minestrone",
+      "name": "Minestrone",
+      "aliases": [],
+      "wikiTitle": "Minestrone",
+      "manualPopularity": 4
+    },
+    {
+      "id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "aliases": [
+        "onion soup",
+        "french onion"
+      ],
+      "wikiTitle": "French Onion Soup",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gazpacho",
+      "name": "Gazpacho",
+      "aliases": [],
+      "wikiTitle": "Gazpacho",
+      "manualPopularity": 4
+    },
+    {
+      "id": "borscht",
+      "name": "Borscht",
+      "aliases": [
+        "borsch",
+        "borshch"
+      ],
+      "wikiTitle": "Borscht",
+      "manualPopularity": 3
+    },
+    {
+      "id": "clam-chowder",
+      "name": "Clam Chowder",
+      "aliases": [
+        "new england clam chowder",
+        "chowder"
+      ],
+      "wikiTitle": "Clam Chowder",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lobster-bisque",
+      "name": "Lobster Bisque",
+      "aliases": [
+        "bisque"
+      ],
+      "wikiTitle": "Lobster Bisque",
+      "manualPopularity": 3
+    },
+    {
+      "id": "miso-soup",
+      "name": "Miso Soup",
+      "aliases": [
+        "miso"
+      ],
+      "wikiTitle": "Miso Soup",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pho",
+      "name": "Pho",
+      "aliases": [
+        "phở"
+      ],
+      "wikiTitle": "Pho",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ramen",
+      "name": "Ramen",
+      "aliases": [],
+      "wikiTitle": "Ramen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "laksa",
+      "name": "Laksa",
+      "aliases": [],
+      "wikiTitle": "Laksa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tom-yum",
+      "name": "Tom Yum",
+      "aliases": [
+        "tom yam"
+      ],
+      "wikiTitle": "Tom Yum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tom-kha-gai",
+      "name": "Tom Kha Gai",
+      "aliases": [
+        "tom kha"
+      ],
+      "wikiTitle": "Tom Kha Gai",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mulligatawny",
+      "name": "Mulligatawny",
+      "aliases": [],
+      "wikiTitle": "Mulligatawny",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cock-a-leekie",
+      "name": "Cock-a-leekie",
+      "aliases": [
+        "cock a leekie"
+      ],
+      "wikiTitle": "Cock-a-leekie",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scotch-broth",
+      "name": "Scotch Broth",
+      "aliases": [],
+      "wikiTitle": "Scotch Broth",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cullen-skink",
+      "name": "Cullen Skink",
+      "aliases": [],
+      "wikiTitle": "Cullen Skink",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "leek-and-potato-soup",
+      "name": "Leek and Potato Soup",
+      "aliases": [
+        "potato and leek soup",
+        "potato leek soup"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "vichyssoise",
+      "name": "Vichyssoise",
+      "aliases": [],
+      "wikiTitle": "Vichyssoise",
+      "manualPopularity": 2
+    },
+    {
+      "id": "split-pea-soup",
+      "name": "Split Pea Soup",
+      "aliases": [
+        "pea soup",
+        "pea and ham soup"
+      ],
+      "wikiTitle": "Split Pea Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lentil-soup",
+      "name": "Lentil Soup",
+      "aliases": [
+        "dal soup"
+      ],
+      "wikiTitle": "Lentil Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bouillabaisse",
+      "name": "Bouillabaisse",
+      "aliases": [],
+      "wikiTitle": "Bouillabaisse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gumbo",
+      "name": "Gumbo",
+      "aliases": [],
+      "wikiTitle": "Gumbo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "goulash",
+      "name": "Goulash",
+      "aliases": [
+        "gulyas",
+        "gulyás"
+      ],
+      "wikiTitle": "Goulash",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ribollita",
+      "name": "Ribollita",
+      "aliases": [],
+      "wikiTitle": "Ribollita",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pasta-e-fagioli",
+      "name": "Pasta e Fagioli",
+      "aliases": [
+        "pasta fazool"
+      ],
+      "wikiTitle": "Pasta e Fagioli",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wonton-soup",
+      "name": "Wonton Soup",
+      "aliases": [
+        "won ton soup"
+      ],
+      "wikiTitle": "Wonton Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hot-and-sour-soup",
+      "name": "Hot and Sour Soup",
+      "aliases": [],
+      "wikiTitle": "Hot and Sour Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "egg-drop-soup",
+      "name": "Egg Drop Soup",
+      "aliases": [],
+      "wikiTitle": "Egg Drop Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "matzo-ball-soup",
+      "name": "Matzo Ball Soup",
+      "aliases": [
+        "matzah ball soup"
+      ],
+      "wikiTitle": "Matzo Ball Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "avgolemono",
+      "name": "Avgolemono",
+      "aliases": [],
+      "wikiTitle": "Avgolemono",
+      "manualPopularity": 1
+    },
+    {
+      "id": "harira",
+      "name": "Harira",
+      "aliases": [],
+      "wikiTitle": "Harira",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caldo-verde",
+      "name": "Caldo Verde",
+      "aliases": [],
+      "wikiTitle": "Caldo Verde",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pozole",
+      "name": "Pozole",
+      "aliases": [
+        "posole"
+      ],
+      "wikiTitle": "Pozole",
+      "manualPopularity": 2
+    },
+    {
+      "id": "menudo",
+      "name": "Menudo",
+      "aliases": [],
+      "wikiTitle": "Menudo (soup)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tortilla-soup",
+      "name": "Tortilla Soup",
+      "aliases": [],
+      "wikiTitle": "Tortilla Soup",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cream-of-mushroom",
+      "name": "Cream of Mushroom",
+      "aliases": [
+        "mushroom soup",
+        "cream of mushroom soup"
+      ],
+      "wikiTitle": "Cream of mushroom soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "butternut-squash-soup",
+      "name": "Butternut Squash Soup",
+      "aliases": [
+        "squash soup"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "potato-soup",
+      "name": "Potato Soup",
+      "aliases": [],
+      "wikiTitle": "Potato Soup",
+      "manualPopularity": 3
+    },
+    {
+      "id": "consomme",
+      "name": "Consommé",
+      "aliases": [
+        "consomme"
+      ],
+      "wikiTitle": "Consommé",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bouillon",
+      "name": "Bouillon",
+      "aliases": [
+        "broth"
+      ],
+      "wikiTitle": "Broth",
+      "manualPopularity": 2
+    },
+    {
+      "id": "okroshka",
+      "name": "Okroshka",
+      "aliases": [],
+      "wikiTitle": "Okroshka",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shchi",
+      "name": "Shchi",
+      "aliases": [],
+      "wikiTitle": "Shchi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "solyanka",
+      "name": "Solyanka",
+      "aliases": [],
+      "wikiTitle": "Solyanka",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tarator",
+      "name": "Tarator",
+      "aliases": [],
+      "wikiTitle": "Tarator",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cioppino",
+      "name": "Cioppino",
+      "aliases": [],
+      "wikiTitle": "Cioppino",
+      "manualPopularity": 1
+    },
+    {
+      "id": "callaloo",
+      "name": "Callaloo",
+      "aliases": [],
+      "wikiTitle": "Callaloo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "egusi-soup",
+      "name": "Egusi Soup",
+      "aliases": [
+        "egusi"
+      ],
+      "wikiTitle": "Egusi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sinigang",
+      "name": "Sinigang",
+      "aliases": [],
+      "wikiTitle": "Sinigang",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tinola",
+      "name": "Tinola",
+      "aliases": [],
+      "wikiTitle": "Tinola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bun-bo-hue",
+      "name": "Bún bò Huế",
+      "aliases": [
+        "bun bo hue"
+      ],
+      "wikiTitle": "Bún bò Huế",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mohinga",
+      "name": "Mohinga",
+      "aliases": [],
+      "wikiTitle": "Mohinga",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bird-s-nest-soup",
+      "name": "Bird's Nest Soup",
+      "aliases": [
+        "birds nest soup"
+      ],
+      "wikiTitle": "Edible bird's nest",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shark-fin-soup",
+      "name": "Shark Fin Soup",
+      "aliases": [
+        "sharks fin soup"
+      ],
+      "wikiTitle": "Shark Fin Soup",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oxtail-soup",
+      "name": "Oxtail Soup",
+      "aliases": [],
+      "wikiTitle": "Oxtail Soup",
+      "manualPopularity": 2
+    },
+    {
+      "id": "senate-bean-soup",
+      "name": "Senate Bean Soup",
+      "aliases": [],
+      "wikiTitle": "Senate Bean Soup",
+      "manualPopularity": 1
+    }
+  ]
+}

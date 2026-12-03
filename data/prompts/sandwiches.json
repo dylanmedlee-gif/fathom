@@ -1,0 +1,421 @@
+{
+  "id": "sandwiches",
+  "text": "Name a sandwich",
+  "category": "food",
+  "answers": [
+    {
+      "id": "blt",
+      "name": "BLT",
+      "aliases": [
+        "bacon lettuce and tomato",
+        "bacon lettuce tomato"
+      ],
+      "wikiTitle": "BLT",
+      "manualPopularity": 5
+    },
+    {
+      "id": "club-sandwich",
+      "name": "Club Sandwich",
+      "aliases": [
+        "club"
+      ],
+      "wikiTitle": "Club Sandwich",
+      "manualPopularity": 4
+    },
+    {
+      "id": "reuben",
+      "name": "Reuben",
+      "aliases": [
+        "reuben sandwich"
+      ],
+      "wikiTitle": "Reuben sandwich",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grilled-cheese",
+      "name": "Grilled Cheese",
+      "aliases": [
+        "cheese toastie",
+        "toastie",
+        "grilled cheese sandwich"
+      ],
+      "wikiTitle": "Cheese sandwich",
+      "manualPopularity": 5
+    },
+    {
+      "id": "peanut-butter-and-jelly",
+      "name": "Peanut Butter and Jelly",
+      "aliases": [
+        "pbj",
+        "pb and j",
+        "peanut butter and jam",
+        "peanut butter sandwich"
+      ],
+      "wikiTitle": "Peanut butter and jelly sandwich",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cuban-sandwich",
+      "name": "Cuban Sandwich",
+      "aliases": [
+        "cubano",
+        "cuban"
+      ],
+      "wikiTitle": "Cuban Sandwich",
+      "manualPopularity": 3
+    },
+    {
+      "id": "banh-mi",
+      "name": "Bánh Mì",
+      "aliases": [
+        "banh mi"
+      ],
+      "wikiTitle": "Bánh Mì",
+      "manualPopularity": 4
+    },
+    {
+      "id": "philly-cheesesteak",
+      "name": "Philly Cheesesteak",
+      "aliases": [
+        "cheesesteak",
+        "philly cheese steak"
+      ],
+      "wikiTitle": "Philly Cheesesteak",
+      "manualPopularity": 4
+    },
+    {
+      "id": "po-boy",
+      "name": "Po' Boy",
+      "aliases": [
+        "po boy",
+        "poboy",
+        "po-boy"
+      ],
+      "wikiTitle": "Po' Boy",
+      "manualPopularity": 3
+    },
+    {
+      "id": "muffuletta",
+      "name": "Muffuletta",
+      "aliases": [
+        "muffaletta"
+      ],
+      "wikiTitle": "Muffuletta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "monte-cristo",
+      "name": "Monte Cristo",
+      "aliases": [],
+      "wikiTitle": "Monte Cristo sandwich",
+      "manualPopularity": 2
+    },
+    {
+      "id": "croque-monsieur",
+      "name": "Croque Monsieur",
+      "aliases": [],
+      "wikiTitle": "Croque Monsieur",
+      "manualPopularity": 3
+    },
+    {
+      "id": "croque-madame",
+      "name": "Croque Madame",
+      "aliases": [],
+      "wikiTitle": "Croque Madame",
+      "manualPopularity": 2
+    },
+    {
+      "id": "panini",
+      "name": "Panini",
+      "aliases": [
+        "panino"
+      ],
+      "wikiTitle": "Panini (sandwich)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tuna-melt",
+      "name": "Tuna Melt",
+      "aliases": [],
+      "wikiTitle": "Tuna Melt",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sloppy-joe",
+      "name": "Sloppy Joe",
+      "aliases": [
+        "sloppy joes"
+      ],
+      "wikiTitle": "Sloppy Joe",
+      "manualPopularity": 3
+    },
+    {
+      "id": "french-dip",
+      "name": "French Dip",
+      "aliases": [
+        "french dip sandwich"
+      ],
+      "wikiTitle": "French Dip",
+      "manualPopularity": 2
+    },
+    {
+      "id": "egg-salad-sandwich",
+      "name": "Egg Salad Sandwich",
+      "aliases": [
+        "egg mayo sandwich",
+        "egg sandwich"
+      ],
+      "wikiTitle": "Egg sandwich",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cucumber-sandwich",
+      "name": "Cucumber Sandwich",
+      "aliases": [],
+      "wikiTitle": "Cucumber Sandwich",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ham-sandwich",
+      "name": "Ham Sandwich",
+      "aliases": [
+        "ham and cheese",
+        "ham and cheese sandwich"
+      ],
+      "wikiTitle": "Ham Sandwich",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chip-butty",
+      "name": "Chip Butty",
+      "aliases": [
+        "chip sandwich"
+      ],
+      "wikiTitle": "Chip butty",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bacon-butty",
+      "name": "Bacon Butty",
+      "aliases": [
+        "bacon sandwich",
+        "bacon sarnie"
+      ],
+      "wikiTitle": "Bacon sandwich",
+      "manualPopularity": 3
+    },
+    {
+      "id": "fish-finger-sandwich",
+      "name": "Fish Finger Sandwich",
+      "aliases": [
+        "fish finger butty"
+      ],
+      "wikiTitle": "Fish Finger Sandwich",
+      "manualPopularity": 2
+    },
+    {
+      "id": "submarine-sandwich",
+      "name": "Submarine Sandwich",
+      "aliases": [
+        "sub",
+        "hoagie",
+        "hero",
+        "grinder"
+      ],
+      "wikiTitle": "Submarine sandwich",
+      "manualPopularity": 4
+    },
+    {
+      "id": "italian-beef",
+      "name": "Italian Beef",
+      "aliases": [],
+      "wikiTitle": "Italian Beef",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lobster-roll",
+      "name": "Lobster Roll",
+      "aliases": [],
+      "wikiTitle": "Lobster Roll",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dagwood",
+      "name": "Dagwood",
+      "aliases": [
+        "dagwood sandwich"
+      ],
+      "wikiTitle": "Dagwood",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pastrami-on-rye",
+      "name": "Pastrami on Rye",
+      "aliases": [
+        "pastrami sandwich"
+      ],
+      "wikiTitle": "Pastrami on Rye",
+      "manualPopularity": 3
+    },
+    {
+      "id": "elvis-sandwich",
+      "name": "Elvis Sandwich",
+      "aliases": [
+        "peanut butter banana and bacon sandwich"
+      ],
+      "wikiTitle": "Peanut butter, banana and bacon sandwich",
+      "manualPopularity": 1
+    },
+    {
+      "id": "torta",
+      "name": "Torta",
+      "aliases": [],
+      "wikiTitle": "Torta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tramezzino",
+      "name": "Tramezzino",
+      "aliases": [
+        "tramezzini"
+      ],
+      "wikiTitle": "Tramezzino",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sm-rrebr-d",
+      "name": "Smørrebrød",
+      "aliases": [
+        "smorrebrod"
+      ],
+      "wikiTitle": "Smørrebrød",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vada-pav",
+      "name": "Vada Pav",
+      "aliases": [
+        "vada pao"
+      ],
+      "wikiTitle": "Vada Pav",
+      "manualPopularity": 2
+    },
+    {
+      "id": "katsu-sando",
+      "name": "Katsu Sando",
+      "aliases": [
+        "sando"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "bauru",
+      "name": "Bauru",
+      "aliases": [],
+      "wikiTitle": "Bauru (sandwich)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chivito",
+      "name": "Chivito",
+      "aliases": [],
+      "wikiTitle": "Chivito (sandwich)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "choripan",
+      "name": "Choripán",
+      "aliases": [
+        "choripan"
+      ],
+      "wikiTitle": "Choripán",
+      "manualPopularity": 1
+    },
+    {
+      "id": "francesinha",
+      "name": "Francesinha",
+      "aliases": [],
+      "wikiTitle": "Francesinha",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hot-brown",
+      "name": "Hot Brown",
+      "aliases": [],
+      "wikiTitle": "Hot Brown",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fluffernutter",
+      "name": "Fluffernutter",
+      "aliases": [],
+      "wikiTitle": "Fluffernutter",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "beef-on-weck",
+      "name": "Beef on Weck",
+      "aliases": [],
+      "wikiTitle": "Beef on Weck",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pimento-cheese-sandwich",
+      "name": "Pimento Cheese Sandwich",
+      "aliases": [
+        "pimento cheese"
+      ],
+      "wikiTitle": "Pimento cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jambon-beurre",
+      "name": "Jambon-beurre",
+      "aliases": [
+        "jambon beurre"
+      ],
+      "wikiTitle": "Jambon-beurre",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bocadillo",
+      "name": "Bocadillo",
+      "aliases": [],
+      "wikiTitle": "Bocadillo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pan-bagnat",
+      "name": "Pan Bagnat",
+      "aliases": [],
+      "wikiTitle": "Pan Bagnat",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cemita",
+      "name": "Cemita",
+      "aliases": [],
+      "wikiTitle": "Cemita",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hot-dog",
+      "name": "Hot Dog",
+      "aliases": [],
+      "wikiTitle": "Hot Dog",
+      "manualPopularity": 4,
+      "redHerring": true
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "aliases": [
+        "burger",
+        "cheeseburger"
+      ],
+      "wikiTitle": "Hamburger",
+      "manualPopularity": 5
+    }
+  ]
+}

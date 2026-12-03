@@ -1,0 +1,588 @@
+{
+  "id": "seas",
+  "text": "Name a sea or ocean",
+  "category": "geography",
+  "notes": "A named ocean, sea, gulf or bay counts if \"Sea\" or \"Ocean\" is in its usual name, or it is a recognised marginal sea.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "pacific-ocean",
+      "name": "Pacific Ocean",
+      "aliases": [
+        "pacific"
+      ],
+      "wikiTitle": "Pacific Ocean",
+      "manualPopularity": 5
+    },
+    {
+      "id": "atlantic-ocean",
+      "name": "Atlantic Ocean",
+      "aliases": [
+        "atlantic"
+      ],
+      "wikiTitle": "Atlantic Ocean",
+      "manualPopularity": 5
+    },
+    {
+      "id": "indian-ocean",
+      "name": "Indian Ocean",
+      "aliases": [
+        "indian"
+      ],
+      "wikiTitle": "Indian Ocean",
+      "manualPopularity": 5
+    },
+    {
+      "id": "arctic-ocean",
+      "name": "Arctic Ocean",
+      "aliases": [
+        "arctic"
+      ],
+      "wikiTitle": "Arctic Ocean",
+      "manualPopularity": 5
+    },
+    {
+      "id": "southern-ocean",
+      "name": "Southern Ocean",
+      "aliases": [
+        "southern",
+        "antarctic ocean"
+      ],
+      "wikiTitle": "Southern Ocean",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mediterranean-sea",
+      "name": "Mediterranean Sea",
+      "aliases": [
+        "mediterranean",
+        "med"
+      ],
+      "wikiTitle": "Mediterranean Sea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "caribbean-sea",
+      "name": "Caribbean Sea",
+      "aliases": [
+        "caribbean"
+      ],
+      "wikiTitle": "Caribbean Sea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "north-sea",
+      "name": "North Sea",
+      "aliases": [],
+      "wikiTitle": "North Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "baltic-sea",
+      "name": "Baltic Sea",
+      "aliases": [
+        "baltic"
+      ],
+      "wikiTitle": "Baltic Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "black-sea",
+      "name": "Black Sea",
+      "aliases": [],
+      "wikiTitle": "Black Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "red-sea",
+      "name": "Red Sea",
+      "aliases": [],
+      "wikiTitle": "Red Sea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dead-sea",
+      "name": "Dead Sea",
+      "aliases": [],
+      "wikiTitle": "Dead Sea",
+      "manualPopularity": 5
+    },
+    {
+      "id": "caspian-sea",
+      "name": "Caspian Sea",
+      "aliases": [
+        "caspian"
+      ],
+      "wikiTitle": "Caspian Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aral-sea",
+      "name": "Aral Sea",
+      "aliases": [
+        "aral"
+      ],
+      "wikiTitle": "Aral Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "adriatic-sea",
+      "name": "Adriatic Sea",
+      "aliases": [
+        "adriatic"
+      ],
+      "wikiTitle": "Adriatic Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aegean-sea",
+      "name": "Aegean Sea",
+      "aliases": [
+        "aegean"
+      ],
+      "wikiTitle": "Aegean Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ionian-sea",
+      "name": "Ionian Sea",
+      "aliases": [
+        "ionian"
+      ],
+      "wikiTitle": "Ionian Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tyrrhenian-sea",
+      "name": "Tyrrhenian Sea",
+      "aliases": [
+        "tyrrhenian"
+      ],
+      "wikiTitle": "Tyrrhenian Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ligurian-sea",
+      "name": "Ligurian Sea",
+      "aliases": [
+        "ligurian"
+      ],
+      "wikiTitle": "Ligurian Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "balearic-sea",
+      "name": "Balearic Sea",
+      "aliases": [
+        "balearic"
+      ],
+      "wikiTitle": "Balearic Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alboran-sea",
+      "name": "Alboran Sea",
+      "aliases": [
+        "alboran"
+      ],
+      "wikiTitle": "Alboran Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sea-of-marmara",
+      "name": "Sea of Marmara",
+      "aliases": [
+        "marmara"
+      ],
+      "wikiTitle": "Sea of Marmara",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sea-of-azov",
+      "name": "Sea of Azov",
+      "aliases": [
+        "azov"
+      ],
+      "wikiTitle": "Sea of Azov",
+      "manualPopularity": 2
+    },
+    {
+      "id": "irish-sea",
+      "name": "Irish Sea",
+      "aliases": [],
+      "wikiTitle": "Irish Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "celtic-sea",
+      "name": "Celtic Sea",
+      "aliases": [],
+      "wikiTitle": "Celtic Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "norwegian-sea",
+      "name": "Norwegian Sea",
+      "aliases": [],
+      "wikiTitle": "Norwegian Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barents-sea",
+      "name": "Barents Sea",
+      "aliases": [
+        "barents"
+      ],
+      "wikiTitle": "Barents Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kara-sea",
+      "name": "Kara Sea",
+      "aliases": [],
+      "wikiTitle": "Kara Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "laptev-sea",
+      "name": "Laptev Sea",
+      "aliases": [
+        "laptev"
+      ],
+      "wikiTitle": "Laptev Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "east-siberian-sea",
+      "name": "East Siberian Sea",
+      "aliases": [],
+      "wikiTitle": "East Siberian Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chukchi-sea",
+      "name": "Chukchi Sea",
+      "aliases": [
+        "chukchi"
+      ],
+      "wikiTitle": "Chukchi Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "beaufort-sea",
+      "name": "Beaufort Sea",
+      "aliases": [
+        "beaufort"
+      ],
+      "wikiTitle": "Beaufort Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "greenland-sea",
+      "name": "Greenland Sea",
+      "aliases": [],
+      "wikiTitle": "Greenland Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "labrador-sea",
+      "name": "Labrador Sea",
+      "aliases": [],
+      "wikiTitle": "Labrador Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sargasso-sea",
+      "name": "Sargasso Sea",
+      "aliases": [
+        "sargasso"
+      ],
+      "wikiTitle": "Sargasso Sea",
+      "manualPopularity": 3,
+      "pearl": true
+    },
+    {
+      "id": "bering-sea",
+      "name": "Bering Sea",
+      "aliases": [
+        "bering"
+      ],
+      "wikiTitle": "Bering Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sea-of-okhotsk",
+      "name": "Sea of Okhotsk",
+      "aliases": [
+        "okhotsk"
+      ],
+      "wikiTitle": "Sea of Okhotsk",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sea-of-japan",
+      "name": "Sea of Japan",
+      "aliases": [
+        "east sea"
+      ],
+      "wikiTitle": "Sea of Japan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yellow-sea",
+      "name": "Yellow Sea",
+      "aliases": [],
+      "wikiTitle": "Yellow Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "east-china-sea",
+      "name": "East China Sea",
+      "aliases": [],
+      "wikiTitle": "East China Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "south-china-sea",
+      "name": "South China Sea",
+      "aliases": [],
+      "wikiTitle": "South China Sea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "philippine-sea",
+      "name": "Philippine Sea",
+      "aliases": [],
+      "wikiTitle": "Philippine Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "java-sea",
+      "name": "Java Sea",
+      "aliases": [],
+      "wikiTitle": "Java Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "celebes-sea",
+      "name": "Celebes Sea",
+      "aliases": [
+        "sulawesi sea"
+      ],
+      "wikiTitle": "Celebes Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sulu-sea",
+      "name": "Sulu Sea",
+      "aliases": [
+        "sulu"
+      ],
+      "wikiTitle": "Sulu Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "banda-sea",
+      "name": "Banda Sea",
+      "aliases": [
+        "banda"
+      ],
+      "wikiTitle": "Banda Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arafura-sea",
+      "name": "Arafura Sea",
+      "aliases": [
+        "arafura"
+      ],
+      "wikiTitle": "Arafura Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "timor-sea",
+      "name": "Timor Sea",
+      "aliases": [],
+      "wikiTitle": "Timor Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "coral-sea",
+      "name": "Coral Sea",
+      "aliases": [],
+      "wikiTitle": "Coral Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tasman-sea",
+      "name": "Tasman Sea",
+      "aliases": [
+        "tasman"
+      ],
+      "wikiTitle": "Tasman Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "solomon-sea",
+      "name": "Solomon Sea",
+      "aliases": [],
+      "wikiTitle": "Solomon Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "andaman-sea",
+      "name": "Andaman Sea",
+      "aliases": [
+        "andaman"
+      ],
+      "wikiTitle": "Andaman Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "arabian-sea",
+      "name": "Arabian Sea",
+      "aliases": [],
+      "wikiTitle": "Arabian Sea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "laccadive-sea",
+      "name": "Laccadive Sea",
+      "aliases": [
+        "lakshadweep sea"
+      ],
+      "wikiTitle": "Laccadive Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "weddell-sea",
+      "name": "Weddell Sea",
+      "aliases": [
+        "weddell"
+      ],
+      "wikiTitle": "Weddell Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ross-sea",
+      "name": "Ross Sea",
+      "aliases": [],
+      "wikiTitle": "Ross Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "amundsen-sea",
+      "name": "Amundsen Sea",
+      "aliases": [],
+      "wikiTitle": "Amundsen Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bellingshausen-sea",
+      "name": "Bellingshausen Sea",
+      "aliases": [
+        "bellingshausen"
+      ],
+      "wikiTitle": "Bellingshausen Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scotia-sea",
+      "name": "Scotia Sea",
+      "aliases": [
+        "scotia"
+      ],
+      "wikiTitle": "Scotia Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "salton-sea",
+      "name": "Salton Sea",
+      "aliases": [
+        "salton"
+      ],
+      "wikiTitle": "Salton Sea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sea-of-galilee",
+      "name": "Sea of Galilee",
+      "aliases": [],
+      "wikiTitle": "Sea of Galilee",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wadden-sea",
+      "name": "Wadden Sea",
+      "aliases": [
+        "wadden"
+      ],
+      "wikiTitle": "Wadden Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bismarck-sea",
+      "name": "Bismarck Sea",
+      "aliases": [],
+      "wikiTitle": "Bismarck Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sea-of-crete",
+      "name": "Sea of Crete",
+      "aliases": [],
+      "wikiTitle": "Sea of Crete",
+      "manualPopularity": 1
+    },
+    {
+      "id": "levantine-sea",
+      "name": "Levantine Sea",
+      "aliases": [
+        "levantine"
+      ],
+      "wikiTitle": "Levantine Sea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hebrides-sea",
+      "name": "Hebrides Sea",
+      "aliases": [
+        "sea of the hebrides"
+      ],
+      "wikiTitle": "Sea of the Hebrides",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gulf-of-mexico",
+      "name": "Gulf of Mexico",
+      "aliases": [
+        "gulf of america"
+      ],
+      "wikiTitle": "Gulf of Mexico",
+      "manualPopularity": 4
+    },
+    {
+      "id": "persian-gulf",
+      "name": "Persian Gulf",
+      "aliases": [
+        "arabian gulf"
+      ],
+      "wikiTitle": "Persian Gulf",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bay-of-bengal",
+      "name": "Bay of Bengal",
+      "aliases": [],
+      "wikiTitle": "Bay of Bengal",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hudson-bay",
+      "name": "Hudson Bay",
+      "aliases": [],
+      "wikiTitle": "Hudson Bay",
+      "manualPopularity": 3
+    }
+  ]
+}

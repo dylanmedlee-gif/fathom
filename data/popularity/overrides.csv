@@ -1,0 +1,3 @@
+# promptId,answerId,tier  — force a tier (surface, red_herring, shoal, reef, abyss).
+# Overrides cannot add or remove a pearl. Lines starting with # are ignored.
+promptId,answerId,tier

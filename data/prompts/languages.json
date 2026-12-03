@@ -1,0 +1,1017 @@
+{
+  "id": "languages",
+  "text": "Name a language",
+  "category": "culture",
+  "notes": "A natural human language, living or dead (constructed languages like Esperanto count too).",
+  "answers": [
+    {
+      "id": "english",
+      "name": "English",
+      "aliases": [],
+      "wikiTitle": "English language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "spanish",
+      "name": "Spanish",
+      "aliases": [],
+      "wikiTitle": "Spanish language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "french",
+      "name": "French",
+      "aliases": [],
+      "wikiTitle": "French language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "german",
+      "name": "German",
+      "aliases": [],
+      "wikiTitle": "German language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "italian",
+      "name": "Italian",
+      "aliases": [],
+      "wikiTitle": "Italian language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "portuguese",
+      "name": "Portuguese",
+      "aliases": [],
+      "wikiTitle": "Portuguese language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "russian",
+      "name": "Russian",
+      "aliases": [],
+      "wikiTitle": "Russian language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mandarin",
+      "name": "Mandarin",
+      "aliases": [
+        "chinese",
+        "mandarin chinese"
+      ],
+      "wikiTitle": "Mandarin Chinese",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cantonese",
+      "name": "Cantonese",
+      "aliases": [],
+      "wikiTitle": "Cantonese language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "japanese",
+      "name": "Japanese",
+      "aliases": [],
+      "wikiTitle": "Japanese language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "korean",
+      "name": "Korean",
+      "aliases": [],
+      "wikiTitle": "Korean language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "arabic",
+      "name": "Arabic",
+      "aliases": [],
+      "wikiTitle": "Arabic language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "hindi",
+      "name": "Hindi",
+      "aliases": [],
+      "wikiTitle": "Hindi language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "urdu",
+      "name": "Urdu",
+      "aliases": [],
+      "wikiTitle": "Urdu language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bengali",
+      "name": "Bengali",
+      "aliases": [
+        "bangla"
+      ],
+      "wikiTitle": "Bengali language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "punjabi",
+      "name": "Punjabi",
+      "aliases": [
+        "panjabi"
+      ],
+      "wikiTitle": "Punjabi language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tamil",
+      "name": "Tamil",
+      "aliases": [],
+      "wikiTitle": "Tamil language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "telugu",
+      "name": "Telugu",
+      "aliases": [],
+      "wikiTitle": "Telugu language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "marathi",
+      "name": "Marathi",
+      "aliases": [],
+      "wikiTitle": "Marathi language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gujarati",
+      "name": "Gujarati",
+      "aliases": [],
+      "wikiTitle": "Gujarati language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kannada",
+      "name": "Kannada",
+      "aliases": [],
+      "wikiTitle": "Kannada language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "malayalam",
+      "name": "Malayalam",
+      "aliases": [],
+      "wikiTitle": "Malayalam language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "persian",
+      "name": "Persian",
+      "aliases": [
+        "farsi"
+      ],
+      "wikiTitle": "Persian language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "turkish",
+      "name": "Turkish",
+      "aliases": [],
+      "wikiTitle": "Turkish language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kurdish",
+      "name": "Kurdish",
+      "aliases": [
+        "kurdi"
+      ],
+      "wikiTitle": "Kurdish language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hebrew",
+      "name": "Hebrew",
+      "aliases": [],
+      "wikiTitle": "Hebrew language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "greek",
+      "name": "Greek",
+      "aliases": [],
+      "wikiTitle": "Greek language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "latin",
+      "name": "Latin",
+      "aliases": [],
+      "wikiTitle": "Latin language",
+      "manualPopularity": 5
+    },
+    {
+      "id": "dutch",
+      "name": "Dutch",
+      "aliases": [],
+      "wikiTitle": "Dutch language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "swedish",
+      "name": "Swedish",
+      "aliases": [],
+      "wikiTitle": "Swedish language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "norwegian",
+      "name": "Norwegian",
+      "aliases": [],
+      "wikiTitle": "Norwegian language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "danish",
+      "name": "Danish",
+      "aliases": [],
+      "wikiTitle": "Danish language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "finnish",
+      "name": "Finnish",
+      "aliases": [],
+      "wikiTitle": "Finnish language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "icelandic",
+      "name": "Icelandic",
+      "aliases": [],
+      "wikiTitle": "Icelandic language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "polish",
+      "name": "Polish",
+      "aliases": [],
+      "wikiTitle": "Polish language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "czech",
+      "name": "Czech",
+      "aliases": [],
+      "wikiTitle": "Czech language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "slovak",
+      "name": "Slovak",
+      "aliases": [],
+      "wikiTitle": "Slovak language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hungarian",
+      "name": "Hungarian",
+      "aliases": [
+        "magyar"
+      ],
+      "wikiTitle": "Hungarian language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "romanian",
+      "name": "Romanian",
+      "aliases": [],
+      "wikiTitle": "Romanian language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bulgarian",
+      "name": "Bulgarian",
+      "aliases": [],
+      "wikiTitle": "Bulgarian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "serbian",
+      "name": "Serbian",
+      "aliases": [],
+      "wikiTitle": "Serbian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "croatian",
+      "name": "Croatian",
+      "aliases": [],
+      "wikiTitle": "Croatian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bosnian",
+      "name": "Bosnian",
+      "aliases": [],
+      "wikiTitle": "Bosnian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "slovene",
+      "name": "Slovene",
+      "aliases": [
+        "slovenian"
+      ],
+      "wikiTitle": "Slovene language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "macedonian",
+      "name": "Macedonian",
+      "aliases": [],
+      "wikiTitle": "Macedonian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "albanian",
+      "name": "Albanian",
+      "aliases": [],
+      "wikiTitle": "Albanian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ukrainian",
+      "name": "Ukrainian",
+      "aliases": [],
+      "wikiTitle": "Ukrainian language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "belarusian",
+      "name": "Belarusian",
+      "aliases": [],
+      "wikiTitle": "Belarusian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lithuanian",
+      "name": "Lithuanian",
+      "aliases": [],
+      "wikiTitle": "Lithuanian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "latvian",
+      "name": "Latvian",
+      "aliases": [
+        "lettish"
+      ],
+      "wikiTitle": "Latvian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "estonian",
+      "name": "Estonian",
+      "aliases": [],
+      "wikiTitle": "Estonian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "irish",
+      "name": "Irish",
+      "aliases": [
+        "irish gaelic",
+        "gaelic"
+      ],
+      "wikiTitle": "Irish language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "scottish-gaelic",
+      "name": "Scottish Gaelic",
+      "aliases": [
+        "gàidhlig"
+      ],
+      "wikiTitle": "Scottish Gaelic language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "welsh",
+      "name": "Welsh",
+      "aliases": [
+        "cymraeg"
+      ],
+      "wikiTitle": "Welsh language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "breton",
+      "name": "Breton",
+      "aliases": [],
+      "wikiTitle": "Breton language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cornish",
+      "name": "Cornish",
+      "aliases": [],
+      "wikiTitle": "Cornish language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "basque",
+      "name": "Basque",
+      "aliases": [
+        "euskara"
+      ],
+      "wikiTitle": "Basque language",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "catalan",
+      "name": "Catalan",
+      "aliases": [],
+      "wikiTitle": "Catalan language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "galician",
+      "name": "Galician",
+      "aliases": [],
+      "wikiTitle": "Galician language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maltese",
+      "name": "Maltese",
+      "aliases": [],
+      "wikiTitle": "Maltese language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "luxembourgish",
+      "name": "Luxembourgish",
+      "aliases": [],
+      "wikiTitle": "Luxembourgish language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yiddish",
+      "name": "Yiddish",
+      "aliases": [],
+      "wikiTitle": "Yiddish language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "swahili",
+      "name": "Swahili",
+      "aliases": [
+        "kiswahili"
+      ],
+      "wikiTitle": "Swahili language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "amharic",
+      "name": "Amharic",
+      "aliases": [],
+      "wikiTitle": "Amharic language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "somali",
+      "name": "Somali",
+      "aliases": [],
+      "wikiTitle": "Somali language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "yoruba",
+      "name": "Yoruba",
+      "aliases": [],
+      "wikiTitle": "Yoruba language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "igbo",
+      "name": "Igbo",
+      "aliases": [],
+      "wikiTitle": "Igbo language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hausa",
+      "name": "Hausa",
+      "aliases": [],
+      "wikiTitle": "Hausa language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zulu",
+      "name": "Zulu",
+      "aliases": [
+        "isizulu"
+      ],
+      "wikiTitle": "Zulu language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "xhosa",
+      "name": "Xhosa",
+      "aliases": [
+        "isixhosa"
+      ],
+      "wikiTitle": "Xhosa language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "afrikaans",
+      "name": "Afrikaans",
+      "aliases": [],
+      "wikiTitle": "Afrikaans language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shona",
+      "name": "Shona",
+      "aliases": [],
+      "wikiTitle": "Shona language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "malagasy",
+      "name": "Malagasy",
+      "aliases": [],
+      "wikiTitle": "Malagasy language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "wolof",
+      "name": "Wolof",
+      "aliases": [],
+      "wikiTitle": "Wolof language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tigrinya",
+      "name": "Tigrinya",
+      "aliases": [],
+      "wikiTitle": "Tigrinya language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oromo",
+      "name": "Oromo",
+      "aliases": [],
+      "wikiTitle": "Oromo language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kinyarwanda",
+      "name": "Kinyarwanda",
+      "aliases": [],
+      "wikiTitle": "Kinyarwanda language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lingala",
+      "name": "Lingala",
+      "aliases": [],
+      "wikiTitle": "Lingala language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "indonesian",
+      "name": "Indonesian",
+      "aliases": [
+        "bahasa indonesia",
+        "bahasa"
+      ],
+      "wikiTitle": "Indonesian language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "malay",
+      "name": "Malay",
+      "aliases": [
+        "bahasa melayu"
+      ],
+      "wikiTitle": "Malay language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tagalog",
+      "name": "Tagalog",
+      "aliases": [
+        "filipino"
+      ],
+      "wikiTitle": "Tagalog language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vietnamese",
+      "name": "Vietnamese",
+      "aliases": [],
+      "wikiTitle": "Vietnamese language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "thai",
+      "name": "Thai",
+      "aliases": [],
+      "wikiTitle": "Thai language",
+      "manualPopularity": 4
+    },
+    {
+      "id": "khmer",
+      "name": "Khmer",
+      "aliases": [
+        "cambodian"
+      ],
+      "wikiTitle": "Khmer language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lao",
+      "name": "Lao",
+      "aliases": [
+        "laotian"
+      ],
+      "wikiTitle": "Lao language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "burmese",
+      "name": "Burmese",
+      "aliases": [],
+      "wikiTitle": "Burmese language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tibetan",
+      "name": "Tibetan",
+      "aliases": [],
+      "wikiTitle": "Standard Tibetan",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mongolian",
+      "name": "Mongolian",
+      "aliases": [],
+      "wikiTitle": "Mongolian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kazakh",
+      "name": "Kazakh",
+      "aliases": [],
+      "wikiTitle": "Kazakh language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "uzbek",
+      "name": "Uzbek",
+      "aliases": [],
+      "wikiTitle": "Uzbek language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "georgian",
+      "name": "Georgian",
+      "aliases": [],
+      "wikiTitle": "Georgian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "armenian",
+      "name": "Armenian",
+      "aliases": [],
+      "wikiTitle": "Armenian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "azerbaijani",
+      "name": "Azerbaijani",
+      "aliases": [
+        "azeri"
+      ],
+      "wikiTitle": "Azerbaijani language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pashto",
+      "name": "Pashto",
+      "aliases": [],
+      "wikiTitle": "Pashto language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nepali",
+      "name": "Nepali",
+      "aliases": [],
+      "wikiTitle": "Nepali language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sinhala",
+      "name": "Sinhala",
+      "aliases": [
+        "sinhalese"
+      ],
+      "wikiTitle": "Sinhala language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hawaiian",
+      "name": "Hawaiian",
+      "aliases": [],
+      "wikiTitle": "Hawaiian language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "maori",
+      "name": "Māori",
+      "aliases": [
+        "maori",
+        "te reo maori",
+        "te reo"
+      ],
+      "wikiTitle": "Māori language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "samoan",
+      "name": "Samoan",
+      "aliases": [],
+      "wikiTitle": "Samoan language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tongan",
+      "name": "Tongan",
+      "aliases": [],
+      "wikiTitle": "Tongan language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fijian",
+      "name": "Fijian",
+      "aliases": [],
+      "wikiTitle": "Fijian language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "quechua",
+      "name": "Quechua",
+      "aliases": [],
+      "wikiTitle": "Quechua language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "guarani",
+      "name": "Guarani",
+      "aliases": [
+        "guaraní"
+      ],
+      "wikiTitle": "Guarani language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nahuatl",
+      "name": "Nahuatl",
+      "aliases": [],
+      "wikiTitle": "Nahuatl language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "navajo",
+      "name": "Navajo",
+      "aliases": [
+        "diné bizaad"
+      ],
+      "wikiTitle": "Navajo language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cherokee",
+      "name": "Cherokee",
+      "aliases": [],
+      "wikiTitle": "Cherokee language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "inuktitut",
+      "name": "Inuktitut",
+      "aliases": [],
+      "wikiTitle": "Inuktitut language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "greenlandic",
+      "name": "Greenlandic",
+      "aliases": [
+        "kalaallisut"
+      ],
+      "wikiTitle": "Greenlandic language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "esperanto",
+      "name": "Esperanto",
+      "aliases": [],
+      "wikiTitle": "Esperanto language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "klingon",
+      "name": "Klingon",
+      "aliases": [
+        "tlhingan hol"
+      ],
+      "wikiTitle": "Klingon language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sanskrit",
+      "name": "Sanskrit",
+      "aliases": [],
+      "wikiTitle": "Sanskrit language",
+      "manualPopularity": 3
+    },
+    {
+      "id": "old-english",
+      "name": "Old English",
+      "aliases": [
+        "anglo-saxon"
+      ],
+      "wikiTitle": "Old English language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aramaic",
+      "name": "Aramaic",
+      "aliases": [],
+      "wikiTitle": "Aramaic language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coptic",
+      "name": "Coptic",
+      "aliases": [],
+      "wikiTitle": "Coptic language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sumerian",
+      "name": "Sumerian",
+      "aliases": [],
+      "wikiTitle": "Sumerian language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "akkadian",
+      "name": "Akkadian",
+      "aliases": [],
+      "wikiTitle": "Akkadian language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "faroese",
+      "name": "Faroese",
+      "aliases": [],
+      "wikiTitle": "Faroese language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sami",
+      "name": "Sámi",
+      "aliases": [
+        "sami"
+      ],
+      "wikiTitle": "Sámi languages",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sardinian",
+      "name": "Sardinian",
+      "aliases": [],
+      "wikiTitle": "Sardinian language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corsican",
+      "name": "Corsican",
+      "aliases": [],
+      "wikiTitle": "Corsican language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "occitan",
+      "name": "Occitan",
+      "aliases": [],
+      "wikiTitle": "Occitan language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "romansh",
+      "name": "Romansh",
+      "aliases": [],
+      "wikiTitle": "Romansh language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "frisian",
+      "name": "Frisian",
+      "aliases": [
+        "west frisian"
+      ],
+      "wikiTitle": "West Frisian language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "manx",
+      "name": "Manx",
+      "aliases": [],
+      "wikiTitle": "Manx language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "haitian-creole",
+      "name": "Haitian Creole",
+      "aliases": [
+        "kreyol"
+      ],
+      "wikiTitle": "Haitian Creole language",
+      "manualPopularity": 2
+    },
+    {
+      "id": "papiamento",
+      "name": "Papiamento",
+      "aliases": [],
+      "wikiTitle": "Papiamento language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tok-pisin",
+      "name": "Tok Pisin",
+      "aliases": [],
+      "wikiTitle": "Tok Pisin language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cebuano",
+      "name": "Cebuano",
+      "aliases": [],
+      "wikiTitle": "Cebuano language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "javanese",
+      "name": "Javanese",
+      "aliases": [],
+      "wikiTitle": "Javanese language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hmong",
+      "name": "Hmong",
+      "aliases": [],
+      "wikiTitle": "Hmong language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "uyghur",
+      "name": "Uyghur",
+      "aliases": [
+        "uighur"
+      ],
+      "wikiTitle": "Uyghur language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tatar",
+      "name": "Tatar",
+      "aliases": [],
+      "wikiTitle": "Tatar language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chechen",
+      "name": "Chechen",
+      "aliases": [],
+      "wikiTitle": "Chechen language",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ainu",
+      "name": "Ainu",
+      "aliases": [],
+      "wikiTitle": "Ainu language",
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

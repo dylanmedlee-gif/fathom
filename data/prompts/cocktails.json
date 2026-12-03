@@ -1,0 +1,523 @@
+{
+  "id": "cocktails",
+  "text": "Name a cocktail",
+  "category": "food",
+  "notes": "A classic or well-known mixed drink.",
+  "answers": [
+    {
+      "id": "mojito",
+      "name": "Mojito",
+      "aliases": [],
+      "wikiTitle": "Mojito",
+      "manualPopularity": 5
+    },
+    {
+      "id": "margarita",
+      "name": "Margarita",
+      "aliases": [],
+      "wikiTitle": "Margarita",
+      "manualPopularity": 5
+    },
+    {
+      "id": "martini",
+      "name": "Martini",
+      "aliases": [],
+      "wikiTitle": "Martini",
+      "manualPopularity": 5
+    },
+    {
+      "id": "old-fashioned",
+      "name": "Old Fashioned",
+      "aliases": [],
+      "wikiTitle": "Old fashioned (cocktail)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "manhattan",
+      "name": "Manhattan",
+      "aliases": [],
+      "wikiTitle": "Manhattan (cocktail)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "negroni",
+      "name": "Negroni",
+      "aliases": [],
+      "wikiTitle": "Negroni",
+      "manualPopularity": 4
+    },
+    {
+      "id": "daiquiri",
+      "name": "Daiquiri",
+      "aliases": [],
+      "wikiTitle": "Daiquiri",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pina-colada",
+      "name": "Piña Colada",
+      "aliases": [
+        "pina colada"
+      ],
+      "wikiTitle": "Piña Colada",
+      "manualPopularity": 5
+    },
+    {
+      "id": "cosmopolitan",
+      "name": "Cosmopolitan",
+      "aliases": [
+        "cosmo"
+      ],
+      "wikiTitle": "Cosmopolitan (cocktail)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bloody-mary",
+      "name": "Bloody Mary",
+      "aliases": [],
+      "wikiTitle": "Bloody Mary (cocktail)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mai-tai",
+      "name": "Mai Tai",
+      "aliases": [],
+      "wikiTitle": "Mai Tai",
+      "manualPopularity": 3
+    },
+    {
+      "id": "long-island-iced-tea",
+      "name": "Long Island Iced Tea",
+      "aliases": [
+        "long island"
+      ],
+      "wikiTitle": "Long Island Iced Tea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "moscow-mule",
+      "name": "Moscow Mule",
+      "aliases": [],
+      "wikiTitle": "Moscow Mule",
+      "manualPopularity": 4
+    },
+    {
+      "id": "whiskey-sour",
+      "name": "Whiskey Sour",
+      "aliases": [
+        "whisky sour"
+      ],
+      "wikiTitle": "Whiskey Sour",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gin-and-tonic",
+      "name": "Gin and Tonic",
+      "aliases": [
+        "g and t",
+        "gin tonic"
+      ],
+      "wikiTitle": "Gin and Tonic",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tom-collins",
+      "name": "Tom Collins",
+      "aliases": [],
+      "wikiTitle": "Tom Collins",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mint-julep",
+      "name": "Mint Julep",
+      "aliases": [],
+      "wikiTitle": "Mint Julep",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sidecar",
+      "name": "Sidecar",
+      "aliases": [],
+      "wikiTitle": "Sidecar (cocktail)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "caipirinha",
+      "name": "Caipirinha",
+      "aliases": [],
+      "wikiTitle": "Caipirinha",
+      "manualPopularity": 3
+    },
+    {
+      "id": "paloma",
+      "name": "Paloma",
+      "aliases": [],
+      "wikiTitle": "Paloma (cocktail)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aperol-spritz",
+      "name": "Aperol Spritz",
+      "aliases": [
+        "spritz",
+        "spritz veneziano"
+      ],
+      "wikiTitle": "Spritz (cocktail)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bellini",
+      "name": "Bellini",
+      "aliases": [],
+      "wikiTitle": "Bellini (cocktail)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mimosa",
+      "name": "Mimosa",
+      "aliases": [],
+      "wikiTitle": "Mimosa (cocktail)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sex-on-the-beach",
+      "name": "Sex on the Beach",
+      "aliases": [],
+      "wikiTitle": "Sex on the Beach",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tequila-sunrise",
+      "name": "Tequila Sunrise",
+      "aliases": [],
+      "wikiTitle": "Tequila Sunrise",
+      "manualPopularity": 4
+    },
+    {
+      "id": "espresso-martini",
+      "name": "Espresso Martini",
+      "aliases": [],
+      "wikiTitle": "Espresso Martini",
+      "manualPopularity": 4
+    },
+    {
+      "id": "white-russian",
+      "name": "White Russian",
+      "aliases": [],
+      "wikiTitle": "White Russian",
+      "manualPopularity": 4
+    },
+    {
+      "id": "black-russian",
+      "name": "Black Russian",
+      "aliases": [],
+      "wikiTitle": "Black Russian",
+      "manualPopularity": 2
+    },
+    {
+      "id": "screwdriver",
+      "name": "Screwdriver",
+      "aliases": [],
+      "wikiTitle": "Screwdriver (cocktail)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cuba-libre",
+      "name": "Cuba Libre",
+      "aliases": [
+        "rum and coke"
+      ],
+      "wikiTitle": "Cuba Libre",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dark-n-stormy",
+      "name": "Dark 'n' Stormy",
+      "aliases": [
+        "dark and stormy",
+        "dark n stormy"
+      ],
+      "wikiTitle": "Dark 'n' Stormy",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pisco-sour",
+      "name": "Pisco Sour",
+      "aliases": [],
+      "wikiTitle": "Pisco Sour",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sazerac",
+      "name": "Sazerac",
+      "aliases": [],
+      "wikiTitle": "Sazerac",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gimlet",
+      "name": "Gimlet",
+      "aliases": [],
+      "wikiTitle": "Gimlet (cocktail)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "french-75",
+      "name": "French 75",
+      "aliases": [],
+      "wikiTitle": "French 75 (cocktail)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aviation",
+      "name": "Aviation",
+      "aliases": [],
+      "wikiTitle": "Aviation (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "last-word",
+      "name": "Last Word",
+      "aliases": [],
+      "wikiTitle": "Last Word (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "aliases": [],
+      "wikiTitle": "Bramble (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corpse-reviver",
+      "name": "Corpse Reviver",
+      "aliases": [
+        "corpse reviver no 2",
+        "corpse reviver 2"
+      ],
+      "wikiTitle": "Corpse Reviver",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "singapore-sling",
+      "name": "Singapore Sling",
+      "aliases": [],
+      "wikiTitle": "Singapore Sling",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "aliases": [],
+      "wikiTitle": "Zombie (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hurricane",
+      "name": "Hurricane",
+      "aliases": [],
+      "wikiTitle": "Hurricane (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "blue-lagoon",
+      "name": "Blue Lagoon",
+      "aliases": [],
+      "wikiTitle": "Blue Lagoon (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kir-royale",
+      "name": "Kir Royale",
+      "aliases": [
+        "kir"
+      ],
+      "wikiTitle": "Kir Royale",
+      "manualPopularity": 2
+    },
+    {
+      "id": "irish-coffee",
+      "name": "Irish Coffee",
+      "aliases": [],
+      "wikiTitle": "Irish Coffee",
+      "manualPopularity": 3
+    },
+    {
+      "id": "grasshopper",
+      "name": "Grasshopper",
+      "aliases": [],
+      "wikiTitle": "Grasshopper (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brandy-alexander",
+      "name": "Brandy Alexander",
+      "aliases": [
+        "alexander"
+      ],
+      "wikiTitle": "Brandy Alexander",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bee-s-knees",
+      "name": "Bee's Knees",
+      "aliases": [
+        "bees knees"
+      ],
+      "wikiTitle": "Bee's Knees (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "boulevardier",
+      "name": "Boulevardier",
+      "aliases": [],
+      "wikiTitle": "Boulevardier (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "aliases": [
+        "vesper martini"
+      ],
+      "wikiTitle": "Vesper (cocktail)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "aliases": [],
+      "wikiTitle": "Americano (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rob-roy",
+      "name": "Rob Roy",
+      "aliases": [],
+      "wikiTitle": "Rob Roy (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rusty-nail",
+      "name": "Rusty Nail",
+      "aliases": [],
+      "wikiTitle": "Rusty Nail",
+      "manualPopularity": 1
+    },
+    {
+      "id": "godfather",
+      "name": "Godfather",
+      "aliases": [],
+      "wikiTitle": "Godfather (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "harvey-wallbanger",
+      "name": "Harvey Wallbanger",
+      "aliases": [],
+      "wikiTitle": "Harvey Wallbanger",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sea-breeze",
+      "name": "Sea Breeze",
+      "aliases": [],
+      "wikiTitle": "Sea Breeze (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cape-codder",
+      "name": "Cape Codder",
+      "aliases": [
+        "vodka cranberry"
+      ],
+      "wikiTitle": "Cape Codder",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mudslide",
+      "name": "Mudslide",
+      "aliases": [],
+      "wikiTitle": "Mudslide (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "penicillin",
+      "name": "Penicillin",
+      "aliases": [],
+      "wikiTitle": "Penicillin (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hanky-panky",
+      "name": "Hanky Panky",
+      "aliases": [],
+      "wikiTitle": "Hanky panky (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "clover-club",
+      "name": "Clover Club",
+      "aliases": [],
+      "wikiTitle": "Clover Club Cocktail",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ramos-gin-fizz",
+      "name": "Ramos Gin Fizz",
+      "aliases": [
+        "gin fizz"
+      ],
+      "wikiTitle": "Ramos Gin Fizz",
+      "manualPopularity": 1
+    },
+    {
+      "id": "paper-plane",
+      "name": "Paper Plane",
+      "aliases": [],
+      "wikiTitle": "Paper Plane (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jungle-bird",
+      "name": "Jungle Bird",
+      "aliases": [],
+      "wikiTitle": "Jungle Bird",
+      "manualPopularity": 1
+    },
+    {
+      "id": "painkiller",
+      "name": "Painkiller",
+      "aliases": [],
+      "wikiTitle": "Painkiller (cocktail)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caesar",
+      "name": "Caesar",
+      "aliases": [
+        "bloody caesar"
+      ],
+      "wikiTitle": "Caesar (cocktail)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "michelada",
+      "name": "Michelada",
+      "aliases": [],
+      "wikiTitle": "Michelada",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pornstar-martini",
+      "name": "Pornstar Martini",
+      "aliases": [
+        "passion fruit martini"
+      ],
+      "wikiTitle": "Pornstar Martini",
+      "manualPopularity": 3
+    }
+  ]
+}

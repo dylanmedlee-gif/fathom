@@ -1,0 +1,515 @@
+{
+  "id": "fabrics",
+  "text": "Name a fabric",
+  "category": "materials",
+  "answers": [
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "aliases": [],
+      "wikiTitle": "Cotton",
+      "manualPopularity": 5
+    },
+    {
+      "id": "silk",
+      "name": "Silk",
+      "aliases": [],
+      "wikiTitle": "Silk",
+      "manualPopularity": 5
+    },
+    {
+      "id": "wool",
+      "name": "Wool",
+      "aliases": [],
+      "wikiTitle": "Wool",
+      "manualPopularity": 5
+    },
+    {
+      "id": "linen",
+      "name": "Linen",
+      "aliases": [],
+      "wikiTitle": "Linen",
+      "manualPopularity": 5
+    },
+    {
+      "id": "polyester",
+      "name": "Polyester",
+      "aliases": [],
+      "wikiTitle": "Polyester",
+      "manualPopularity": 5
+    },
+    {
+      "id": "nylon",
+      "name": "Nylon",
+      "aliases": [],
+      "wikiTitle": "Nylon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "denim",
+      "name": "Denim",
+      "aliases": [],
+      "wikiTitle": "Denim",
+      "manualPopularity": 5
+    },
+    {
+      "id": "leather",
+      "name": "Leather",
+      "aliases": [],
+      "wikiTitle": "Leather",
+      "manualPopularity": 4
+    },
+    {
+      "id": "velvet",
+      "name": "Velvet",
+      "aliases": [],
+      "wikiTitle": "Velvet",
+      "manualPopularity": 4
+    },
+    {
+      "id": "satin",
+      "name": "Satin",
+      "aliases": [],
+      "wikiTitle": "Satin",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chiffon",
+      "name": "Chiffon",
+      "aliases": [],
+      "wikiTitle": "Chiffon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lace",
+      "name": "Lace",
+      "aliases": [],
+      "wikiTitle": "Lace",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tweed",
+      "name": "Tweed",
+      "aliases": [],
+      "wikiTitle": "Tweed (cloth)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "corduroy",
+      "name": "Corduroy",
+      "aliases": [
+        "cord"
+      ],
+      "wikiTitle": "Corduroy",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cashmere",
+      "name": "Cashmere",
+      "aliases": [],
+      "wikiTitle": "Cashmere wool",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fleece",
+      "name": "Fleece",
+      "aliases": [],
+      "wikiTitle": "Polar fleece",
+      "manualPopularity": 3
+    },
+    {
+      "id": "flannel",
+      "name": "Flannel",
+      "aliases": [],
+      "wikiTitle": "Flannel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "jersey",
+      "name": "Jersey",
+      "aliases": [],
+      "wikiTitle": "Jersey (fabric)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "spandex",
+      "name": "Spandex",
+      "aliases": [
+        "lycra",
+        "elastane"
+      ],
+      "wikiTitle": "Spandex",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rayon",
+      "name": "Rayon",
+      "aliases": [
+        "viscose"
+      ],
+      "wikiTitle": "Rayon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "suede",
+      "name": "Suede",
+      "aliases": [],
+      "wikiTitle": "Suede",
+      "manualPopularity": 3
+    },
+    {
+      "id": "felt",
+      "name": "Felt",
+      "aliases": [],
+      "wikiTitle": "Felt",
+      "manualPopularity": 3
+    },
+    {
+      "id": "canvas",
+      "name": "Canvas",
+      "aliases": [],
+      "wikiTitle": "Canvas",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chenille",
+      "name": "Chenille",
+      "aliases": [],
+      "wikiTitle": "Chenille fabric",
+      "manualPopularity": 2
+    },
+    {
+      "id": "muslin",
+      "name": "Muslin",
+      "aliases": [],
+      "wikiTitle": "Muslin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gingham",
+      "name": "Gingham",
+      "aliases": [],
+      "wikiTitle": "Gingham",
+      "manualPopularity": 2
+    },
+    {
+      "id": "organza",
+      "name": "Organza",
+      "aliases": [],
+      "wikiTitle": "Organza",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tulle",
+      "name": "Tulle",
+      "aliases": [],
+      "wikiTitle": "Tulle (netting)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "taffeta",
+      "name": "Taffeta",
+      "aliases": [],
+      "wikiTitle": "Taffeta",
+      "manualPopularity": 2
+    },
+    {
+      "id": "crepe",
+      "name": "Crêpe",
+      "aliases": [
+        "crepe"
+      ],
+      "wikiTitle": "Crêpe (textile)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "georgette",
+      "name": "Georgette",
+      "aliases": [],
+      "wikiTitle": "Georgette (fabric)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "poplin",
+      "name": "Poplin",
+      "aliases": [],
+      "wikiTitle": "Poplin",
+      "manualPopularity": 2
+    },
+    {
+      "id": "seersucker",
+      "name": "Seersucker",
+      "aliases": [],
+      "wikiTitle": "Seersucker",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chambray",
+      "name": "Chambray",
+      "aliases": [],
+      "wikiTitle": "Chambray",
+      "manualPopularity": 1
+    },
+    {
+      "id": "twill",
+      "name": "Twill",
+      "aliases": [],
+      "wikiTitle": "Twill",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gabardine",
+      "name": "Gabardine",
+      "aliases": [],
+      "wikiTitle": "Gabardine",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jacquard",
+      "name": "Jacquard",
+      "aliases": [],
+      "wikiTitle": "Jacquard weaving",
+      "manualPopularity": 1
+    },
+    {
+      "id": "damask",
+      "name": "Damask",
+      "aliases": [],
+      "wikiTitle": "Damask",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brocade",
+      "name": "Brocade",
+      "aliases": [],
+      "wikiTitle": "Brocade",
+      "manualPopularity": 2
+    },
+    {
+      "id": "calico",
+      "name": "Calico",
+      "aliases": [],
+      "wikiTitle": "Calico (textile)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tartan",
+      "name": "Tartan",
+      "aliases": [
+        "plaid"
+      ],
+      "wikiTitle": "Tartan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mohair",
+      "name": "Mohair",
+      "aliases": [],
+      "wikiTitle": "Mohair",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alpaca",
+      "name": "Alpaca",
+      "aliases": [
+        "alpaca wool"
+      ],
+      "wikiTitle": "Alpaca fiber",
+      "manualPopularity": 1
+    },
+    {
+      "id": "angora",
+      "name": "Angora",
+      "aliases": [
+        "angora wool"
+      ],
+      "wikiTitle": "Angora wool",
+      "manualPopularity": 1
+    },
+    {
+      "id": "merino",
+      "name": "Merino",
+      "aliases": [
+        "merino wool"
+      ],
+      "wikiTitle": "Merino",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hemp",
+      "name": "Hemp",
+      "aliases": [],
+      "wikiTitle": "Hemp",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jute",
+      "name": "Jute",
+      "aliases": [],
+      "wikiTitle": "Jute",
+      "manualPopularity": 2
+    },
+    {
+      "id": "burlap",
+      "name": "Burlap",
+      "aliases": [
+        "hessian"
+      ],
+      "wikiTitle": "Burlap",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lyocell",
+      "name": "Lyocell",
+      "aliases": [
+        "tencel"
+      ],
+      "wikiTitle": "Lyocell",
+      "manualPopularity": 1
+    },
+    {
+      "id": "acrylic",
+      "name": "Acrylic",
+      "aliases": [],
+      "wikiTitle": "Acrylic fiber",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oilcloth",
+      "name": "Oilcloth",
+      "aliases": [],
+      "wikiTitle": "Oilcloth",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chintz",
+      "name": "Chintz",
+      "aliases": [],
+      "wikiTitle": "Chintz",
+      "manualPopularity": 1
+    },
+    {
+      "id": "voile",
+      "name": "Voile",
+      "aliases": [],
+      "wikiTitle": "Voile",
+      "manualPopularity": 1
+    },
+    {
+      "id": "batiste",
+      "name": "Batiste",
+      "aliases": [],
+      "wikiTitle": "Batiste",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lawn",
+      "name": "Lawn",
+      "aliases": [
+        "lawn cloth"
+      ],
+      "wikiTitle": "Lawn cloth",
+      "manualPopularity": 1
+    },
+    {
+      "id": "madras",
+      "name": "Madras",
+      "aliases": [],
+      "wikiTitle": "Madras (cloth)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "khadi",
+      "name": "Khadi",
+      "aliases": [],
+      "wikiTitle": "Khadi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "terry-cloth",
+      "name": "Terry Cloth",
+      "aliases": [
+        "terrycloth",
+        "towelling",
+        "toweling"
+      ],
+      "wikiTitle": "Terry Cloth",
+      "manualPopularity": 2
+    },
+    {
+      "id": "microfibre",
+      "name": "Microfibre",
+      "aliases": [
+        "microfiber"
+      ],
+      "wikiTitle": "Microfibre",
+      "manualPopularity": 2
+    },
+    {
+      "id": "neoprene",
+      "name": "Neoprene",
+      "aliases": [],
+      "wikiTitle": "Neoprene",
+      "manualPopularity": 2
+    },
+    {
+      "id": "sharkskin",
+      "name": "Sharkskin",
+      "aliases": [],
+      "wikiTitle": "Sharkskin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "toile",
+      "name": "Toile",
+      "aliases": [],
+      "wikiTitle": "Toile",
+      "manualPopularity": 1
+    },
+    {
+      "id": "moleskin",
+      "name": "Moleskin",
+      "aliases": [],
+      "wikiTitle": "Moleskin",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bombazine",
+      "name": "Bombazine",
+      "aliases": [],
+      "wikiTitle": "Bombazine",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "sateen",
+      "name": "Sateen",
+      "aliases": [],
+      "wikiTitle": "Sateen",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ripstop",
+      "name": "Ripstop",
+      "aliases": [],
+      "wikiTitle": "Ripstop",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gore-tex",
+      "name": "Gore-Tex",
+      "aliases": [
+        "goretex"
+      ],
+      "wikiTitle": "Gore-Tex",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cheesecloth",
+      "name": "Cheesecloth",
+      "aliases": [],
+      "wikiTitle": "Cheesecloth",
+      "manualPopularity": 2
+    }
+  ]
+}

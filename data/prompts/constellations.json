@@ -1,0 +1,649 @@
+{
+  "id": "constellations",
+  "text": "Name a constellation",
+  "category": "space",
+  "notes": "One of the 88 IAU constellations (asterisms like the Big Dipper don't count).",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "andromeda",
+      "name": "Andromeda",
+      "aliases": [],
+      "wikiTitle": "Andromeda (constellation)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "antlia",
+      "name": "Antlia",
+      "aliases": [],
+      "wikiTitle": "Antlia (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "apus",
+      "name": "Apus",
+      "aliases": [],
+      "wikiTitle": "Apus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aquarius",
+      "name": "Aquarius",
+      "aliases": [],
+      "wikiTitle": "Aquarius (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "aquila",
+      "name": "Aquila",
+      "aliases": [],
+      "wikiTitle": "Aquila (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ara",
+      "name": "Ara",
+      "aliases": [],
+      "wikiTitle": "Ara (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aries",
+      "name": "Aries",
+      "aliases": [],
+      "wikiTitle": "Aries (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "auriga",
+      "name": "Auriga",
+      "aliases": [],
+      "wikiTitle": "Auriga (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bootes",
+      "name": "Boötes",
+      "aliases": [
+        "bootes"
+      ],
+      "wikiTitle": "Boötes (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "caelum",
+      "name": "Caelum",
+      "aliases": [],
+      "wikiTitle": "Caelum (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "camelopardalis",
+      "name": "Camelopardalis",
+      "aliases": [],
+      "wikiTitle": "Camelopardalis (constellation)",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "cancer",
+      "name": "Cancer",
+      "aliases": [],
+      "wikiTitle": "Cancer (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "canes-venatici",
+      "name": "Canes Venatici",
+      "aliases": [],
+      "wikiTitle": "Canes Venatici (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "canis-major",
+      "name": "Canis Major",
+      "aliases": [
+        "great dog"
+      ],
+      "wikiTitle": "Canis Major (constellation)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "canis-minor",
+      "name": "Canis Minor",
+      "aliases": [
+        "lesser dog",
+        "little dog"
+      ],
+      "wikiTitle": "Canis Minor (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "capricornus",
+      "name": "Capricornus",
+      "aliases": [
+        "capricorn"
+      ],
+      "wikiTitle": "Capricornus (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "carina",
+      "name": "Carina",
+      "aliases": [],
+      "wikiTitle": "Carina (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cassiopeia",
+      "name": "Cassiopeia",
+      "aliases": [],
+      "wikiTitle": "Cassiopeia (constellation)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "centaurus",
+      "name": "Centaurus",
+      "aliases": [],
+      "wikiTitle": "Centaurus (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cepheus",
+      "name": "Cepheus",
+      "aliases": [],
+      "wikiTitle": "Cepheus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cetus",
+      "name": "Cetus",
+      "aliases": [],
+      "wikiTitle": "Cetus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chamaeleon",
+      "name": "Chamaeleon",
+      "aliases": [
+        "chameleon"
+      ],
+      "wikiTitle": "Chamaeleon (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "circinus",
+      "name": "Circinus",
+      "aliases": [],
+      "wikiTitle": "Circinus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "columba",
+      "name": "Columba",
+      "aliases": [],
+      "wikiTitle": "Columba (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "coma-berenices",
+      "name": "Coma Berenices",
+      "aliases": [],
+      "wikiTitle": "Coma Berenices (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corona-australis",
+      "name": "Corona Australis",
+      "aliases": [],
+      "wikiTitle": "Corona Australis (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corona-borealis",
+      "name": "Corona Borealis",
+      "aliases": [],
+      "wikiTitle": "Corona Borealis (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corvus",
+      "name": "Corvus",
+      "aliases": [],
+      "wikiTitle": "Corvus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "crater",
+      "name": "Crater",
+      "aliases": [],
+      "wikiTitle": "Crater (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "crux",
+      "name": "Crux",
+      "aliases": [
+        "southern cross"
+      ],
+      "wikiTitle": "Crux (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cygnus",
+      "name": "Cygnus",
+      "aliases": [
+        "northern cross"
+      ],
+      "wikiTitle": "Cygnus (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "delphinus",
+      "name": "Delphinus",
+      "aliases": [],
+      "wikiTitle": "Delphinus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dorado",
+      "name": "Dorado",
+      "aliases": [],
+      "wikiTitle": "Dorado (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "draco",
+      "name": "Draco",
+      "aliases": [],
+      "wikiTitle": "Draco (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "equuleus",
+      "name": "Equuleus",
+      "aliases": [],
+      "wikiTitle": "Equuleus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "eridanus",
+      "name": "Eridanus",
+      "aliases": [],
+      "wikiTitle": "Eridanus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fornax",
+      "name": "Fornax",
+      "aliases": [],
+      "wikiTitle": "Fornax (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "aliases": [],
+      "wikiTitle": "Gemini (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "grus",
+      "name": "Grus",
+      "aliases": [],
+      "wikiTitle": "Grus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hercules",
+      "name": "Hercules",
+      "aliases": [],
+      "wikiTitle": "Hercules (constellation)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "horologium",
+      "name": "Horologium",
+      "aliases": [],
+      "wikiTitle": "Horologium (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "aliases": [],
+      "wikiTitle": "Hydra (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hydrus",
+      "name": "Hydrus",
+      "aliases": [],
+      "wikiTitle": "Hydrus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "indus",
+      "name": "Indus",
+      "aliases": [],
+      "wikiTitle": "Indus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lacerta",
+      "name": "Lacerta",
+      "aliases": [],
+      "wikiTitle": "Lacerta (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "aliases": [],
+      "wikiTitle": "Leo (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "leo-minor",
+      "name": "Leo Minor",
+      "aliases": [],
+      "wikiTitle": "Leo Minor (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lepus",
+      "name": "Lepus",
+      "aliases": [],
+      "wikiTitle": "Lepus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "libra",
+      "name": "Libra",
+      "aliases": [],
+      "wikiTitle": "Libra (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lupus",
+      "name": "Lupus",
+      "aliases": [],
+      "wikiTitle": "Lupus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lynx",
+      "name": "Lynx",
+      "aliases": [],
+      "wikiTitle": "Lynx (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lyra",
+      "name": "Lyra",
+      "aliases": [],
+      "wikiTitle": "Lyra (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mensa",
+      "name": "Mensa",
+      "aliases": [],
+      "wikiTitle": "Mensa (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "microscopium",
+      "name": "Microscopium",
+      "aliases": [],
+      "wikiTitle": "Microscopium (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "monoceros",
+      "name": "Monoceros",
+      "aliases": [],
+      "wikiTitle": "Monoceros (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "musca",
+      "name": "Musca",
+      "aliases": [],
+      "wikiTitle": "Musca (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "norma",
+      "name": "Norma",
+      "aliases": [],
+      "wikiTitle": "Norma (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "octans",
+      "name": "Octans",
+      "aliases": [],
+      "wikiTitle": "Octans (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ophiuchus",
+      "name": "Ophiuchus",
+      "aliases": [],
+      "wikiTitle": "Ophiuchus (constellation)",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "orion",
+      "name": "Orion",
+      "aliases": [],
+      "wikiTitle": "Orion (constellation)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "pavo",
+      "name": "Pavo",
+      "aliases": [],
+      "wikiTitle": "Pavo (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus",
+      "aliases": [],
+      "wikiTitle": "Pegasus (constellation)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "perseus",
+      "name": "Perseus",
+      "aliases": [],
+      "wikiTitle": "Perseus (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "aliases": [],
+      "wikiTitle": "Phoenix (constellation)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pictor",
+      "name": "Pictor",
+      "aliases": [],
+      "wikiTitle": "Pictor (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pisces",
+      "name": "Pisces",
+      "aliases": [],
+      "wikiTitle": "Pisces (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "piscis-austrinus",
+      "name": "Piscis Austrinus",
+      "aliases": [],
+      "wikiTitle": "Piscis Austrinus (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "puppis",
+      "name": "Puppis",
+      "aliases": [],
+      "wikiTitle": "Puppis (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pyxis",
+      "name": "Pyxis",
+      "aliases": [],
+      "wikiTitle": "Pyxis (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "reticulum",
+      "name": "Reticulum",
+      "aliases": [],
+      "wikiTitle": "Reticulum (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sagitta",
+      "name": "Sagitta",
+      "aliases": [],
+      "wikiTitle": "Sagitta (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sagittarius",
+      "name": "Sagittarius",
+      "aliases": [],
+      "wikiTitle": "Sagittarius (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "scorpius",
+      "name": "Scorpius",
+      "aliases": [
+        "scorpio"
+      ],
+      "wikiTitle": "Scorpius (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sculptor",
+      "name": "Sculptor",
+      "aliases": [],
+      "wikiTitle": "Sculptor (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scutum",
+      "name": "Scutum",
+      "aliases": [],
+      "wikiTitle": "Scutum (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "serpens",
+      "name": "Serpens",
+      "aliases": [],
+      "wikiTitle": "Serpens (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sextans",
+      "name": "Sextans",
+      "aliases": [],
+      "wikiTitle": "Sextans (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "taurus",
+      "name": "Taurus",
+      "aliases": [],
+      "wikiTitle": "Taurus (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "telescopium",
+      "name": "Telescopium",
+      "aliases": [],
+      "wikiTitle": "Telescopium (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "triangulum",
+      "name": "Triangulum",
+      "aliases": [],
+      "wikiTitle": "Triangulum (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "triangulum-australe",
+      "name": "Triangulum Australe",
+      "aliases": [],
+      "wikiTitle": "Triangulum Australe (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tucana",
+      "name": "Tucana",
+      "aliases": [],
+      "wikiTitle": "Tucana (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ursa-major",
+      "name": "Ursa Major",
+      "aliases": [
+        "great bear"
+      ],
+      "wikiTitle": "Ursa Major (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ursa-minor",
+      "name": "Ursa Minor",
+      "aliases": [
+        "little bear",
+        "lesser bear"
+      ],
+      "wikiTitle": "Ursa Minor (constellation)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vela",
+      "name": "Vela",
+      "aliases": [],
+      "wikiTitle": "Vela (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "virgo",
+      "name": "Virgo",
+      "aliases": [],
+      "wikiTitle": "Virgo (constellation)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "volans",
+      "name": "Volans",
+      "aliases": [],
+      "wikiTitle": "Volans (constellation)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vulpecula",
+      "name": "Vulpecula",
+      "aliases": [],
+      "wikiTitle": "Vulpecula (constellation)",
+      "manualPopularity": 1
+    }
+  ]
+}

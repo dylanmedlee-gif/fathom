@@ -1,0 +1,645 @@
+{
+  "id": "flowers",
+  "text": "Name a flower",
+  "category": "plants",
+  "answers": [
+    {
+      "id": "rose",
+      "name": "Rose",
+      "aliases": [],
+      "wikiTitle": "Rose",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tulip",
+      "name": "Tulip",
+      "aliases": [],
+      "wikiTitle": "Tulip",
+      "manualPopularity": 5
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "aliases": [],
+      "wikiTitle": "Bellis perennis",
+      "manualPopularity": 5
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "aliases": [],
+      "wikiTitle": "Helianthus annuus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lily",
+      "name": "Lily",
+      "aliases": [],
+      "wikiTitle": "Lilium",
+      "manualPopularity": 5
+    },
+    {
+      "id": "orchid",
+      "name": "Orchid",
+      "aliases": [],
+      "wikiTitle": "Orchidaceae",
+      "manualPopularity": 5
+    },
+    {
+      "id": "daffodil",
+      "name": "Daffodil",
+      "aliases": [
+        "narcissus"
+      ],
+      "wikiTitle": "Narcissus (plant)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "carnation",
+      "name": "Carnation",
+      "aliases": [],
+      "wikiTitle": "Dianthus caryophyllus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "chrysanthemum",
+      "name": "Chrysanthemum",
+      "aliases": [
+        "mum",
+        "mums"
+      ],
+      "wikiTitle": "Chrysanthemum",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "aliases": [],
+      "wikiTitle": "Lavandula",
+      "manualPopularity": 4
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "aliases": [],
+      "wikiTitle": "Syringa vulgaris",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hydrangea",
+      "name": "Hydrangea",
+      "aliases": [],
+      "wikiTitle": "Hydrangea",
+      "manualPopularity": 4
+    },
+    {
+      "id": "peony",
+      "name": "Peony",
+      "aliases": [
+        "paeonia"
+      ],
+      "wikiTitle": "Paeonia",
+      "manualPopularity": 4
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "aliases": [],
+      "wikiTitle": "Iris (plant)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "poppy",
+      "name": "Poppy",
+      "aliases": [],
+      "wikiTitle": "Papaver",
+      "manualPopularity": 4
+    },
+    {
+      "id": "marigold",
+      "name": "Marigold",
+      "aliases": [],
+      "wikiTitle": "Tagetes",
+      "manualPopularity": 4
+    },
+    {
+      "id": "dahlia",
+      "name": "Dahlia",
+      "aliases": [],
+      "wikiTitle": "Dahlia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "geranium",
+      "name": "Geranium",
+      "aliases": [
+        "pelargonium"
+      ],
+      "wikiTitle": "Pelargonium",
+      "manualPopularity": 3
+    },
+    {
+      "id": "petunia",
+      "name": "Petunia",
+      "aliases": [],
+      "wikiTitle": "Petunia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pansy",
+      "name": "Pansy",
+      "aliases": [],
+      "wikiTitle": "Pansy",
+      "manualPopularity": 3
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "aliases": [],
+      "wikiTitle": "Viola (plant)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "begonia",
+      "name": "Begonia",
+      "aliases": [],
+      "wikiTitle": "Begonia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "azalea",
+      "name": "Azalea",
+      "aliases": [],
+      "wikiTitle": "Azalea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rhododendron",
+      "name": "Rhododendron",
+      "aliases": [],
+      "wikiTitle": "Rhododendron",
+      "manualPopularity": 3
+    },
+    {
+      "id": "camellia",
+      "name": "Camellia",
+      "aliases": [],
+      "wikiTitle": "Camellia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gardenia",
+      "name": "Gardenia",
+      "aliases": [],
+      "wikiTitle": "Gardenia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "aliases": [],
+      "wikiTitle": "Jasmine",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hibiscus",
+      "name": "Hibiscus",
+      "aliases": [],
+      "wikiTitle": "Hibiscus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "magnolia",
+      "name": "Magnolia",
+      "aliases": [],
+      "wikiTitle": "Magnolia",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus",
+      "aliases": [],
+      "wikiTitle": "Nelumbo nucifera",
+      "manualPopularity": 3
+    },
+    {
+      "id": "water-lily",
+      "name": "Water Lily",
+      "aliases": [
+        "waterlily"
+      ],
+      "wikiTitle": "Nymphaeaceae",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bluebell",
+      "name": "Bluebell",
+      "aliases": [],
+      "wikiTitle": "Hyacinthoides non-scripta",
+      "manualPopularity": 3
+    },
+    {
+      "id": "buttercup",
+      "name": "Buttercup",
+      "aliases": [],
+      "wikiTitle": "Ranunculus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dandelion",
+      "name": "Dandelion",
+      "aliases": [],
+      "wikiTitle": "Taraxacum",
+      "manualPopularity": 4
+    },
+    {
+      "id": "forget-me-not",
+      "name": "Forget-me-not",
+      "aliases": [
+        "forget me not"
+      ],
+      "wikiTitle": "Myosotis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "foxglove",
+      "name": "Foxglove",
+      "aliases": [],
+      "wikiTitle": "Digitalis purpurea",
+      "manualPopularity": 3
+    },
+    {
+      "id": "snapdragon",
+      "name": "Snapdragon",
+      "aliases": [],
+      "wikiTitle": "Antirrhinum",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sweet-pea",
+      "name": "Sweet Pea",
+      "aliases": [],
+      "wikiTitle": "Lathyrus odoratus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gerbera",
+      "name": "Gerbera",
+      "aliases": [
+        "gerbera daisy"
+      ],
+      "wikiTitle": "Gerbera",
+      "manualPopularity": 2
+    },
+    {
+      "id": "zinnia",
+      "name": "Zinnia",
+      "aliases": [],
+      "wikiTitle": "Zinnia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "aster",
+      "name": "Aster",
+      "aliases": [],
+      "wikiTitle": "Aster (plant)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "aliases": [],
+      "wikiTitle": "Cosmos (plant)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "freesia",
+      "name": "Freesia",
+      "aliases": [],
+      "wikiTitle": "Freesia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gladiolus",
+      "name": "Gladiolus",
+      "aliases": [
+        "gladioli",
+        "glads"
+      ],
+      "wikiTitle": "Gladiolus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hyacinth",
+      "name": "Hyacinth",
+      "aliases": [],
+      "wikiTitle": "Hyacinth (plant)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "crocus",
+      "name": "Crocus",
+      "aliases": [],
+      "wikiTitle": "Crocus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "snowdrop",
+      "name": "Snowdrop",
+      "aliases": [],
+      "wikiTitle": "Galanthus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "primrose",
+      "name": "Primrose",
+      "aliases": [],
+      "wikiTitle": "Primula vulgaris",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cowslip",
+      "name": "Cowslip",
+      "aliases": [],
+      "wikiTitle": "Primula veris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "anemone",
+      "name": "Anemone",
+      "aliases": [],
+      "wikiTitle": "Anemone",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ranunculus",
+      "name": "Ranunculus",
+      "aliases": [
+        "persian buttercup"
+      ],
+      "wikiTitle": "Ranunculus asiaticus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "delphinium",
+      "name": "Delphinium",
+      "aliases": [
+        "larkspur"
+      ],
+      "wikiTitle": "Delphinium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lupin",
+      "name": "Lupin",
+      "aliases": [
+        "lupine"
+      ],
+      "wikiTitle": "Lupinus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "hollyhock",
+      "name": "Hollyhock",
+      "aliases": [],
+      "wikiTitle": "Alcea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "honeysuckle",
+      "name": "Honeysuckle",
+      "aliases": [],
+      "wikiTitle": "Lonicera",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wisteria",
+      "name": "Wisteria",
+      "aliases": [],
+      "wikiTitle": "Wisteria",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bougainvillea",
+      "name": "Bougainvillea",
+      "aliases": [],
+      "wikiTitle": "Bougainvillea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "clematis",
+      "name": "Clematis",
+      "aliases": [],
+      "wikiTitle": "Clematis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "morning-glory",
+      "name": "Morning Glory",
+      "aliases": [],
+      "wikiTitle": "Morning Glory",
+      "manualPopularity": 2
+    },
+    {
+      "id": "edelweiss",
+      "name": "Edelweiss",
+      "aliases": [],
+      "wikiTitle": "Edelweiss",
+      "manualPopularity": 2
+    },
+    {
+      "id": "heather",
+      "name": "Heather",
+      "aliases": [],
+      "wikiTitle": "Calluna",
+      "manualPopularity": 2
+    },
+    {
+      "id": "protea",
+      "name": "Protea",
+      "aliases": [],
+      "wikiTitle": "Protea",
+      "manualPopularity": 2
+    },
+    {
+      "id": "bird-of-paradise",
+      "name": "Bird of Paradise",
+      "aliases": [
+        "strelitzia"
+      ],
+      "wikiTitle": "Strelitzia",
+      "manualPopularity": 2
+    },
+    {
+      "id": "frangipani",
+      "name": "Frangipani",
+      "aliases": [
+        "plumeria"
+      ],
+      "wikiTitle": "Plumeria",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cherry-blossom",
+      "name": "Cherry Blossom",
+      "aliases": [
+        "sakura"
+      ],
+      "wikiTitle": "Cherry Blossom",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lily-of-the-valley",
+      "name": "Lily of the Valley",
+      "aliases": [],
+      "wikiTitle": "Lily of the Valley",
+      "manualPopularity": 3
+    },
+    {
+      "id": "calla-lily",
+      "name": "Calla Lily",
+      "aliases": [
+        "calla",
+        "arum lily"
+      ],
+      "wikiTitle": "Zantedeschia aethiopica",
+      "manualPopularity": 2
+    },
+    {
+      "id": "amaryllis",
+      "name": "Amaryllis",
+      "aliases": [],
+      "wikiTitle": "Amaryllis",
+      "manualPopularity": 2
+    },
+    {
+      "id": "anthurium",
+      "name": "Anthurium",
+      "aliases": [
+        "flamingo flower"
+      ],
+      "wikiTitle": "Anthurium",
+      "manualPopularity": 1
+    },
+    {
+      "id": "oleander",
+      "name": "Oleander",
+      "aliases": [],
+      "wikiTitle": "Nerium",
+      "manualPopularity": 2
+    },
+    {
+      "id": "periwinkle",
+      "name": "Periwinkle",
+      "aliases": [
+        "vinca"
+      ],
+      "wikiTitle": "Vinca",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nasturtium",
+      "name": "Nasturtium",
+      "aliases": [],
+      "wikiTitle": "Tropaeolum",
+      "manualPopularity": 2
+    },
+    {
+      "id": "verbena",
+      "name": "Verbena",
+      "aliases": [],
+      "wikiTitle": "Verbena",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sweet-william",
+      "name": "Sweet William",
+      "aliases": [],
+      "wikiTitle": "Dianthus barbatus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cornflower",
+      "name": "Cornflower",
+      "aliases": [],
+      "wikiTitle": "Centaurea cyanus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "love-in-a-mist",
+      "name": "Love-in-a-mist",
+      "aliases": [
+        "love in a mist",
+        "nigella"
+      ],
+      "wikiTitle": "Nigella damascena",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corpse-flower",
+      "name": "Corpse Flower",
+      "aliases": [
+        "titan arum"
+      ],
+      "wikiTitle": "Amorphophallus titanum",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "rafflesia",
+      "name": "Rafflesia",
+      "aliases": [],
+      "wikiTitle": "Rafflesia",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ghost-orchid",
+      "name": "Ghost Orchid",
+      "aliases": [],
+      "wikiTitle": "Dendrophylax lindenii",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "foxtail-lily",
+      "name": "Foxtail Lily",
+      "aliases": [
+        "eremurus"
+      ],
+      "wikiTitle": "Eremurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bleeding-heart",
+      "name": "Bleeding Heart",
+      "aliases": [],
+      "wikiTitle": "Lamprocapnos",
+      "manualPopularity": 1
+    },
+    {
+      "id": "black-eyed-susan",
+      "name": "Black-eyed Susan",
+      "aliases": [
+        "black eyed susan"
+      ],
+      "wikiTitle": "Rudbeckia hirta",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thistle",
+      "name": "Thistle",
+      "aliases": [],
+      "wikiTitle": "Thistle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "daylily",
+      "name": "Daylily",
+      "aliases": [
+        "day lily"
+      ],
+      "wikiTitle": "Hemerocallis",
+      "manualPopularity": 1
+    }
+  ]
+}

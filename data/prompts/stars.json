@@ -1,0 +1,490 @@
+{
+  "id": "stars",
+  "text": "Name a star",
+  "category": "space",
+  "notes": "A named star (or star system) other than a constellation.",
+  "answers": [
+    {
+      "id": "sun",
+      "name": "Sun",
+      "aliases": [
+        "sol",
+        "the sun"
+      ],
+      "wikiTitle": "Sun",
+      "manualPopularity": 5,
+      "redHerring": true
+    },
+    {
+      "id": "sirius",
+      "name": "Sirius",
+      "aliases": [
+        "dog star"
+      ],
+      "wikiTitle": "Sirius",
+      "manualPopularity": 4
+    },
+    {
+      "id": "canopus",
+      "name": "Canopus",
+      "aliases": [],
+      "wikiTitle": "Canopus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "arcturus",
+      "name": "Arcturus",
+      "aliases": [],
+      "wikiTitle": "Arcturus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "alpha-centauri",
+      "name": "Alpha Centauri",
+      "aliases": [
+        "rigil kentaurus",
+        "rigel kentaurus"
+      ],
+      "wikiTitle": "Alpha Centauri",
+      "manualPopularity": 3
+    },
+    {
+      "id": "proxima-centauri",
+      "name": "Proxima Centauri",
+      "aliases": [
+        "proxima"
+      ],
+      "wikiTitle": "Proxima Centauri",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "aliases": [],
+      "wikiTitle": "Vega",
+      "manualPopularity": 3
+    },
+    {
+      "id": "capella",
+      "name": "Capella",
+      "aliases": [],
+      "wikiTitle": "Capella",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rigel",
+      "name": "Rigel",
+      "aliases": [],
+      "wikiTitle": "Rigel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "procyon",
+      "name": "Procyon",
+      "aliases": [],
+      "wikiTitle": "Procyon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "betelgeuse",
+      "name": "Betelgeuse",
+      "aliases": [
+        "beetlejuice"
+      ],
+      "wikiTitle": "Betelgeuse",
+      "manualPopularity": 4
+    },
+    {
+      "id": "achernar",
+      "name": "Achernar",
+      "aliases": [],
+      "wikiTitle": "Achernar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hadar",
+      "name": "Hadar",
+      "aliases": [],
+      "wikiTitle": "Beta Centauri",
+      "manualPopularity": 1
+    },
+    {
+      "id": "altair",
+      "name": "Altair",
+      "aliases": [],
+      "wikiTitle": "Altair",
+      "manualPopularity": 2
+    },
+    {
+      "id": "acrux",
+      "name": "Acrux",
+      "aliases": [],
+      "wikiTitle": "Acrux",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aldebaran",
+      "name": "Aldebaran",
+      "aliases": [],
+      "wikiTitle": "Aldebaran",
+      "manualPopularity": 2
+    },
+    {
+      "id": "antares",
+      "name": "Antares",
+      "aliases": [],
+      "wikiTitle": "Antares",
+      "manualPopularity": 3
+    },
+    {
+      "id": "spica",
+      "name": "Spica",
+      "aliases": [],
+      "wikiTitle": "Spica",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pollux",
+      "name": "Pollux",
+      "aliases": [],
+      "wikiTitle": "Pollux (star)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fomalhaut",
+      "name": "Fomalhaut",
+      "aliases": [],
+      "wikiTitle": "Fomalhaut",
+      "manualPopularity": 1
+    },
+    {
+      "id": "deneb",
+      "name": "Deneb",
+      "aliases": [],
+      "wikiTitle": "Deneb",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mimosa",
+      "name": "Mimosa",
+      "aliases": [],
+      "wikiTitle": "Beta Crucis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "regulus",
+      "name": "Regulus",
+      "aliases": [],
+      "wikiTitle": "Regulus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "adhara",
+      "name": "Adhara",
+      "aliases": [],
+      "wikiTitle": "Adhara",
+      "manualPopularity": 1
+    },
+    {
+      "id": "castor",
+      "name": "Castor",
+      "aliases": [],
+      "wikiTitle": "Castor (star)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shaula",
+      "name": "Shaula",
+      "aliases": [],
+      "wikiTitle": "Lambda Scorpii",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gacrux",
+      "name": "Gacrux",
+      "aliases": [],
+      "wikiTitle": "Gamma Crucis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bellatrix",
+      "name": "Bellatrix",
+      "aliases": [],
+      "wikiTitle": "Bellatrix",
+      "manualPopularity": 2
+    },
+    {
+      "id": "elnath",
+      "name": "Elnath",
+      "aliases": [],
+      "wikiTitle": "Beta Tauri",
+      "manualPopularity": 1
+    },
+    {
+      "id": "miaplacidus",
+      "name": "Miaplacidus",
+      "aliases": [],
+      "wikiTitle": "Beta Carinae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alnilam",
+      "name": "Alnilam",
+      "aliases": [],
+      "wikiTitle": "Alnilam",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alnitak",
+      "name": "Alnitak",
+      "aliases": [],
+      "wikiTitle": "Alnitak",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mintaka",
+      "name": "Mintaka",
+      "aliases": [],
+      "wikiTitle": "Mintaka",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alnair",
+      "name": "Alnair",
+      "aliases": [],
+      "wikiTitle": "Alpha Gruis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alioth",
+      "name": "Alioth",
+      "aliases": [],
+      "wikiTitle": "Alioth",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dubhe",
+      "name": "Dubhe",
+      "aliases": [],
+      "wikiTitle": "Dubhe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mirfak",
+      "name": "Mirfak",
+      "aliases": [],
+      "wikiTitle": "Alpha Persei",
+      "manualPopularity": 1
+    },
+    {
+      "id": "wezen",
+      "name": "Wezen",
+      "aliases": [],
+      "wikiTitle": "Delta Canis Majoris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sargas",
+      "name": "Sargas",
+      "aliases": [],
+      "wikiTitle": "Theta Scorpii",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kaus-australis",
+      "name": "Kaus Australis",
+      "aliases": [],
+      "wikiTitle": "Epsilon Sagittarii",
+      "manualPopularity": 1
+    },
+    {
+      "id": "avior",
+      "name": "Avior",
+      "aliases": [],
+      "wikiTitle": "Epsilon Carinae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alkaid",
+      "name": "Alkaid",
+      "aliases": [],
+      "wikiTitle": "Alkaid",
+      "manualPopularity": 1
+    },
+    {
+      "id": "menkalinan",
+      "name": "Menkalinan",
+      "aliases": [],
+      "wikiTitle": "Beta Aurigae",
+      "manualPopularity": 1
+    },
+    {
+      "id": "atria",
+      "name": "Atria",
+      "aliases": [],
+      "wikiTitle": "Alpha Trianguli Australis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alhena",
+      "name": "Alhena",
+      "aliases": [],
+      "wikiTitle": "Gamma Geminorum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "aliases": [],
+      "wikiTitle": "Alpha Pavonis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "polaris",
+      "name": "Polaris",
+      "aliases": [
+        "north star",
+        "pole star"
+      ],
+      "wikiTitle": "Polaris",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mizar",
+      "name": "Mizar",
+      "aliases": [],
+      "wikiTitle": "Mizar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alcor",
+      "name": "Alcor",
+      "aliases": [],
+      "wikiTitle": "Alcor (star)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "algol",
+      "name": "Algol",
+      "aliases": [
+        "demon star"
+      ],
+      "wikiTitle": "Algol",
+      "manualPopularity": 2
+    },
+    {
+      "id": "barnard-s-star",
+      "name": "Barnard's Star",
+      "aliases": [
+        "barnards star"
+      ],
+      "wikiTitle": "Barnard's Star",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tau-ceti",
+      "name": "Tau Ceti",
+      "aliases": [],
+      "wikiTitle": "Tau Ceti",
+      "manualPopularity": 2
+    },
+    {
+      "id": "epsilon-eridani",
+      "name": "Epsilon Eridani",
+      "aliases": [],
+      "wikiTitle": "Epsilon Eridani",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saiph",
+      "name": "Saiph",
+      "aliases": [],
+      "wikiTitle": "Saiph",
+      "manualPopularity": 1
+    },
+    {
+      "id": "eta-carinae",
+      "name": "Eta Carinae",
+      "aliases": [],
+      "wikiTitle": "Eta Carinae",
+      "manualPopularity": 2
+    },
+    {
+      "id": "vy-canis-majoris",
+      "name": "VY Canis Majoris",
+      "aliases": [],
+      "wikiTitle": "VY Canis Majoris",
+      "manualPopularity": 2
+    },
+    {
+      "id": "uy-scuti",
+      "name": "UY Scuti",
+      "aliases": [],
+      "wikiTitle": "UY Scuti",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wolf-359",
+      "name": "Wolf 359",
+      "aliases": [],
+      "wikiTitle": "Wolf 359",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thuban",
+      "name": "Thuban",
+      "aliases": [],
+      "wikiTitle": "Thuban",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alpheratz",
+      "name": "Alpheratz",
+      "aliases": [],
+      "wikiTitle": "Alpheratz",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hamal",
+      "name": "Hamal",
+      "aliases": [],
+      "wikiTitle": "Hamal",
+      "manualPopularity": 1
+    },
+    {
+      "id": "denebola",
+      "name": "Denebola",
+      "aliases": [],
+      "wikiTitle": "Denebola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "zubenelgenubi",
+      "name": "Zubenelgenubi",
+      "aliases": [],
+      "wikiTitle": "Alpha Librae",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "tabby-s-star",
+      "name": "Tabby's Star",
+      "aliases": [
+        "tabbys star",
+        "boyajian's star",
+        "boyajians star"
+      ],
+      "wikiTitle": "Tabby's Star",
+      "manualPopularity": 2
+    },
+    {
+      "id": "trappist-1",
+      "name": "TRAPPIST-1",
+      "aliases": [
+        "trappist 1"
+      ],
+      "wikiTitle": "TRAPPIST-1",
+      "manualPopularity": 2
+    }
+  ]
+}

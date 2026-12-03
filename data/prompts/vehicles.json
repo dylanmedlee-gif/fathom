@@ -1,0 +1,764 @@
+{
+  "id": "vehicles",
+  "text": "Name a type of vehicle",
+  "category": "vehicles",
+  "answers": [
+    {
+      "id": "car",
+      "name": "Car",
+      "aliases": [],
+      "wikiTitle": "Car",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bus",
+      "name": "Bus",
+      "aliases": [],
+      "wikiTitle": "Bus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "truck",
+      "name": "Truck",
+      "aliases": [
+        "lorry"
+      ],
+      "wikiTitle": "Truck",
+      "manualPopularity": 5
+    },
+    {
+      "id": "van",
+      "name": "Van",
+      "aliases": [],
+      "wikiTitle": "Van",
+      "manualPopularity": 5
+    },
+    {
+      "id": "motorcycle",
+      "name": "Motorcycle",
+      "aliases": [
+        "motorbike"
+      ],
+      "wikiTitle": "Motorcycle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "bicycle",
+      "name": "Bicycle",
+      "aliases": [
+        "bike",
+        "push bike",
+        "cycle"
+      ],
+      "wikiTitle": "Bicycle",
+      "manualPopularity": 5
+    },
+    {
+      "id": "scooter",
+      "name": "Scooter",
+      "aliases": [
+        "kick scooter",
+        "motor scooter"
+      ],
+      "wikiTitle": "Scooter",
+      "manualPopularity": 4
+    },
+    {
+      "id": "moped",
+      "name": "Moped",
+      "aliases": [],
+      "wikiTitle": "Moped",
+      "manualPopularity": 3
+    },
+    {
+      "id": "train",
+      "name": "Train",
+      "aliases": [],
+      "wikiTitle": "Train",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tram",
+      "name": "Tram",
+      "aliases": [
+        "streetcar",
+        "trolley",
+        "trolleycar"
+      ],
+      "wikiTitle": "Tram",
+      "manualPopularity": 4
+    },
+    {
+      "id": "subway-train",
+      "name": "Subway Train",
+      "aliases": [
+        "subway",
+        "metro",
+        "underground",
+        "tube"
+      ],
+      "wikiTitle": "Rapid transit",
+      "manualPopularity": 3
+    },
+    {
+      "id": "taxi",
+      "name": "Taxi",
+      "aliases": [
+        "cab"
+      ],
+      "wikiTitle": "Taxi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ambulance",
+      "name": "Ambulance",
+      "aliases": [],
+      "wikiTitle": "Ambulance",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fire-engine",
+      "name": "Fire Engine",
+      "aliases": [
+        "fire truck"
+      ],
+      "wikiTitle": "Fire Engine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "police-car",
+      "name": "Police Car",
+      "aliases": [
+        "cop car",
+        "squad car"
+      ],
+      "wikiTitle": "Police Car",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tractor",
+      "name": "Tractor",
+      "aliases": [],
+      "wikiTitle": "Tractor",
+      "manualPopularity": 4
+    },
+    {
+      "id": "bulldozer",
+      "name": "Bulldozer",
+      "aliases": [
+        "dozer"
+      ],
+      "wikiTitle": "Bulldozer",
+      "manualPopularity": 4
+    },
+    {
+      "id": "excavator",
+      "name": "Excavator",
+      "aliases": [
+        "digger"
+      ],
+      "wikiTitle": "Excavator",
+      "manualPopularity": 3
+    },
+    {
+      "id": "forklift",
+      "name": "Forklift",
+      "aliases": [
+        "forklift truck"
+      ],
+      "wikiTitle": "Forklift",
+      "manualPopularity": 3
+    },
+    {
+      "id": "dump-truck",
+      "name": "Dump Truck",
+      "aliases": [
+        "tipper truck",
+        "dumper truck"
+      ],
+      "wikiTitle": "Dump Truck",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cement-mixer",
+      "name": "Cement Mixer",
+      "aliases": [
+        "concrete mixer",
+        "cement truck",
+        "concrete mixer truck"
+      ],
+      "wikiTitle": "Concrete mixer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "garbage-truck",
+      "name": "Garbage Truck",
+      "aliases": [
+        "bin lorry",
+        "refuse truck",
+        "dustcart",
+        "trash truck"
+      ],
+      "wikiTitle": "Garbage Truck",
+      "manualPopularity": 3
+    },
+    {
+      "id": "limousine",
+      "name": "Limousine",
+      "aliases": [
+        "limo"
+      ],
+      "wikiTitle": "Limousine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "minivan",
+      "name": "Minivan",
+      "aliases": [
+        "people carrier",
+        "mpv"
+      ],
+      "wikiTitle": "Minivan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "suv",
+      "name": "SUV",
+      "aliases": [
+        "sport utility vehicle"
+      ],
+      "wikiTitle": "SUV",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pickup-truck",
+      "name": "Pickup Truck",
+      "aliases": [
+        "pickup",
+        "ute"
+      ],
+      "wikiTitle": "Pickup Truck",
+      "manualPopularity": 4
+    },
+    {
+      "id": "convertible",
+      "name": "Convertible",
+      "aliases": [
+        "cabriolet"
+      ],
+      "wikiTitle": "Convertible",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hatchback",
+      "name": "Hatchback",
+      "aliases": [],
+      "wikiTitle": "Hatchback",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sedan",
+      "name": "Sedan",
+      "aliases": [
+        "saloon"
+      ],
+      "wikiTitle": "Sedan (automobile)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "station-wagon",
+      "name": "Station Wagon",
+      "aliases": [
+        "estate car",
+        "estate"
+      ],
+      "wikiTitle": "Station Wagon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "golf-cart",
+      "name": "Golf Cart",
+      "aliases": [
+        "golf buggy"
+      ],
+      "wikiTitle": "Golf Cart",
+      "manualPopularity": 3
+    },
+    {
+      "id": "go-kart",
+      "name": "Go-kart",
+      "aliases": [
+        "go kart",
+        "kart",
+        "gokart"
+      ],
+      "wikiTitle": "Go-kart",
+      "manualPopularity": 3
+    },
+    {
+      "id": "quad-bike",
+      "name": "Quad Bike",
+      "aliases": [
+        "atv",
+        "all terrain vehicle",
+        "four wheeler"
+      ],
+      "wikiTitle": "All-terrain vehicle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "snowmobile",
+      "name": "Snowmobile",
+      "aliases": [
+        "skidoo",
+        "ski-doo"
+      ],
+      "wikiTitle": "Snowmobile",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tank",
+      "name": "Tank",
+      "aliases": [],
+      "wikiTitle": "Tank",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rickshaw",
+      "name": "Rickshaw",
+      "aliases": [
+        "pulled rickshaw"
+      ],
+      "wikiTitle": "Rickshaw",
+      "manualPopularity": 3
+    },
+    {
+      "id": "auto-rickshaw",
+      "name": "Auto Rickshaw",
+      "aliases": [
+        "tuk-tuk",
+        "tuk tuk",
+        "tuktuk"
+      ],
+      "wikiTitle": "Auto Rickshaw",
+      "manualPopularity": 3
+    },
+    {
+      "id": "unicycle",
+      "name": "Unicycle",
+      "aliases": [],
+      "wikiTitle": "Unicycle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tricycle",
+      "name": "Tricycle",
+      "aliases": [
+        "trike"
+      ],
+      "wikiTitle": "Tricycle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tandem-bicycle",
+      "name": "Tandem Bicycle",
+      "aliases": [
+        "tandem"
+      ],
+      "wikiTitle": "Tandem Bicycle",
+      "manualPopularity": 2
+    },
+    {
+      "id": "monorail",
+      "name": "Monorail",
+      "aliases": [],
+      "wikiTitle": "Monorail",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cable-car",
+      "name": "Cable Car",
+      "aliases": [
+        "gondola lift",
+        "aerial tramway"
+      ],
+      "wikiTitle": "Cable Car",
+      "manualPopularity": 3
+    },
+    {
+      "id": "funicular",
+      "name": "Funicular",
+      "aliases": [],
+      "wikiTitle": "Funicular",
+      "manualPopularity": 2,
+      "pearl": true
+    },
+    {
+      "id": "hovercraft",
+      "name": "Hovercraft",
+      "aliases": [],
+      "wikiTitle": "Hovercraft",
+      "manualPopularity": 3
+    },
+    {
+      "id": "helicopter",
+      "name": "Helicopter",
+      "aliases": [
+        "chopper"
+      ],
+      "wikiTitle": "Helicopter",
+      "manualPopularity": 5
+    },
+    {
+      "id": "aeroplane",
+      "name": "Aeroplane",
+      "aliases": [
+        "airplane",
+        "plane",
+        "aircraft"
+      ],
+      "wikiTitle": "Aeroplane",
+      "manualPopularity": 5
+    },
+    {
+      "id": "jet",
+      "name": "Jet",
+      "aliases": [
+        "jet aircraft",
+        "jet plane"
+      ],
+      "wikiTitle": "Jet aircraft",
+      "manualPopularity": 3
+    },
+    {
+      "id": "glider",
+      "name": "Glider",
+      "aliases": [],
+      "wikiTitle": "Glider (aircraft)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hot-air-balloon",
+      "name": "Hot Air Balloon",
+      "aliases": [
+        "balloon"
+      ],
+      "wikiTitle": "Hot Air Balloon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "airship",
+      "name": "Airship",
+      "aliases": [
+        "blimp",
+        "zeppelin"
+      ],
+      "wikiTitle": "Airship",
+      "manualPopularity": 3
+    },
+    {
+      "id": "boat",
+      "name": "Boat",
+      "aliases": [],
+      "wikiTitle": "Boat",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ship",
+      "name": "Ship",
+      "aliases": [],
+      "wikiTitle": "Ship",
+      "manualPopularity": 5
+    },
+    {
+      "id": "submarine",
+      "name": "Submarine",
+      "aliases": [
+        "sub"
+      ],
+      "wikiTitle": "Submarine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "canoe",
+      "name": "Canoe",
+      "aliases": [],
+      "wikiTitle": "Canoe",
+      "manualPopularity": 4
+    },
+    {
+      "id": "kayak",
+      "name": "Kayak",
+      "aliases": [],
+      "wikiTitle": "Kayak",
+      "manualPopularity": 4
+    },
+    {
+      "id": "jet-ski",
+      "name": "Jet Ski",
+      "aliases": [
+        "personal watercraft",
+        "waverunner"
+      ],
+      "wikiTitle": "Personal watercraft",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "aliases": [],
+      "wikiTitle": "Rocket",
+      "manualPopularity": 4
+    },
+    {
+      "id": "space-shuttle",
+      "name": "Space Shuttle",
+      "aliases": [],
+      "wikiTitle": "Space Shuttle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sled",
+      "name": "Sled",
+      "aliases": [
+        "sleigh",
+        "sledge",
+        "toboggan"
+      ],
+      "wikiTitle": "Sled",
+      "manualPopularity": 3
+    },
+    {
+      "id": "horse-drawn-carriage",
+      "name": "Horse-drawn Carriage",
+      "aliases": [
+        "carriage",
+        "coach"
+      ],
+      "wikiTitle": "Carriage",
+      "manualPopularity": 3
+    },
+    {
+      "id": "stagecoach",
+      "name": "Stagecoach",
+      "aliases": [],
+      "wikiTitle": "Stagecoach",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chariot",
+      "name": "Chariot",
+      "aliases": [],
+      "wikiTitle": "Chariot",
+      "manualPopularity": 3
+    },
+    {
+      "id": "wagon",
+      "name": "Wagon",
+      "aliases": [],
+      "wikiTitle": "Wagon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "caravan",
+      "name": "Caravan",
+      "aliases": [
+        "travel trailer",
+        "trailer"
+      ],
+      "wikiTitle": "Caravan (trailer)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "motorhome",
+      "name": "Motorhome",
+      "aliases": [
+        "rv",
+        "camper",
+        "recreational vehicle"
+      ],
+      "wikiTitle": "Recreational vehicle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "camper-van",
+      "name": "Camper Van",
+      "aliases": [
+        "campervan"
+      ],
+      "wikiTitle": "Camper Van",
+      "manualPopularity": 3
+    },
+    {
+      "id": "road-roller",
+      "name": "Road Roller",
+      "aliases": [
+        "steamroller",
+        "steam roller"
+      ],
+      "wikiTitle": "Road Roller",
+      "manualPopularity": 2
+    },
+    {
+      "id": "combine-harvester",
+      "name": "Combine Harvester",
+      "aliases": [
+        "combine"
+      ],
+      "wikiTitle": "Combine Harvester",
+      "manualPopularity": 3
+    },
+    {
+      "id": "zamboni",
+      "name": "Zamboni",
+      "aliases": [
+        "ice resurfacer"
+      ],
+      "wikiTitle": "Ice resurfacer",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "segway",
+      "name": "Segway",
+      "aliases": [],
+      "wikiTitle": "Segway",
+      "manualPopularity": 2
+    },
+    {
+      "id": "electric-scooter",
+      "name": "Electric Scooter",
+      "aliases": [
+        "e-scooter",
+        "e scooter"
+      ],
+      "wikiTitle": "Electric kick scooter",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hearse",
+      "name": "Hearse",
+      "aliases": [],
+      "wikiTitle": "Hearse",
+      "manualPopularity": 2
+    },
+    {
+      "id": "double-decker-bus",
+      "name": "Double-decker Bus",
+      "aliases": [
+        "double decker"
+      ],
+      "wikiTitle": "Double-decker bus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "paddle-steamer",
+      "name": "Paddle Steamer",
+      "aliases": [
+        "paddle boat",
+        "steamboat"
+      ],
+      "wikiTitle": "Paddle steamer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ferry",
+      "name": "Ferry",
+      "aliases": [],
+      "wikiTitle": "Ferry",
+      "manualPopularity": 3
+    },
+    {
+      "id": "yacht",
+      "name": "Yacht",
+      "aliases": [],
+      "wikiTitle": "Yacht",
+      "manualPopularity": 3
+    },
+    {
+      "id": "sailboat",
+      "name": "Sailboat",
+      "aliases": [
+        "sailing boat"
+      ],
+      "wikiTitle": "Sailboat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "speedboat",
+      "name": "Speedboat",
+      "aliases": [
+        "motorboat"
+      ],
+      "wikiTitle": "Speedboat",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gondola",
+      "name": "Gondola",
+      "aliases": [],
+      "wikiTitle": "Gondola",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rowboat",
+      "name": "Rowboat",
+      "aliases": [
+        "rowing boat"
+      ],
+      "wikiTitle": "Rowboat",
+      "manualPopularity": 2
+    },
+    {
+      "id": "raft",
+      "name": "Raft",
+      "aliases": [],
+      "wikiTitle": "Raft",
+      "manualPopularity": 2
+    },
+    {
+      "id": "snowplow",
+      "name": "Snowplow",
+      "aliases": [
+        "snowplough",
+        "snow plough"
+      ],
+      "wikiTitle": "Snowplow",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tow-truck",
+      "name": "Tow Truck",
+      "aliases": [
+        "breakdown truck",
+        "wrecker"
+      ],
+      "wikiTitle": "Tow Truck",
+      "manualPopularity": 3
+    },
+    {
+      "id": "armoured-car",
+      "name": "Armoured Car",
+      "aliases": [
+        "armored car"
+      ],
+      "wikiTitle": "Armoured Car",
+      "manualPopularity": 2
+    },
+    {
+      "id": "skateboard",
+      "name": "Skateboard",
+      "aliases": [],
+      "wikiTitle": "Skateboard",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "monster-truck",
+      "name": "Monster Truck",
+      "aliases": [],
+      "wikiTitle": "Monster Truck",
+      "manualPopularity": 3
+    }
+  ]
+}

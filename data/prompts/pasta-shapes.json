@@ -1,0 +1,451 @@
+{
+  "id": "pasta-shapes",
+  "text": "Name a type of pasta",
+  "category": "food",
+  "answers": [
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "aliases": [],
+      "wikiTitle": "Spaghetti",
+      "manualPopularity": 5
+    },
+    {
+      "id": "penne",
+      "name": "Penne",
+      "aliases": [],
+      "wikiTitle": "Penne",
+      "manualPopularity": 5
+    },
+    {
+      "id": "fusilli",
+      "name": "Fusilli",
+      "aliases": [
+        "spirals"
+      ],
+      "wikiTitle": "Fusilli",
+      "manualPopularity": 4
+    },
+    {
+      "id": "farfalle",
+      "name": "Farfalle",
+      "aliases": [
+        "bow tie",
+        "bowtie",
+        "bow ties"
+      ],
+      "wikiTitle": "Farfalle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "rigatoni",
+      "name": "Rigatoni",
+      "aliases": [],
+      "wikiTitle": "Rigatoni",
+      "manualPopularity": 4
+    },
+    {
+      "id": "linguine",
+      "name": "Linguine",
+      "aliases": [
+        "linguini"
+      ],
+      "wikiTitle": "Linguine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "fettuccine",
+      "name": "Fettuccine",
+      "aliases": [
+        "fettucine",
+        "fettuccini"
+      ],
+      "wikiTitle": "Fettuccine",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tagliatelle",
+      "name": "Tagliatelle",
+      "aliases": [],
+      "wikiTitle": "Tagliatelle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pappardelle",
+      "name": "Pappardelle",
+      "aliases": [],
+      "wikiTitle": "Pappardelle",
+      "manualPopularity": 3
+    },
+    {
+      "id": "lasagne",
+      "name": "Lasagne",
+      "aliases": [
+        "lasagna"
+      ],
+      "wikiTitle": "Lasagne",
+      "manualPopularity": 5
+    },
+    {
+      "id": "ravioli",
+      "name": "Ravioli",
+      "aliases": [],
+      "wikiTitle": "Ravioli",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tortellini",
+      "name": "Tortellini",
+      "aliases": [],
+      "wikiTitle": "Tortellini",
+      "manualPopularity": 4
+    },
+    {
+      "id": "tortelloni",
+      "name": "Tortelloni",
+      "aliases": [],
+      "wikiTitle": "Tortelloni",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cannelloni",
+      "name": "Cannelloni",
+      "aliases": [],
+      "wikiTitle": "Cannelloni",
+      "manualPopularity": 3
+    },
+    {
+      "id": "macaroni",
+      "name": "Macaroni",
+      "aliases": [
+        "elbow macaroni",
+        "elbows"
+      ],
+      "wikiTitle": "Macaroni",
+      "manualPopularity": 5
+    },
+    {
+      "id": "orzo",
+      "name": "Orzo",
+      "aliases": [
+        "risoni"
+      ],
+      "wikiTitle": "Orzo",
+      "manualPopularity": 3
+    },
+    {
+      "id": "conchiglie",
+      "name": "Conchiglie",
+      "aliases": [
+        "shells",
+        "pasta shells"
+      ],
+      "wikiTitle": "Conchiglie",
+      "manualPopularity": 3
+    },
+    {
+      "id": "orecchiette",
+      "name": "Orecchiette",
+      "aliases": [],
+      "wikiTitle": "Orecchiette",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gnocchi",
+      "name": "Gnocchi",
+      "aliases": [],
+      "wikiTitle": "Gnocchi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ziti",
+      "name": "Ziti",
+      "aliases": [],
+      "wikiTitle": "Ziti",
+      "manualPopularity": 3
+    },
+    {
+      "id": "rotini",
+      "name": "Rotini",
+      "aliases": [],
+      "wikiTitle": "Rotini",
+      "manualPopularity": 3
+    },
+    {
+      "id": "bucatini",
+      "name": "Bucatini",
+      "aliases": [],
+      "wikiTitle": "Bucatini",
+      "manualPopularity": 3
+    },
+    {
+      "id": "capellini",
+      "name": "Capellini",
+      "aliases": [
+        "angel hair",
+        "angel hair pasta"
+      ],
+      "wikiTitle": "Capellini",
+      "manualPopularity": 3
+    },
+    {
+      "id": "vermicelli",
+      "name": "Vermicelli",
+      "aliases": [],
+      "wikiTitle": "Vermicelli",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cavatappi",
+      "name": "Cavatappi",
+      "aliases": [],
+      "wikiTitle": "Cavatappi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ditalini",
+      "name": "Ditalini",
+      "aliases": [],
+      "wikiTitle": "Ditalini",
+      "manualPopularity": 2
+    },
+    {
+      "id": "gemelli",
+      "name": "Gemelli",
+      "aliases": [],
+      "wikiTitle": "Gemelli",
+      "manualPopularity": 2
+    },
+    {
+      "id": "radiatori",
+      "name": "Radiatori",
+      "aliases": [],
+      "wikiTitle": "Radiatori",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rotelle",
+      "name": "Rotelle",
+      "aliases": [
+        "wagon wheels",
+        "ruote"
+      ],
+      "wikiTitle": "Rotelle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "campanelle",
+      "name": "Campanelle",
+      "aliases": [],
+      "wikiTitle": "Campanelle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "casarecce",
+      "name": "Casarecce",
+      "aliases": [],
+      "wikiTitle": "Casarecce",
+      "manualPopularity": 1
+    },
+    {
+      "id": "strozzapreti",
+      "name": "Strozzapreti",
+      "aliases": [],
+      "wikiTitle": "Strozzapreti",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trofie",
+      "name": "Trofie",
+      "aliases": [],
+      "wikiTitle": "Trofie",
+      "manualPopularity": 1
+    },
+    {
+      "id": "paccheri",
+      "name": "Paccheri",
+      "aliases": [],
+      "wikiTitle": "Paccheri",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mafaldine",
+      "name": "Mafaldine",
+      "aliases": [
+        "mafalde",
+        "reginette"
+      ],
+      "wikiTitle": "Mafaldine",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pici",
+      "name": "Pici",
+      "aliases": [],
+      "wikiTitle": "Pici",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tagliolini",
+      "name": "Tagliolini",
+      "aliases": [
+        "taglierini"
+      ],
+      "wikiTitle": "Tagliolini",
+      "manualPopularity": 1
+    },
+    {
+      "id": "spaghettini",
+      "name": "Spaghettini",
+      "aliases": [],
+      "wikiTitle": "Spaghettini",
+      "manualPopularity": 1
+    },
+    {
+      "id": "fregola",
+      "name": "Fregola",
+      "aliases": [
+        "fregula"
+      ],
+      "wikiTitle": "Fregola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stelline",
+      "name": "Stelline",
+      "aliases": [],
+      "wikiTitle": "Stelline",
+      "manualPopularity": 1
+    },
+    {
+      "id": "anelli",
+      "name": "Anelli",
+      "aliases": [
+        "anelletti"
+      ],
+      "wikiTitle": "Anelli",
+      "manualPopularity": 1
+    },
+    {
+      "id": "acini-di-pepe",
+      "name": "Acini di Pepe",
+      "aliases": [],
+      "wikiTitle": "Acini di Pepe",
+      "manualPopularity": 1
+    },
+    {
+      "id": "agnolotti",
+      "name": "Agnolotti",
+      "aliases": [],
+      "wikiTitle": "Agnolotti",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cappelletti",
+      "name": "Cappelletti",
+      "aliases": [],
+      "wikiTitle": "Cappelletti",
+      "manualPopularity": 1
+    },
+    {
+      "id": "manicotti",
+      "name": "Manicotti",
+      "aliases": [],
+      "wikiTitle": "Manicotti",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lumache",
+      "name": "Lumache",
+      "aliases": [],
+      "wikiTitle": "Lumache",
+      "manualPopularity": 1
+    },
+    {
+      "id": "garganelli",
+      "name": "Garganelli",
+      "aliases": [],
+      "wikiTitle": "Garganelli",
+      "manualPopularity": 1
+    },
+    {
+      "id": "maltagliati",
+      "name": "Maltagliati",
+      "aliases": [],
+      "wikiTitle": "Maltagliati",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cavatelli",
+      "name": "Cavatelli",
+      "aliases": [],
+      "wikiTitle": "Cavatelli",
+      "manualPopularity": 1
+    },
+    {
+      "id": "malloreddus",
+      "name": "Malloreddus",
+      "aliases": [],
+      "wikiTitle": "Malloreddus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tortiglioni",
+      "name": "Tortiglioni",
+      "aliases": [],
+      "wikiTitle": "Tortiglioni",
+      "manualPopularity": 1
+    },
+    {
+      "id": "calamarata",
+      "name": "Calamarata",
+      "aliases": [],
+      "wikiTitle": "Calamarata",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pastina",
+      "name": "Pastina",
+      "aliases": [],
+      "wikiTitle": "Pastina",
+      "manualPopularity": 1
+    },
+    {
+      "id": "alphabet-pasta",
+      "name": "Alphabet Pasta",
+      "aliases": [
+        "alfabeto"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "corzetti",
+      "name": "Corzetti",
+      "aliases": [],
+      "wikiTitle": "Corzetti",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "busiate",
+      "name": "Busiate",
+      "aliases": [],
+      "wikiTitle": "Busiate",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scialatielli",
+      "name": "Scialatielli",
+      "aliases": [],
+      "wikiTitle": "Scialatielli",
+      "manualPopularity": 1
+    },
+    {
+      "id": "culurgiones",
+      "name": "Culurgiones",
+      "aliases": [],
+      "wikiTitle": "Culurgiones",
+      "manualPopularity": 1
+    }
+  ]
+}

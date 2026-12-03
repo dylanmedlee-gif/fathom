@@ -1,0 +1,444 @@
+{
+  "id": "mushrooms",
+  "text": "Name a mushroom",
+  "category": "food",
+  "notes": "Edible, poisonous or otherwise: any named mushroom or fungus fruiting body.",
+  "answers": [
+    {
+      "id": "button-mushroom",
+      "name": "Button Mushroom",
+      "aliases": [
+        "white mushroom",
+        "champignon"
+      ],
+      "wikiTitle": "Agaricus bisporus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "portobello",
+      "name": "Portobello",
+      "aliases": [
+        "portabella",
+        "portobello mushroom"
+      ],
+      "wikiTitle": "Portobello",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cremini",
+      "name": "Cremini",
+      "aliases": [
+        "chestnut mushroom",
+        "crimini",
+        "baby bella"
+      ],
+      "wikiTitle": "Cremini",
+      "manualPopularity": 3
+    },
+    {
+      "id": "shiitake",
+      "name": "Shiitake",
+      "aliases": [
+        "shitake"
+      ],
+      "wikiTitle": "Shiitake",
+      "manualPopularity": 4
+    },
+    {
+      "id": "oyster-mushroom",
+      "name": "Oyster Mushroom",
+      "aliases": [
+        "oyster"
+      ],
+      "wikiTitle": "Pleurotus ostreatus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "enoki",
+      "name": "Enoki",
+      "aliases": [
+        "enokitake"
+      ],
+      "wikiTitle": "Enoki",
+      "manualPopularity": 3
+    },
+    {
+      "id": "chanterelle",
+      "name": "Chanterelle",
+      "aliases": [
+        "girolle"
+      ],
+      "wikiTitle": "Cantharellus cibarius",
+      "manualPopularity": 3
+    },
+    {
+      "id": "porcini",
+      "name": "Porcini",
+      "aliases": [
+        "cep",
+        "penny bun"
+      ],
+      "wikiTitle": "Boletus edulis",
+      "manualPopularity": 3
+    },
+    {
+      "id": "morel",
+      "name": "Morel",
+      "aliases": [],
+      "wikiTitle": "Morel",
+      "manualPopularity": 3
+    },
+    {
+      "id": "truffle",
+      "name": "Truffle",
+      "aliases": [
+        "black truffle",
+        "white truffle"
+      ],
+      "wikiTitle": "Truffle",
+      "manualPopularity": 4
+    },
+    {
+      "id": "maitake",
+      "name": "Maitake",
+      "aliases": [
+        "hen of the woods"
+      ],
+      "wikiTitle": "Grifola frondosa",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lion-s-mane",
+      "name": "Lion's Mane",
+      "aliases": [
+        "lions mane"
+      ],
+      "wikiTitle": "Hericium erinaceus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "king-oyster",
+      "name": "King Oyster",
+      "aliases": [
+        "king trumpet",
+        "eryngii"
+      ],
+      "wikiTitle": "Pleurotus eryngii",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shimeji",
+      "name": "Shimeji",
+      "aliases": [
+        "beech mushroom"
+      ],
+      "wikiTitle": "Shimeji",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wood-ear",
+      "name": "Wood Ear",
+      "aliases": [
+        "jelly ear",
+        "cloud ear",
+        "wood ear mushroom"
+      ],
+      "wikiTitle": "Auricularia auricula-judae",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chicken-of-the-woods",
+      "name": "Chicken of the Woods",
+      "aliases": [
+        "sulphur shelf"
+      ],
+      "wikiTitle": "Laetiporus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "puffball",
+      "name": "Puffball",
+      "aliases": [],
+      "wikiTitle": "Puffball",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fly-agaric",
+      "name": "Fly Agaric",
+      "aliases": [
+        "amanita muscaria"
+      ],
+      "wikiTitle": "Amanita muscaria",
+      "manualPopularity": 3
+    },
+    {
+      "id": "death-cap",
+      "name": "Death Cap",
+      "aliases": [
+        "amanita phalloides"
+      ],
+      "wikiTitle": "Amanita phalloides",
+      "manualPopularity": 3
+    },
+    {
+      "id": "destroying-angel",
+      "name": "Destroying Angel",
+      "aliases": [],
+      "wikiTitle": "Destroying Angel",
+      "manualPopularity": 2
+    },
+    {
+      "id": "magic-mushroom",
+      "name": "Magic Mushroom",
+      "aliases": [
+        "psilocybin mushroom",
+        "psilocybe",
+        "liberty cap"
+      ],
+      "wikiTitle": "Psilocybin mushroom",
+      "manualPopularity": 3
+    },
+    {
+      "id": "honey-fungus",
+      "name": "Honey Fungus",
+      "aliases": [
+        "honey mushroom"
+      ],
+      "wikiTitle": "Armillaria",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shaggy-ink-cap",
+      "name": "Shaggy Ink Cap",
+      "aliases": [
+        "shaggy mane",
+        "lawyers wig"
+      ],
+      "wikiTitle": "Coprinus comatus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "matsutake",
+      "name": "Matsutake",
+      "aliases": [],
+      "wikiTitle": "Matsutake",
+      "manualPopularity": 2
+    },
+    {
+      "id": "reishi",
+      "name": "Reishi",
+      "aliases": [
+        "lingzhi"
+      ],
+      "wikiTitle": "Lingzhi (mushroom)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chaga",
+      "name": "Chaga",
+      "aliases": [],
+      "wikiTitle": "Inonotus obliquus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "cordyceps",
+      "name": "Cordyceps",
+      "aliases": [],
+      "wikiTitle": "Cordyceps",
+      "manualPopularity": 3
+    },
+    {
+      "id": "turkey-tail",
+      "name": "Turkey Tail",
+      "aliases": [],
+      "wikiTitle": "Trametes versicolor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "blewit",
+      "name": "Blewit",
+      "aliases": [
+        "wood blewit"
+      ],
+      "wikiTitle": "Collybia nuda",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hedgehog-mushroom",
+      "name": "Hedgehog Mushroom",
+      "aliases": [
+        "wood hedgehog"
+      ],
+      "wikiTitle": "Hydnum repandum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "black-trumpet",
+      "name": "Black Trumpet",
+      "aliases": [
+        "horn of plenty"
+      ],
+      "wikiTitle": "Craterellus cornucopioides",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caesar-s-mushroom",
+      "name": "Caesar's Mushroom",
+      "aliases": [
+        "caesars mushroom"
+      ],
+      "wikiTitle": "Amanita caesarea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "parasol-mushroom",
+      "name": "Parasol Mushroom",
+      "aliases": [
+        "parasol"
+      ],
+      "wikiTitle": "Macrolepiota procera",
+      "manualPopularity": 1
+    },
+    {
+      "id": "field-mushroom",
+      "name": "Field Mushroom",
+      "aliases": [
+        "meadow mushroom"
+      ],
+      "wikiTitle": "Agaricus campestris",
+      "manualPopularity": 1
+    },
+    {
+      "id": "st-george-s-mushroom",
+      "name": "St George's Mushroom",
+      "aliases": [
+        "st georges mushroom",
+        "saint georges mushroom"
+      ],
+      "wikiTitle": "Calocybe gambosa",
+      "manualPopularity": 1
+    },
+    {
+      "id": "beefsteak-fungus",
+      "name": "Beefsteak Fungus",
+      "aliases": [
+        "ox tongue"
+      ],
+      "wikiTitle": "Fistulina hepatica",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stinkhorn",
+      "name": "Stinkhorn",
+      "aliases": [
+        "common stinkhorn"
+      ],
+      "wikiTitle": "Phallus impudicus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "earthstar",
+      "name": "Earthstar",
+      "aliases": [],
+      "wikiTitle": "Earthstar",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lobster-mushroom",
+      "name": "Lobster Mushroom",
+      "aliases": [],
+      "wikiTitle": "Hypomyces lactifluorum",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bleeding-tooth-fungus",
+      "name": "Bleeding Tooth Fungus",
+      "aliases": [
+        "bleeding tooth",
+        "devils tooth"
+      ],
+      "wikiTitle": "Hydnellum peckii",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "velvet-shank",
+      "name": "Velvet Shank",
+      "aliases": [
+        "enoki wild"
+      ],
+      "wikiTitle": "Flammulina velutipes",
+      "manualPopularity": 1
+    },
+    {
+      "id": "straw-mushroom",
+      "name": "Straw Mushroom",
+      "aliases": [
+        "paddy straw mushroom"
+      ],
+      "wikiTitle": "Volvariella volvacea",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nameko",
+      "name": "Nameko",
+      "aliases": [],
+      "wikiTitle": "Nameko",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cauliflower-mushroom",
+      "name": "Cauliflower Mushroom",
+      "aliases": [],
+      "wikiTitle": "Sparassis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "slippery-jack",
+      "name": "Slippery Jack",
+      "aliases": [],
+      "wikiTitle": "Suillus luteus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saffron-milk-cap",
+      "name": "Saffron Milk Cap",
+      "aliases": [],
+      "wikiTitle": "Lactarius deliciosus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ghost-fungus",
+      "name": "Ghost Fungus",
+      "aliases": [],
+      "wikiTitle": "Omphalotus nidiformis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ink-cap",
+      "name": "Ink Cap",
+      "aliases": [
+        "inky cap",
+        "common ink cap"
+      ],
+      "wikiTitle": "Coprinopsis atramentaria",
+      "manualPopularity": 1
+    },
+    {
+      "id": "amethyst-deceiver",
+      "name": "Amethyst Deceiver",
+      "aliases": [],
+      "wikiTitle": "Laccaria amethystina",
+      "manualPopularity": 1
+    },
+    {
+      "id": "witches-butter",
+      "name": "Witches' Butter",
+      "aliases": [
+        "witches butter"
+      ],
+      "wikiTitle": "Tremella mesenterica",
+      "manualPopularity": 1
+    }
+  ]
+}

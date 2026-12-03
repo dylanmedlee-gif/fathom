@@ -1,0 +1,572 @@
+{
+  "id": "board-games",
+  "text": "Name a board game",
+  "category": "games",
+  "answers": [
+    {
+      "id": "monopoly",
+      "name": "Monopoly",
+      "aliases": [],
+      "wikiTitle": "Monopoly (game)",
+      "manualPopularity": 5
+    },
+    {
+      "id": "scrabble",
+      "name": "Scrabble",
+      "aliases": [],
+      "wikiTitle": "Scrabble",
+      "manualPopularity": 5
+    },
+    {
+      "id": "chess",
+      "name": "Chess",
+      "aliases": [],
+      "wikiTitle": "Chess",
+      "manualPopularity": 5
+    },
+    {
+      "id": "checkers",
+      "name": "Checkers",
+      "aliases": [
+        "draughts"
+      ],
+      "wikiTitle": "Checkers",
+      "manualPopularity": 5
+    },
+    {
+      "id": "clue",
+      "name": "Clue",
+      "aliases": [
+        "cluedo"
+      ],
+      "wikiTitle": "Clue",
+      "manualPopularity": 5
+    },
+    {
+      "id": "risk",
+      "name": "Risk",
+      "aliases": [],
+      "wikiTitle": "Risk (game)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "battleship",
+      "name": "Battleship",
+      "aliases": [],
+      "wikiTitle": "Battleship (game)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "connect-four",
+      "name": "Connect Four",
+      "aliases": [
+        "connect 4"
+      ],
+      "wikiTitle": "Connect Four",
+      "manualPopularity": 4
+    },
+    {
+      "id": "trivial-pursuit",
+      "name": "Trivial Pursuit",
+      "aliases": [],
+      "wikiTitle": "Trivial Pursuit",
+      "manualPopularity": 4
+    },
+    {
+      "id": "the-game-of-life",
+      "name": "The Game of Life",
+      "aliases": [
+        "game of life",
+        "life"
+      ],
+      "wikiTitle": "The Game of Life",
+      "manualPopularity": 4
+    },
+    {
+      "id": "candy-land",
+      "name": "Candy Land",
+      "aliases": [
+        "candyland"
+      ],
+      "wikiTitle": "Candy Land",
+      "manualPopularity": 4
+    },
+    {
+      "id": "snakes-and-ladders",
+      "name": "Snakes and Ladders",
+      "aliases": [
+        "chutes and ladders"
+      ],
+      "wikiTitle": "Snakes and Ladders",
+      "manualPopularity": 4
+    },
+    {
+      "id": "sorry",
+      "name": "Sorry!",
+      "aliases": [
+        "sorry"
+      ],
+      "wikiTitle": "Sorry! (game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "operation",
+      "name": "Operation",
+      "aliases": [],
+      "wikiTitle": "Operation (game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mouse-trap",
+      "name": "Mouse Trap",
+      "aliases": [
+        "mousetrap"
+      ],
+      "wikiTitle": "Mouse Trap (board game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "guess-who",
+      "name": "Guess Who?",
+      "aliases": [
+        "guess who"
+      ],
+      "wikiTitle": "Guess Who?",
+      "manualPopularity": 4
+    },
+    {
+      "id": "pictionary",
+      "name": "Pictionary",
+      "aliases": [],
+      "wikiTitle": "Pictionary",
+      "manualPopularity": 4
+    },
+    {
+      "id": "catan",
+      "name": "Catan",
+      "aliases": [
+        "settlers of catan",
+        "the settlers of catan"
+      ],
+      "wikiTitle": "Catan",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ticket-to-ride",
+      "name": "Ticket to Ride",
+      "aliases": [],
+      "wikiTitle": "Ticket to Ride (board game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "carcassonne",
+      "name": "Carcassonne",
+      "aliases": [],
+      "wikiTitle": "Carcassonne (board game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pandemic",
+      "name": "Pandemic",
+      "aliases": [],
+      "wikiTitle": "Pandemic (board game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "backgammon",
+      "name": "Backgammon",
+      "aliases": [],
+      "wikiTitle": "Backgammon",
+      "manualPopularity": 4
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "aliases": [
+        "weiqi",
+        "baduk"
+      ],
+      "wikiTitle": "Go (game)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mahjong",
+      "name": "Mahjong",
+      "aliases": [
+        "mah jong",
+        "mahjongg"
+      ],
+      "wikiTitle": "Mahjong",
+      "manualPopularity": 4
+    },
+    {
+      "id": "othello",
+      "name": "Othello",
+      "aliases": [
+        "reversi"
+      ],
+      "wikiTitle": "Reversi",
+      "manualPopularity": 3
+    },
+    {
+      "id": "mancala",
+      "name": "Mancala",
+      "aliases": [
+        "kalah",
+        "oware"
+      ],
+      "wikiTitle": "Mancala",
+      "manualPopularity": 3
+    },
+    {
+      "id": "ludo",
+      "name": "Ludo",
+      "aliases": [],
+      "wikiTitle": "Ludo (board game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "parcheesi",
+      "name": "Parcheesi",
+      "aliases": [
+        "pachisi"
+      ],
+      "wikiTitle": "Parcheesi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "stratego",
+      "name": "Stratego",
+      "aliases": [],
+      "wikiTitle": "Stratego",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mastermind",
+      "name": "Mastermind",
+      "aliases": [],
+      "wikiTitle": "Mastermind (board game)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hungry-hungry-hippos",
+      "name": "Hungry Hungry Hippos",
+      "aliases": [],
+      "wikiTitle": "Hungry Hungry Hippos",
+      "manualPopularity": 3
+    },
+    {
+      "id": "cranium",
+      "name": "Cranium",
+      "aliases": [],
+      "wikiTitle": "Cranium (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "axis-and-allies",
+      "name": "Axis & Allies",
+      "aliases": [
+        "axis and allies"
+      ],
+      "wikiTitle": "Axis & Allies",
+      "manualPopularity": 2
+    },
+    {
+      "id": "diplomacy",
+      "name": "Diplomacy",
+      "aliases": [],
+      "wikiTitle": "Diplomacy (game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "twilight-struggle",
+      "name": "Twilight Struggle",
+      "aliases": [],
+      "wikiTitle": "Twilight Struggle",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gloomhaven",
+      "name": "Gloomhaven",
+      "aliases": [],
+      "wikiTitle": "Gloomhaven",
+      "manualPopularity": 2
+    },
+    {
+      "id": "agricola",
+      "name": "Agricola",
+      "aliases": [],
+      "wikiTitle": "Agricola (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "puerto-rico",
+      "name": "Puerto Rico",
+      "aliases": [],
+      "wikiTitle": "Puerto Rico (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "power-grid",
+      "name": "Power Grid",
+      "aliases": [],
+      "wikiTitle": "Power Grid",
+      "manualPopularity": 1
+    },
+    {
+      "id": "splendor",
+      "name": "Splendor",
+      "aliases": [],
+      "wikiTitle": "Splendor (game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "aliases": [],
+      "wikiTitle": "Azul (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wingspan",
+      "name": "Wingspan",
+      "aliases": [],
+      "wikiTitle": "Wingspan (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "terraforming-mars",
+      "name": "Terraforming Mars",
+      "aliases": [],
+      "wikiTitle": "Terraforming Mars (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "scythe",
+      "name": "Scythe",
+      "aliases": [],
+      "wikiTitle": "Scythe (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "small-world",
+      "name": "Small World",
+      "aliases": [],
+      "wikiTitle": "Small World (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dixit",
+      "name": "Dixit",
+      "aliases": [],
+      "wikiTitle": "Dixit (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "king-of-tokyo",
+      "name": "King of Tokyo",
+      "aliases": [],
+      "wikiTitle": "King of Tokyo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kingdomino",
+      "name": "Kingdomino",
+      "aliases": [],
+      "wikiTitle": "Kingdomino",
+      "manualPopularity": 1
+    },
+    {
+      "id": "patchwork",
+      "name": "Patchwork",
+      "aliases": [],
+      "wikiTitle": "Patchwork (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "blokus",
+      "name": "Blokus",
+      "aliases": [],
+      "wikiTitle": "Blokus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "chinese-checkers",
+      "name": "Chinese Checkers",
+      "aliases": [
+        "chinese chequers"
+      ],
+      "wikiTitle": "Chinese Checkers",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nine-men-s-morris",
+      "name": "Nine Men's Morris",
+      "aliases": [
+        "nine mens morris",
+        "mills"
+      ],
+      "wikiTitle": "Nine Men's Morris",
+      "manualPopularity": 2
+    },
+    {
+      "id": "shogi",
+      "name": "Shogi",
+      "aliases": [
+        "japanese chess"
+      ],
+      "wikiTitle": "Shogi",
+      "manualPopularity": 2
+    },
+    {
+      "id": "xiangqi",
+      "name": "Xiangqi",
+      "aliases": [
+        "chinese chess"
+      ],
+      "wikiTitle": "Xiangqi",
+      "manualPopularity": 1
+    },
+    {
+      "id": "senet",
+      "name": "Senet",
+      "aliases": [],
+      "wikiTitle": "Senet",
+      "manualPopularity": 1
+    },
+    {
+      "id": "royal-game-of-ur",
+      "name": "Royal Game of Ur",
+      "aliases": [
+        "game of ur",
+        "ur"
+      ],
+      "wikiTitle": "Royal Game of Ur",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "hnefatafl",
+      "name": "Hnefatafl",
+      "aliases": [
+        "tafl"
+      ],
+      "wikiTitle": "Hnefatafl",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pente",
+      "name": "Pente",
+      "aliases": [],
+      "wikiTitle": "Pente",
+      "manualPopularity": 1
+    },
+    {
+      "id": "abalone",
+      "name": "Abalone",
+      "aliases": [],
+      "wikiTitle": "Abalone (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hex",
+      "name": "Hex",
+      "aliases": [],
+      "wikiTitle": "Hex (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "halma",
+      "name": "Halma",
+      "aliases": [],
+      "wikiTitle": "Halma",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trouble",
+      "name": "Trouble",
+      "aliases": [],
+      "wikiTitle": "Trouble (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "payday",
+      "name": "Payday",
+      "aliases": [],
+      "wikiTitle": "Pay Day (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scotland-yard",
+      "name": "Scotland Yard",
+      "aliases": [],
+      "wikiTitle": "Scotland Yard (board game)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "heroquest",
+      "name": "HeroQuest",
+      "aliases": [],
+      "wikiTitle": "HeroQuest",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arkham-horror",
+      "name": "Arkham Horror",
+      "aliases": [],
+      "wikiTitle": "Arkham Horror",
+      "manualPopularity": 1
+    },
+    {
+      "id": "betrayal-at-house-on-the-hill",
+      "name": "Betrayal at House on the Hill",
+      "aliases": [
+        "betrayal"
+      ],
+      "wikiTitle": "Betrayal at House on the Hill",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mysterium",
+      "name": "Mysterium",
+      "aliases": [],
+      "wikiTitle": "Mysterium (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "root",
+      "name": "Root",
+      "aliases": [],
+      "wikiTitle": "Root (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cascadia",
+      "name": "Cascadia",
+      "aliases": [],
+      "wikiTitle": "Cascadia (board game)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "quoridor",
+      "name": "Quoridor",
+      "aliases": [],
+      "wikiTitle": "Quoridor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "upwords",
+      "name": "Upwords",
+      "aliases": [],
+      "wikiTitle": "Upwords",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rummikub",
+      "name": "Rummikub",
+      "aliases": [],
+      "wikiTitle": "Rummikub",
+      "manualPopularity": 2
+    }
+  ]
+}

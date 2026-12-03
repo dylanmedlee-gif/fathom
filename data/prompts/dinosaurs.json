@@ -1,0 +1,528 @@
+{
+  "id": "dinosaurs",
+  "text": "Name a dinosaur",
+  "category": "science",
+  "notes": "Non-avian dinosaur genera, plus early birds like Archaeopteryx. Pterosaurs and marine reptiles aren't dinosaurs.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "tyrannosaurus",
+      "name": "Tyrannosaurus",
+      "aliases": [
+        "t rex",
+        "trex",
+        "tyrannosaurus rex"
+      ],
+      "wikiTitle": "Tyrannosaurus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "triceratops",
+      "name": "Triceratops",
+      "aliases": [],
+      "wikiTitle": "Triceratops",
+      "manualPopularity": 5
+    },
+    {
+      "id": "stegosaurus",
+      "name": "Stegosaurus",
+      "aliases": [],
+      "wikiTitle": "Stegosaurus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "velociraptor",
+      "name": "Velociraptor",
+      "aliases": [
+        "raptor"
+      ],
+      "wikiTitle": "Velociraptor",
+      "manualPopularity": 5
+    },
+    {
+      "id": "brachiosaurus",
+      "name": "Brachiosaurus",
+      "aliases": [],
+      "wikiTitle": "Brachiosaurus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "diplodocus",
+      "name": "Diplodocus",
+      "aliases": [],
+      "wikiTitle": "Diplodocus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "apatosaurus",
+      "name": "Apatosaurus",
+      "aliases": [],
+      "wikiTitle": "Apatosaurus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "brontosaurus",
+      "name": "Brontosaurus",
+      "aliases": [],
+      "wikiTitle": "Brontosaurus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ankylosaurus",
+      "name": "Ankylosaurus",
+      "aliases": [],
+      "wikiTitle": "Ankylosaurus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "spinosaurus",
+      "name": "Spinosaurus",
+      "aliases": [],
+      "wikiTitle": "Spinosaurus",
+      "manualPopularity": 4
+    },
+    {
+      "id": "allosaurus",
+      "name": "Allosaurus",
+      "aliases": [],
+      "wikiTitle": "Allosaurus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "iguanodon",
+      "name": "Iguanodon",
+      "aliases": [],
+      "wikiTitle": "Iguanodon",
+      "manualPopularity": 3
+    },
+    {
+      "id": "parasaurolophus",
+      "name": "Parasaurolophus",
+      "aliases": [],
+      "wikiTitle": "Parasaurolophus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pachycephalosaurus",
+      "name": "Pachycephalosaurus",
+      "aliases": [],
+      "wikiTitle": "Pachycephalosaurus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "archaeopteryx",
+      "name": "Archaeopteryx",
+      "aliases": [],
+      "wikiTitle": "Archaeopteryx",
+      "manualPopularity": 3,
+      "redHerring": true
+    },
+    {
+      "id": "dilophosaurus",
+      "name": "Dilophosaurus",
+      "aliases": [],
+      "wikiTitle": "Dilophosaurus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "gallimimus",
+      "name": "Gallimimus",
+      "aliases": [],
+      "wikiTitle": "Gallimimus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "compsognathus",
+      "name": "Compsognathus",
+      "aliases": [],
+      "wikiTitle": "Compsognathus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "carnotaurus",
+      "name": "Carnotaurus",
+      "aliases": [],
+      "wikiTitle": "Carnotaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "giganotosaurus",
+      "name": "Giganotosaurus",
+      "aliases": [],
+      "wikiTitle": "Giganotosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "argentinosaurus",
+      "name": "Argentinosaurus",
+      "aliases": [],
+      "wikiTitle": "Argentinosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "deinonychus",
+      "name": "Deinonychus",
+      "aliases": [],
+      "wikiTitle": "Deinonychus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "utahraptor",
+      "name": "Utahraptor",
+      "aliases": [],
+      "wikiTitle": "Utahraptor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oviraptor",
+      "name": "Oviraptor",
+      "aliases": [],
+      "wikiTitle": "Oviraptor",
+      "manualPopularity": 2
+    },
+    {
+      "id": "protoceratops",
+      "name": "Protoceratops",
+      "aliases": [],
+      "wikiTitle": "Protoceratops",
+      "manualPopularity": 2
+    },
+    {
+      "id": "psittacosaurus",
+      "name": "Psittacosaurus",
+      "aliases": [],
+      "wikiTitle": "Psittacosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "maiasaura",
+      "name": "Maiasaura",
+      "aliases": [],
+      "wikiTitle": "Maiasaura",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hadrosaurus",
+      "name": "Hadrosaurus",
+      "aliases": [],
+      "wikiTitle": "Hadrosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "edmontosaurus",
+      "name": "Edmontosaurus",
+      "aliases": [],
+      "wikiTitle": "Edmontosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "corythosaurus",
+      "name": "Corythosaurus",
+      "aliases": [],
+      "wikiTitle": "Corythosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lambeosaurus",
+      "name": "Lambeosaurus",
+      "aliases": [],
+      "wikiTitle": "Lambeosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "styracosaurus",
+      "name": "Styracosaurus",
+      "aliases": [],
+      "wikiTitle": "Styracosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "centrosaurus",
+      "name": "Centrosaurus",
+      "aliases": [],
+      "wikiTitle": "Centrosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pachyrhinosaurus",
+      "name": "Pachyrhinosaurus",
+      "aliases": [],
+      "wikiTitle": "Pachyrhinosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "microraptor",
+      "name": "Microraptor",
+      "aliases": [],
+      "wikiTitle": "Microraptor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "troodon",
+      "name": "Troodon",
+      "aliases": [],
+      "wikiTitle": "Troodon",
+      "manualPopularity": 2
+    },
+    {
+      "id": "therizinosaurus",
+      "name": "Therizinosaurus",
+      "aliases": [],
+      "wikiTitle": "Therizinosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "baryonyx",
+      "name": "Baryonyx",
+      "aliases": [],
+      "wikiTitle": "Baryonyx",
+      "manualPopularity": 2
+    },
+    {
+      "id": "suchomimus",
+      "name": "Suchomimus",
+      "aliases": [],
+      "wikiTitle": "Suchomimus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carcharodontosaurus",
+      "name": "Carcharodontosaurus",
+      "aliases": [],
+      "wikiTitle": "Carcharodontosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ceratosaurus",
+      "name": "Ceratosaurus",
+      "aliases": [],
+      "wikiTitle": "Ceratosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "coelophysis",
+      "name": "Coelophysis",
+      "aliases": [],
+      "wikiTitle": "Coelophysis",
+      "manualPopularity": 1
+    },
+    {
+      "id": "herrerasaurus",
+      "name": "Herrerasaurus",
+      "aliases": [],
+      "wikiTitle": "Herrerasaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "eoraptor",
+      "name": "Eoraptor",
+      "aliases": [],
+      "wikiTitle": "Eoraptor",
+      "manualPopularity": 1
+    },
+    {
+      "id": "plateosaurus",
+      "name": "Plateosaurus",
+      "aliases": [],
+      "wikiTitle": "Plateosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "megalosaurus",
+      "name": "Megalosaurus",
+      "aliases": [],
+      "wikiTitle": "Megalosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "mamenchisaurus",
+      "name": "Mamenchisaurus",
+      "aliases": [],
+      "wikiTitle": "Mamenchisaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "camarasaurus",
+      "name": "Camarasaurus",
+      "aliases": [],
+      "wikiTitle": "Camarasaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dreadnoughtus",
+      "name": "Dreadnoughtus",
+      "aliases": [],
+      "wikiTitle": "Dreadnoughtus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "patagotitan",
+      "name": "Patagotitan",
+      "aliases": [],
+      "wikiTitle": "Patagotitan",
+      "manualPopularity": 1
+    },
+    {
+      "id": "amargasaurus",
+      "name": "Amargasaurus",
+      "aliases": [],
+      "wikiTitle": "Amargasaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nodosaurus",
+      "name": "Nodosaurus",
+      "aliases": [],
+      "wikiTitle": "Nodosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "euoplocephalus",
+      "name": "Euoplocephalus",
+      "aliases": [],
+      "wikiTitle": "Euoplocephalus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kentrosaurus",
+      "name": "Kentrosaurus",
+      "aliases": [],
+      "wikiTitle": "Kentrosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "minmi",
+      "name": "Minmi",
+      "aliases": [],
+      "wikiTitle": "Minmi (dinosaur)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "muttaburrasaurus",
+      "name": "Muttaburrasaurus",
+      "aliases": [],
+      "wikiTitle": "Muttaburrasaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ouranosaurus",
+      "name": "Ouranosaurus",
+      "aliases": [],
+      "wikiTitle": "Ouranosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "irritator",
+      "name": "Irritator",
+      "aliases": [],
+      "wikiTitle": "Irritator",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "albertosaurus",
+      "name": "Albertosaurus",
+      "aliases": [],
+      "wikiTitle": "Albertosaurus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "daspletosaurus",
+      "name": "Daspletosaurus",
+      "aliases": [],
+      "wikiTitle": "Daspletosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gorgosaurus",
+      "name": "Gorgosaurus",
+      "aliases": [],
+      "wikiTitle": "Gorgosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tarbosaurus",
+      "name": "Tarbosaurus",
+      "aliases": [],
+      "wikiTitle": "Tarbosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "yutyrannus",
+      "name": "Yutyrannus",
+      "aliases": [],
+      "wikiTitle": "Yutyrannus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sinosauropteryx",
+      "name": "Sinosauropteryx",
+      "aliases": [],
+      "wikiTitle": "Sinosauropteryx",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mapusaurus",
+      "name": "Mapusaurus",
+      "aliases": [],
+      "wikiTitle": "Mapusaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "torosaurus",
+      "name": "Torosaurus",
+      "aliases": [],
+      "wikiTitle": "Torosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chasmosaurus",
+      "name": "Chasmosaurus",
+      "aliases": [],
+      "wikiTitle": "Chasmosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "einiosaurus",
+      "name": "Einiosaurus",
+      "aliases": [],
+      "wikiTitle": "Einiosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "nigersaurus",
+      "name": "Nigersaurus",
+      "aliases": [],
+      "wikiTitle": "Nigersaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "majungasaurus",
+      "name": "Majungasaurus",
+      "aliases": [],
+      "wikiTitle": "Majungasaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "saltasaurus",
+      "name": "Saltasaurus",
+      "aliases": [],
+      "wikiTitle": "Saltasaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shunosaurus",
+      "name": "Shunosaurus",
+      "aliases": [],
+      "wikiTitle": "Shunosaurus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scelidosaurus",
+      "name": "Scelidosaurus",
+      "aliases": [],
+      "wikiTitle": "Scelidosaurus",
+      "manualPopularity": 1
+    }
+  ]
+}

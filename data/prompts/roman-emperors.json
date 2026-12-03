@@ -1,0 +1,486 @@
+{
+  "id": "roman-emperors",
+  "text": "Name a Roman emperor",
+  "category": "history",
+  "notes": "Emperors of the Roman Empire, West or East. Julius Caesar was never emperor.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "augustus",
+      "name": "Augustus",
+      "aliases": [
+        "octavian",
+        "caesar augustus"
+      ],
+      "wikiTitle": "Augustus",
+      "manualPopularity": 5
+    },
+    {
+      "id": "tiberius",
+      "name": "Tiberius",
+      "aliases": [],
+      "wikiTitle": "Tiberius",
+      "manualPopularity": 3
+    },
+    {
+      "id": "caligula",
+      "name": "Caligula",
+      "aliases": [],
+      "wikiTitle": "Caligula",
+      "manualPopularity": 4
+    },
+    {
+      "id": "claudius",
+      "name": "Claudius",
+      "aliases": [],
+      "wikiTitle": "Claudius",
+      "manualPopularity": 4
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "aliases": [],
+      "wikiTitle": "Nero",
+      "manualPopularity": 5
+    },
+    {
+      "id": "galba",
+      "name": "Galba",
+      "aliases": [],
+      "wikiTitle": "Galba",
+      "manualPopularity": 1
+    },
+    {
+      "id": "otho",
+      "name": "Otho",
+      "aliases": [],
+      "wikiTitle": "Otho",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vitellius",
+      "name": "Vitellius",
+      "aliases": [],
+      "wikiTitle": "Vitellius",
+      "manualPopularity": 1
+    },
+    {
+      "id": "vespasian",
+      "name": "Vespasian",
+      "aliases": [],
+      "wikiTitle": "Vespasian",
+      "manualPopularity": 2
+    },
+    {
+      "id": "titus",
+      "name": "Titus",
+      "aliases": [],
+      "wikiTitle": "Titus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "domitian",
+      "name": "Domitian",
+      "aliases": [],
+      "wikiTitle": "Domitian",
+      "manualPopularity": 2
+    },
+    {
+      "id": "nerva",
+      "name": "Nerva",
+      "aliases": [],
+      "wikiTitle": "Nerva",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trajan",
+      "name": "Trajan",
+      "aliases": [],
+      "wikiTitle": "Trajan",
+      "manualPopularity": 3
+    },
+    {
+      "id": "hadrian",
+      "name": "Hadrian",
+      "aliases": [],
+      "wikiTitle": "Hadrian",
+      "manualPopularity": 4
+    },
+    {
+      "id": "antoninus-pius",
+      "name": "Antoninus Pius",
+      "aliases": [],
+      "wikiTitle": "Antoninus Pius",
+      "manualPopularity": 2
+    },
+    {
+      "id": "marcus-aurelius",
+      "name": "Marcus Aurelius",
+      "aliases": [],
+      "wikiTitle": "Marcus Aurelius",
+      "manualPopularity": 5
+    },
+    {
+      "id": "lucius-verus",
+      "name": "Lucius Verus",
+      "aliases": [],
+      "wikiTitle": "Lucius Verus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "commodus",
+      "name": "Commodus",
+      "aliases": [],
+      "wikiTitle": "Commodus",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pertinax",
+      "name": "Pertinax",
+      "aliases": [],
+      "wikiTitle": "Pertinax",
+      "manualPopularity": 1
+    },
+    {
+      "id": "didius-julianus",
+      "name": "Didius Julianus",
+      "aliases": [],
+      "wikiTitle": "Didius Julianus",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "septimius-severus",
+      "name": "Septimius Severus",
+      "aliases": [],
+      "wikiTitle": "Septimius Severus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "caracalla",
+      "name": "Caracalla",
+      "aliases": [],
+      "wikiTitle": "Caracalla",
+      "manualPopularity": 2
+    },
+    {
+      "id": "geta",
+      "name": "Geta",
+      "aliases": [],
+      "wikiTitle": "Geta (emperor)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "macrinus",
+      "name": "Macrinus",
+      "aliases": [],
+      "wikiTitle": "Macrinus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "elagabalus",
+      "name": "Elagabalus",
+      "aliases": [
+        "heliogabalus"
+      ],
+      "wikiTitle": "Elagabalus",
+      "manualPopularity": 2
+    },
+    {
+      "id": "severus-alexander",
+      "name": "Severus Alexander",
+      "aliases": [
+        "alexander severus"
+      ],
+      "wikiTitle": "Severus Alexander",
+      "manualPopularity": 1
+    },
+    {
+      "id": "maximinus-thrax",
+      "name": "Maximinus Thrax",
+      "aliases": [],
+      "wikiTitle": "Maximinus Thrax",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gordian-i",
+      "name": "Gordian I",
+      "aliases": [],
+      "wikiTitle": "Gordian I",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gordian-ii",
+      "name": "Gordian II",
+      "aliases": [],
+      "wikiTitle": "Gordian II",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gordian-iii",
+      "name": "Gordian III",
+      "aliases": [
+        "gordian"
+      ],
+      "wikiTitle": "Gordian III",
+      "manualPopularity": 1
+    },
+    {
+      "id": "philip-the-arab",
+      "name": "Philip the Arab",
+      "aliases": [
+        "philip i"
+      ],
+      "wikiTitle": "Philip the Arab",
+      "manualPopularity": 1
+    },
+    {
+      "id": "decius",
+      "name": "Decius",
+      "aliases": [],
+      "wikiTitle": "Decius",
+      "manualPopularity": 1
+    },
+    {
+      "id": "trebonianus-gallus",
+      "name": "Trebonianus Gallus",
+      "aliases": [],
+      "wikiTitle": "Trebonianus Gallus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "valerian",
+      "name": "Valerian",
+      "aliases": [],
+      "wikiTitle": "Valerian (emperor)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gallienus",
+      "name": "Gallienus",
+      "aliases": [],
+      "wikiTitle": "Gallienus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "claudius-gothicus",
+      "name": "Claudius Gothicus",
+      "aliases": [
+        "claudius ii"
+      ],
+      "wikiTitle": "Claudius Gothicus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "aurelian",
+      "name": "Aurelian",
+      "aliases": [],
+      "wikiTitle": "Aurelian",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tacitus",
+      "name": "Tacitus",
+      "aliases": [],
+      "wikiTitle": "Tacitus (emperor)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "probus",
+      "name": "Probus",
+      "aliases": [],
+      "wikiTitle": "Probus (emperor)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carus",
+      "name": "Carus",
+      "aliases": [],
+      "wikiTitle": "Carus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "diocletian",
+      "name": "Diocletian",
+      "aliases": [],
+      "wikiTitle": "Diocletian",
+      "manualPopularity": 3
+    },
+    {
+      "id": "maximian",
+      "name": "Maximian",
+      "aliases": [],
+      "wikiTitle": "Maximian",
+      "manualPopularity": 1
+    },
+    {
+      "id": "constantius-chlorus",
+      "name": "Constantius Chlorus",
+      "aliases": [
+        "constantius i"
+      ],
+      "wikiTitle": "Constantius Chlorus",
+      "manualPopularity": 1
+    },
+    {
+      "id": "galerius",
+      "name": "Galerius",
+      "aliases": [],
+      "wikiTitle": "Galerius",
+      "manualPopularity": 1
+    },
+    {
+      "id": "constantine-the-great",
+      "name": "Constantine the Great",
+      "aliases": [
+        "constantine",
+        "constantine i"
+      ],
+      "wikiTitle": "Constantine the Great",
+      "manualPopularity": 4
+    },
+    {
+      "id": "constantius-ii",
+      "name": "Constantius II",
+      "aliases": [],
+      "wikiTitle": "Constantius II",
+      "manualPopularity": 1
+    },
+    {
+      "id": "constans",
+      "name": "Constans",
+      "aliases": [],
+      "wikiTitle": "Constans",
+      "manualPopularity": 1
+    },
+    {
+      "id": "julian",
+      "name": "Julian",
+      "aliases": [
+        "julian the apostate"
+      ],
+      "wikiTitle": "Julian (emperor)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "jovian",
+      "name": "Jovian",
+      "aliases": [],
+      "wikiTitle": "Jovian (emperor)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "valentinian-i",
+      "name": "Valentinian I",
+      "aliases": [
+        "valentinian"
+      ],
+      "wikiTitle": "Valentinian I",
+      "manualPopularity": 1
+    },
+    {
+      "id": "valens",
+      "name": "Valens",
+      "aliases": [],
+      "wikiTitle": "Valens",
+      "manualPopularity": 1
+    },
+    {
+      "id": "gratian",
+      "name": "Gratian",
+      "aliases": [],
+      "wikiTitle": "Gratian",
+      "manualPopularity": 1
+    },
+    {
+      "id": "theodosius-i",
+      "name": "Theodosius I",
+      "aliases": [
+        "theodosius the great",
+        "theodosius"
+      ],
+      "wikiTitle": "Theodosius I",
+      "manualPopularity": 2
+    },
+    {
+      "id": "honorius",
+      "name": "Honorius",
+      "aliases": [],
+      "wikiTitle": "Honorius (emperor)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "arcadius",
+      "name": "Arcadius",
+      "aliases": [],
+      "wikiTitle": "Arcadius",
+      "manualPopularity": 1
+    },
+    {
+      "id": "valentinian-iii",
+      "name": "Valentinian III",
+      "aliases": [],
+      "wikiTitle": "Valentinian III",
+      "manualPopularity": 1
+    },
+    {
+      "id": "majorian",
+      "name": "Majorian",
+      "aliases": [],
+      "wikiTitle": "Majorian",
+      "manualPopularity": 1
+    },
+    {
+      "id": "anthemius",
+      "name": "Anthemius",
+      "aliases": [],
+      "wikiTitle": "Anthemius",
+      "manualPopularity": 1
+    },
+    {
+      "id": "romulus-augustulus",
+      "name": "Romulus Augustulus",
+      "aliases": [
+        "romulus augustus"
+      ],
+      "wikiTitle": "Romulus Augustulus",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "justinian-i",
+      "name": "Justinian I",
+      "aliases": [
+        "justinian",
+        "justinian the great"
+      ],
+      "wikiTitle": "Justinian I",
+      "manualPopularity": 3
+    },
+    {
+      "id": "heraclius",
+      "name": "Heraclius",
+      "aliases": [],
+      "wikiTitle": "Heraclius",
+      "manualPopularity": 1
+    },
+    {
+      "id": "basil-ii",
+      "name": "Basil II",
+      "aliases": [
+        "basil the bulgar slayer"
+      ],
+      "wikiTitle": "Basil II",
+      "manualPopularity": 1
+    },
+    {
+      "id": "constantine-xi",
+      "name": "Constantine XI",
+      "aliases": [
+        "constantine xi palaiologos"
+      ],
+      "wikiTitle": "Constantine XI Palaiologos",
+      "manualPopularity": 1
+    }
+  ]
+}

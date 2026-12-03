@@ -1,0 +1,511 @@
+{
+  "id": "moons",
+  "text": "Name a moon in the solar system",
+  "category": "space",
+  "notes": "A named natural satellite of a planet or dwarf planet. Earth's Moon counts.",
+  "answers": [
+    {
+      "id": "moon",
+      "name": "Moon",
+      "aliases": [
+        "luna",
+        "earths moon"
+      ],
+      "wikiTitle": "Moon",
+      "manualPopularity": 5
+    },
+    {
+      "id": "phobos",
+      "name": "Phobos",
+      "aliases": [],
+      "wikiTitle": "Phobos (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "deimos",
+      "name": "Deimos",
+      "aliases": [],
+      "wikiTitle": "Deimos (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "io",
+      "name": "Io",
+      "aliases": [],
+      "wikiTitle": "Io (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "aliases": [],
+      "wikiTitle": "Europa (moon)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ganymede",
+      "name": "Ganymede",
+      "aliases": [],
+      "wikiTitle": "Ganymede (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "callisto",
+      "name": "Callisto",
+      "aliases": [],
+      "wikiTitle": "Callisto (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "amalthea",
+      "name": "Amalthea",
+      "aliases": [],
+      "wikiTitle": "Amalthea (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "himalia",
+      "name": "Himalia",
+      "aliases": [],
+      "wikiTitle": "Himalia (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "elara",
+      "name": "Elara",
+      "aliases": [],
+      "wikiTitle": "Elara (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pasiphae",
+      "name": "Pasiphae",
+      "aliases": [],
+      "wikiTitle": "Pasiphae (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sinope",
+      "name": "Sinope",
+      "aliases": [],
+      "wikiTitle": "Sinope (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "lysithea",
+      "name": "Lysithea",
+      "aliases": [],
+      "wikiTitle": "Lysithea (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "carme",
+      "name": "Carme",
+      "aliases": [],
+      "wikiTitle": "Carme (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ananke",
+      "name": "Ananke",
+      "aliases": [],
+      "wikiTitle": "Ananke (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leda",
+      "name": "Leda",
+      "aliases": [],
+      "wikiTitle": "Leda (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thebe",
+      "name": "Thebe",
+      "aliases": [],
+      "wikiTitle": "Thebe (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "adrastea",
+      "name": "Adrastea",
+      "aliases": [],
+      "wikiTitle": "Adrastea (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "metis",
+      "name": "Metis",
+      "aliases": [],
+      "wikiTitle": "Metis (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mimas",
+      "name": "Mimas",
+      "aliases": [],
+      "wikiTitle": "Mimas (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "enceladus",
+      "name": "Enceladus",
+      "aliases": [],
+      "wikiTitle": "Enceladus (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "tethys",
+      "name": "Tethys",
+      "aliases": [],
+      "wikiTitle": "Tethys (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "dione",
+      "name": "Dione",
+      "aliases": [],
+      "wikiTitle": "Dione (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "rhea",
+      "name": "Rhea",
+      "aliases": [],
+      "wikiTitle": "Rhea (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "titan",
+      "name": "Titan",
+      "aliases": [],
+      "wikiTitle": "Titan (moon)",
+      "manualPopularity": 4
+    },
+    {
+      "id": "hyperion",
+      "name": "Hyperion",
+      "aliases": [],
+      "wikiTitle": "Hyperion (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "iapetus",
+      "name": "Iapetus",
+      "aliases": [],
+      "wikiTitle": "Iapetus (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "phoebe",
+      "name": "Phoebe",
+      "aliases": [],
+      "wikiTitle": "Phoebe (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "janus",
+      "name": "Janus",
+      "aliases": [],
+      "wikiTitle": "Janus (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "epimetheus",
+      "name": "Epimetheus",
+      "aliases": [],
+      "wikiTitle": "Epimetheus (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "helene",
+      "name": "Helene",
+      "aliases": [],
+      "wikiTitle": "Helene (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "telesto",
+      "name": "Telesto",
+      "aliases": [],
+      "wikiTitle": "Telesto (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "calypso",
+      "name": "Calypso",
+      "aliases": [],
+      "wikiTitle": "Calypso (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "aliases": [],
+      "wikiTitle": "Atlas (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "aliases": [],
+      "wikiTitle": "Prometheus (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "aliases": [],
+      "wikiTitle": "Pandora (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "aliases": [],
+      "wikiTitle": "Pan (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "daphnis",
+      "name": "Daphnis",
+      "aliases": [],
+      "wikiTitle": "Daphnis (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "miranda",
+      "name": "Miranda",
+      "aliases": [],
+      "wikiTitle": "Miranda (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "ariel",
+      "name": "Ariel",
+      "aliases": [],
+      "wikiTitle": "Ariel (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "umbriel",
+      "name": "Umbriel",
+      "aliases": [],
+      "wikiTitle": "Umbriel (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "titania",
+      "name": "Titania",
+      "aliases": [],
+      "wikiTitle": "Titania (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oberon",
+      "name": "Oberon",
+      "aliases": [],
+      "wikiTitle": "Oberon (moon)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "puck",
+      "name": "Puck",
+      "aliases": [],
+      "wikiTitle": "Puck (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cordelia",
+      "name": "Cordelia",
+      "aliases": [],
+      "wikiTitle": "Cordelia (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "ophelia",
+      "name": "Ophelia",
+      "aliases": [],
+      "wikiTitle": "Ophelia (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bianca",
+      "name": "Bianca",
+      "aliases": [],
+      "wikiTitle": "Bianca (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cressida",
+      "name": "Cressida",
+      "aliases": [],
+      "wikiTitle": "Cressida (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "desdemona",
+      "name": "Desdemona",
+      "aliases": [],
+      "wikiTitle": "Desdemona (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "juliet",
+      "name": "Juliet",
+      "aliases": [],
+      "wikiTitle": "Juliet (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "portia",
+      "name": "Portia",
+      "aliases": [],
+      "wikiTitle": "Portia (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "rosalind",
+      "name": "Rosalind",
+      "aliases": [],
+      "wikiTitle": "Rosalind (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "belinda",
+      "name": "Belinda",
+      "aliases": [],
+      "wikiTitle": "Belinda (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caliban",
+      "name": "Caliban",
+      "aliases": [],
+      "wikiTitle": "Caliban (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sycorax",
+      "name": "Sycorax",
+      "aliases": [],
+      "wikiTitle": "Sycorax (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "triton",
+      "name": "Triton",
+      "aliases": [],
+      "wikiTitle": "Triton (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nereid",
+      "name": "Nereid",
+      "aliases": [],
+      "wikiTitle": "Nereid (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "proteus",
+      "name": "Proteus",
+      "aliases": [],
+      "wikiTitle": "Proteus (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "larissa",
+      "name": "Larissa",
+      "aliases": [],
+      "wikiTitle": "Larissa (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "galatea",
+      "name": "Galatea",
+      "aliases": [],
+      "wikiTitle": "Galatea (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "despina",
+      "name": "Despina",
+      "aliases": [],
+      "wikiTitle": "Despina (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "thalassa",
+      "name": "Thalassa",
+      "aliases": [],
+      "wikiTitle": "Thalassa (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "naiad",
+      "name": "Naiad",
+      "aliases": [],
+      "wikiTitle": "Naiad (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "charon",
+      "name": "Charon",
+      "aliases": [],
+      "wikiTitle": "Charon (moon)",
+      "manualPopularity": 3
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "aliases": [],
+      "wikiTitle": "Nix (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "aliases": [],
+      "wikiTitle": "Hydra (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "kerberos",
+      "name": "Kerberos",
+      "aliases": [],
+      "wikiTitle": "Kerberos (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "styx",
+      "name": "Styx",
+      "aliases": [],
+      "wikiTitle": "Styx (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "dysnomia",
+      "name": "Dysnomia",
+      "aliases": [],
+      "wikiTitle": "Dysnomia (moon)",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "hi-iaka",
+      "name": "Hiʻiaka",
+      "aliases": [
+        "hiiaka"
+      ],
+      "wikiTitle": "Hiʻiaka (moon)",
+      "manualPopularity": 1
+    },
+    {
+      "id": "namaka",
+      "name": "Namaka",
+      "aliases": [],
+      "wikiTitle": "Namaka (moon)",
+      "manualPopularity": 1
+    }
+  ]
+}

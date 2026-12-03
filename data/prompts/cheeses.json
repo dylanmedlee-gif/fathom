@@ -1,0 +1,614 @@
+{
+  "id": "cheeses",
+  "text": "Name a cheese",
+  "category": "food",
+  "answers": [
+    {
+      "id": "cheddar",
+      "name": "Cheddar",
+      "aliases": [],
+      "wikiTitle": "Cheddar",
+      "manualPopularity": 5
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "aliases": [],
+      "wikiTitle": "Mozzarella",
+      "manualPopularity": 5
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "aliases": [
+        "parmigiano reggiano",
+        "parmigiano-reggiano",
+        "parmigiano"
+      ],
+      "wikiTitle": "Parmigiano Reggiano",
+      "manualPopularity": 5
+    },
+    {
+      "id": "brie",
+      "name": "Brie",
+      "aliases": [],
+      "wikiTitle": "Brie",
+      "manualPopularity": 5
+    },
+    {
+      "id": "camembert",
+      "name": "Camembert",
+      "aliases": [],
+      "wikiTitle": "Camembert",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gouda",
+      "name": "Gouda",
+      "aliases": [],
+      "wikiTitle": "Gouda",
+      "manualPopularity": 4
+    },
+    {
+      "id": "edam",
+      "name": "Edam",
+      "aliases": [],
+      "wikiTitle": "Edam",
+      "manualPopularity": 4
+    },
+    {
+      "id": "emmental",
+      "name": "Emmental",
+      "aliases": [
+        "emmentaler",
+        "swiss cheese",
+        "swiss"
+      ],
+      "wikiTitle": "Emmental",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gruyere",
+      "name": "Gruyère",
+      "aliases": [
+        "gruyere"
+      ],
+      "wikiTitle": "Gruyère",
+      "manualPopularity": 4
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "aliases": [],
+      "wikiTitle": "Feta",
+      "manualPopularity": 5
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi",
+      "aliases": [
+        "haloumi"
+      ],
+      "wikiTitle": "Halloumi",
+      "manualPopularity": 4
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "aliases": [],
+      "wikiTitle": "Ricotta",
+      "manualPopularity": 4
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone",
+      "aliases": [],
+      "wikiTitle": "Mascarpone",
+      "manualPopularity": 4
+    },
+    {
+      "id": "gorgonzola",
+      "name": "Gorgonzola",
+      "aliases": [],
+      "wikiTitle": "Gorgonzola",
+      "manualPopularity": 4
+    },
+    {
+      "id": "roquefort",
+      "name": "Roquefort",
+      "aliases": [],
+      "wikiTitle": "Roquefort",
+      "manualPopularity": 4
+    },
+    {
+      "id": "stilton",
+      "name": "Stilton",
+      "aliases": [],
+      "wikiTitle": "Stilton",
+      "manualPopularity": 4
+    },
+    {
+      "id": "blue-cheese",
+      "name": "Blue Cheese",
+      "aliases": [
+        "bleu cheese"
+      ],
+      "wikiTitle": "Blue Cheese",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cream-cheese",
+      "name": "Cream Cheese",
+      "aliases": [],
+      "wikiTitle": "Cream Cheese",
+      "manualPopularity": 4
+    },
+    {
+      "id": "cottage-cheese",
+      "name": "Cottage Cheese",
+      "aliases": [],
+      "wikiTitle": "Cottage Cheese",
+      "manualPopularity": 4
+    },
+    {
+      "id": "monterey-jack",
+      "name": "Monterey Jack",
+      "aliases": [
+        "jack cheese"
+      ],
+      "wikiTitle": "Monterey Jack",
+      "manualPopularity": 3
+    },
+    {
+      "id": "colby",
+      "name": "Colby",
+      "aliases": [],
+      "wikiTitle": "Colby cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "pepper-jack",
+      "name": "Pepper Jack",
+      "aliases": [],
+      "wikiTitle": "Pepper Jack",
+      "manualPopularity": 3
+    },
+    {
+      "id": "provolone",
+      "name": "Provolone",
+      "aliases": [],
+      "wikiTitle": "Provolone",
+      "manualPopularity": 3
+    },
+    {
+      "id": "pecorino-romano",
+      "name": "Pecorino Romano",
+      "aliases": [
+        "pecorino",
+        "romano"
+      ],
+      "wikiTitle": "Pecorino Romano",
+      "manualPopularity": 3
+    },
+    {
+      "id": "manchego",
+      "name": "Manchego",
+      "aliases": [],
+      "wikiTitle": "Manchego",
+      "manualPopularity": 3
+    },
+    {
+      "id": "havarti",
+      "name": "Havarti",
+      "aliases": [],
+      "wikiTitle": "Havarti",
+      "manualPopularity": 2
+    },
+    {
+      "id": "muenster",
+      "name": "Muenster",
+      "aliases": [],
+      "wikiTitle": "Muenster cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "munster",
+      "name": "Munster",
+      "aliases": [
+        "munster geromé"
+      ],
+      "wikiTitle": "Munster cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "paneer",
+      "name": "Paneer",
+      "aliases": [],
+      "wikiTitle": "Paneer",
+      "manualPopularity": 3
+    },
+    {
+      "id": "queso-fresco",
+      "name": "Queso Fresco",
+      "aliases": [],
+      "wikiTitle": "Queso Fresco",
+      "manualPopularity": 2
+    },
+    {
+      "id": "burrata",
+      "name": "Burrata",
+      "aliases": [],
+      "wikiTitle": "Burrata",
+      "manualPopularity": 3
+    },
+    {
+      "id": "asiago",
+      "name": "Asiago",
+      "aliases": [],
+      "wikiTitle": "Asiago cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "fontina",
+      "name": "Fontina",
+      "aliases": [],
+      "wikiTitle": "Fontina",
+      "manualPopularity": 2
+    },
+    {
+      "id": "taleggio",
+      "name": "Taleggio",
+      "aliases": [],
+      "wikiTitle": "Taleggio cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "comte",
+      "name": "Comté",
+      "aliases": [
+        "comte"
+      ],
+      "wikiTitle": "Comté cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "raclette",
+      "name": "Raclette",
+      "aliases": [],
+      "wikiTitle": "Raclette",
+      "manualPopularity": 2
+    },
+    {
+      "id": "reblochon",
+      "name": "Reblochon",
+      "aliases": [],
+      "wikiTitle": "Reblochon",
+      "manualPopularity": 1
+    },
+    {
+      "id": "port-salut",
+      "name": "Port Salut",
+      "aliases": [],
+      "wikiTitle": "Port Salut",
+      "manualPopularity": 1
+    },
+    {
+      "id": "boursin",
+      "name": "Boursin",
+      "aliases": [],
+      "wikiTitle": "Boursin cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "wensleydale",
+      "name": "Wensleydale",
+      "aliases": [],
+      "wikiTitle": "Wensleydale cheese",
+      "manualPopularity": 3
+    },
+    {
+      "id": "red-leicester",
+      "name": "Red Leicester",
+      "aliases": [],
+      "wikiTitle": "Red Leicester",
+      "manualPopularity": 2
+    },
+    {
+      "id": "double-gloucester",
+      "name": "Double Gloucester",
+      "aliases": [
+        "gloucester"
+      ],
+      "wikiTitle": "Gloucester cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "lancashire",
+      "name": "Lancashire",
+      "aliases": [],
+      "wikiTitle": "Lancashire cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cheshire",
+      "name": "Cheshire",
+      "aliases": [],
+      "wikiTitle": "Cheshire cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caerphilly",
+      "name": "Caerphilly",
+      "aliases": [],
+      "wikiTitle": "Caerphilly cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "jarlsberg",
+      "name": "Jarlsberg",
+      "aliases": [],
+      "wikiTitle": "Jarlsberg cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "limburger",
+      "name": "Limburger",
+      "aliases": [],
+      "wikiTitle": "Limburger",
+      "manualPopularity": 2
+    },
+    {
+      "id": "tilsit",
+      "name": "Tilsit",
+      "aliases": [
+        "tilsiter"
+      ],
+      "wikiTitle": "Tilsit cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "leerdammer",
+      "name": "Leerdammer",
+      "aliases": [],
+      "wikiTitle": "Leerdammer",
+      "manualPopularity": 1
+    },
+    {
+      "id": "brunost",
+      "name": "Brunost",
+      "aliases": [
+        "gjetost",
+        "brown cheese"
+      ],
+      "wikiTitle": "Brunost",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mimolette",
+      "name": "Mimolette",
+      "aliases": [],
+      "wikiTitle": "Mimolette",
+      "manualPopularity": 1
+    },
+    {
+      "id": "epoisses",
+      "name": "Époisses",
+      "aliases": [
+        "epoisses"
+      ],
+      "wikiTitle": "Époisses de Bourgogne",
+      "manualPopularity": 1
+    },
+    {
+      "id": "pont-l-eveque",
+      "name": "Pont-l'Évêque",
+      "aliases": [
+        "pont l'eveque",
+        "pont-leveque"
+      ],
+      "wikiTitle": "Pont-l'Évêque cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "chevre",
+      "name": "Chèvre",
+      "aliases": [
+        "chevre",
+        "goat cheese",
+        "goats cheese"
+      ],
+      "wikiTitle": "Goat cheese",
+      "manualPopularity": 3
+    },
+    {
+      "id": "saint-agur",
+      "name": "Saint Agur",
+      "aliases": [
+        "st agur"
+      ],
+      "wikiTitle": "Saint Agur",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cambozola",
+      "name": "Cambozola",
+      "aliases": [],
+      "wikiTitle": "Cambozola",
+      "manualPopularity": 1
+    },
+    {
+      "id": "american-cheese",
+      "name": "American Cheese",
+      "aliases": [],
+      "wikiTitle": "American Cheese",
+      "manualPopularity": 3
+    },
+    {
+      "id": "string-cheese",
+      "name": "String Cheese",
+      "aliases": [],
+      "wikiTitle": "String Cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "oaxaca",
+      "name": "Oaxaca",
+      "aliases": [
+        "quesillo",
+        "queso oaxaca"
+      ],
+      "wikiTitle": "Oaxaca cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cotija",
+      "name": "Cotija",
+      "aliases": [],
+      "wikiTitle": "Cotija cheese",
+      "manualPopularity": 2
+    },
+    {
+      "id": "quark",
+      "name": "Quark",
+      "aliases": [],
+      "wikiTitle": "Quark (dairy product)",
+      "manualPopularity": 2
+    },
+    {
+      "id": "kasseri",
+      "name": "Kasseri",
+      "aliases": [],
+      "wikiTitle": "Kasseri",
+      "manualPopularity": 1
+    },
+    {
+      "id": "danish-blue",
+      "name": "Danish Blue",
+      "aliases": [
+        "danablu"
+      ],
+      "wikiTitle": "Danish Blue",
+      "manualPopularity": 1
+    },
+    {
+      "id": "shropshire-blue",
+      "name": "Shropshire Blue",
+      "aliases": [],
+      "wikiTitle": "Shropshire Blue",
+      "manualPopularity": 1
+    },
+    {
+      "id": "stinking-bishop",
+      "name": "Stinking Bishop",
+      "aliases": [],
+      "wikiTitle": "Stinking Bishop cheese",
+      "manualPopularity": 1,
+      "pearl": true
+    },
+    {
+      "id": "casu-marzu",
+      "name": "Casu Marzu",
+      "aliases": [
+        "casu martzu"
+      ],
+      "wikiTitle": "Casu martzu",
+      "manualPopularity": 2,
+      "redHerring": true
+    },
+    {
+      "id": "cabrales",
+      "name": "Cabrales",
+      "aliases": [],
+      "wikiTitle": "Cabrales cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "idiazabal",
+      "name": "Idiazabal",
+      "aliases": [],
+      "wikiTitle": "Idiazabal cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "mahon",
+      "name": "Mahón",
+      "aliases": [
+        "mahon"
+      ],
+      "wikiTitle": "Mahón cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "tete-de-moine",
+      "name": "Tête de Moine",
+      "aliases": [
+        "tete de moine"
+      ],
+      "wikiTitle": "Tête de Moine",
+      "manualPopularity": 1
+    },
+    {
+      "id": "appenzeller",
+      "name": "Appenzeller",
+      "aliases": [],
+      "wikiTitle": "Appenzeller cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "sbrinz",
+      "name": "Sbrinz",
+      "aliases": [],
+      "wikiTitle": "Sbrinz",
+      "manualPopularity": 1
+    },
+    {
+      "id": "morbier",
+      "name": "Morbier",
+      "aliases": [],
+      "wikiTitle": "Morbier cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "beaufort",
+      "name": "Beaufort",
+      "aliases": [],
+      "wikiTitle": "Beaufort cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "cantal",
+      "name": "Cantal",
+      "aliases": [],
+      "wikiTitle": "Cantal cheese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "bel-paese",
+      "name": "Bel Paese",
+      "aliases": [],
+      "wikiTitle": "Bel Paese",
+      "manualPopularity": 1
+    },
+    {
+      "id": "scamorza",
+      "name": "Scamorza",
+      "aliases": [],
+      "wikiTitle": "Scamorza",
+      "manualPopularity": 1
+    },
+    {
+      "id": "caciocavallo",
+      "name": "Caciocavallo",
+      "aliases": [],
+      "wikiTitle": "Caciocavallo",
+      "manualPopularity": 1
+    },
+    {
+      "id": "grana-padano",
+      "name": "Grana Padano",
+      "aliases": [],
+      "wikiTitle": "Grana Padano",
+      "manualPopularity": 2
+    }
+  ]
+}
