@@ -77,7 +77,6 @@ export function DiveClient() {
   const [retry, setRetry] = useState<{ label: string; fn: () => void } | null>(null);
   const [busy, setBusy] = useState(false);
   const [now, setNow] = useState(0);
-  const [shakeKey, setShakeKey] = useState(0);
   const [banner, setBanner] = useState<string | null>(null);
   const [errorText, setErrorText] = useState<string | null>(null);
   const [confirmOpen, setConfirmOpen] = useState(false);
@@ -95,6 +94,8 @@ export function DiveClient() {
   const lastSecRef = useRef<number | null>(null);
   const focusedRoundRef = useRef<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const shakeRef = useRef<HTMLDivElement>(null);
+  const selectAfterRef = useRef(false); // after "No echo", select the text so the next guess replaces it
   const tokenRef = useRef(0); // bumps on restart so stale responses are ignored
   const launchedRef = useRef(false); // one launch per mount, even under StrictMode's double effects
 
@@ -293,7 +294,14 @@ export function DiveClient() {
         case "rejected":
           sfx.reject();
           setStatus({ kind: "rejected" });
-          setShakeKey((k) => k + 1);
+          selectAfterRef.current = true;
+          // animate in place: remounting the input would close the keyboard on iOS
+          if (!prefersReducedMotion(getStore().settings)) {
+            shakeRef.current?.animate(
+              [0, -6, 6, -6, 6, -3, 0].map((x) => ({ transform: `translateX(${x}px)` })),
+              { duration: 450, easing: "ease-out" },
+            );
+          }
           if (getStore().settings.clearRejected) {
             setText("");
             patchInProgress(a.attemptId, { typedText: "" });
@@ -307,7 +315,11 @@ export function DiveClient() {
       fail(e);
     } finally {
       setBusy(false);
-      if (phaseRef.current === "round") inputRef.current?.focus();
+      if (phaseRef.current === "round") {
+        inputRef.current?.focus();
+        if (selectAfterRef.current) inputRef.current?.select();
+      }
+      selectAfterRef.current = false;
     }
   }
 
@@ -750,7 +762,7 @@ export function DiveClient() {
                 }}
                 className="flex gap-2"
               >
-                <div key={shakeKey} className={`min-w-0 flex-1 ${shakeKey > 0 && !reducedMotion ? "animate-shake" : ""}`}>
+                <div ref={shakeRef} className="min-w-0 flex-1">
                   <input
                     ref={inputRef}
                     aria-label="Your answer"

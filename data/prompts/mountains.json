@@ -2,7 +2,7 @@
   "id": "mountains",
   "text": "Name a mountain",
   "category": "geography",
-  "notes": "A named mountain or peak.",
+  "notes": "A named mountain or peak, anywhere in the world. Ski resorts, towns and ranges don't count.",
   "answers": [
     {
       "id": "mount-everest",
@@ -674,6 +674,846 @@
       "aliases": [],
       "wikiTitle": "Ama Dablam",
       "manualPopularity": 1
+    },
+    {
+      "id": "mammoth-mountain",
+      "name": "Mammoth Mountain",
+      "aliases": [
+        "mammoth"
+      ],
+      "manualPopularity": 3,
+      "wikiTitle": "Mammoth Mountain"
+    },
+    {
+      "id": "bear-mountain",
+      "name": "Bear Mountain",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "mount-san-jacinto",
+      "name": "Mount San Jacinto",
+      "aliases": [
+        "san jacinto peak",
+        "san jacinto",
+        "mt san jacinto"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "San Jacinto Peak"
+    },
+    {
+      "id": "san-gorgonio-mountain",
+      "name": "San Gorgonio Mountain",
+      "aliases": [
+        "mount san gorgonio",
+        "san gorgonio",
+        "old greyback"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "San Gorgonio Mountain"
+    },
+    {
+      "id": "mount-san-antonio",
+      "name": "Mount San Antonio",
+      "aliases": [
+        "mount baldy",
+        "mt baldy",
+        "old baldy",
+        "baldy",
+        "mt san antonio",
+        "san antonio"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount San Antonio"
+    },
+    {
+      "id": "mount-tamalpais",
+      "name": "Mount Tamalpais",
+      "aliases": [
+        "tamalpais",
+        "mount tam",
+        "mt tam",
+        "mt tamalpais"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Tamalpais"
+    },
+    {
+      "id": "mount-diablo",
+      "name": "Mount Diablo",
+      "aliases": [
+        "diablo",
+        "mt diablo"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Diablo"
+    },
+    {
+      "id": "lassen-peak",
+      "name": "Lassen Peak",
+      "aliases": [
+        "mount lassen",
+        "mt lassen"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Lassen Peak"
+    },
+    {
+      "id": "north-palisade",
+      "name": "North Palisade",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "North Palisade"
+    },
+    {
+      "id": "granite-chief",
+      "name": "Granite Chief",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Granite Chief"
+    },
+    {
+      "id": "mount-tallac",
+      "name": "Mount Tallac",
+      "aliases": [
+        "tallac",
+        "mt tallac"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Tallac"
+    },
+    {
+      "id": "mount-baker",
+      "name": "Mount Baker",
+      "aliases": [
+        "baker",
+        "mt baker"
+      ],
+      "manualPopularity": 3,
+      "wikiTitle": "Mount Baker"
+    },
+    {
+      "id": "mount-adams",
+      "name": "Mount Adams",
+      "aliases": [
+        "mt adams"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Adams (Washington)"
+    },
+    {
+      "id": "mount-jefferson",
+      "name": "Mount Jefferson",
+      "aliases": [
+        "mt jefferson"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-katahdin",
+      "name": "Mount Katahdin",
+      "aliases": [
+        "katahdin",
+        "mt katahdin"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Katahdin"
+    },
+    {
+      "id": "mount-marcy",
+      "name": "Mount Marcy",
+      "aliases": [
+        "marcy",
+        "mt marcy"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Marcy"
+    },
+    {
+      "id": "clingmans-dome",
+      "name": "Clingmans Dome",
+      "aliases": [
+        "clingman's dome",
+        "clingmans"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Clingmans Dome"
+    },
+    {
+      "id": "mount-saint-elias",
+      "name": "Mount Saint Elias",
+      "aliases": [
+        "mount st elias",
+        "mt st elias",
+        "saint elias",
+        "mt saint elias"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Saint Elias"
+    },
+    {
+      "id": "mount-foraker",
+      "name": "Mount Foraker",
+      "aliases": [
+        "foraker",
+        "mt foraker"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Foraker"
+    },
+    {
+      "id": "wheeler-peak",
+      "name": "Wheeler Peak",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "kings-peak",
+      "name": "Kings Peak",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Kings Peak (Utah)"
+    },
+    {
+      "id": "humphreys-peak",
+      "name": "Humphreys Peak",
+      "aliases": [
+        "humphrey's peak"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Humphreys Peak"
+    },
+    {
+      "id": "mount-massive",
+      "name": "Mount Massive",
+      "aliases": [
+        "mt massive",
+        "massive"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Massive"
+    },
+    {
+      "id": "mount-blue-sky",
+      "name": "Mount Blue Sky",
+      "aliases": [
+        "mount evans",
+        "mt evans",
+        "mt blue sky",
+        "blue sky"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Blue Sky"
+    },
+    {
+      "id": "maroon-bells",
+      "name": "Maroon Bells",
+      "aliases": [],
+      "manualPopularity": 2,
+      "wikiTitle": "Maroon Bells"
+    },
+    {
+      "id": "stone-mountain",
+      "name": "Stone Mountain",
+      "aliases": [],
+      "manualPopularity": 2,
+      "wikiTitle": "Stone Mountain"
+    },
+    {
+      "id": "camelback-mountain",
+      "name": "Camelback Mountain",
+      "aliases": [
+        "camelback"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Camelback Mountain"
+    },
+    {
+      "id": "mount-monadnock",
+      "name": "Mount Monadnock",
+      "aliases": [
+        "monadnock",
+        "mt monadnock"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Monadnock"
+    },
+    {
+      "id": "mount-mansfield",
+      "name": "Mount Mansfield",
+      "aliases": [
+        "mt mansfield",
+        "mansfield"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Mansfield"
+    },
+    {
+      "id": "mount-assiniboine",
+      "name": "Mount Assiniboine",
+      "aliases": [
+        "assiniboine",
+        "mt assiniboine"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Assiniboine"
+    },
+    {
+      "id": "mount-waddington",
+      "name": "Mount Waddington",
+      "aliases": [
+        "mt waddington",
+        "waddington"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Waddington"
+    },
+    {
+      "id": "sugarloaf-mountain",
+      "name": "Sugarloaf Mountain",
+      "aliases": [
+        "pao de acucar",
+        "pão de açúcar",
+        "sugar loaf mountain"
+      ],
+      "manualPopularity": 3,
+      "wikiTitle": "Sugarloaf Mountain"
+    },
+    {
+      "id": "corcovado",
+      "name": "Corcovado",
+      "aliases": [],
+      "manualPopularity": 3,
+      "wikiTitle": "Corcovado"
+    },
+    {
+      "id": "mount-roraima",
+      "name": "Mount Roraima",
+      "aliases": [
+        "roraima",
+        "mt roraima"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Roraima"
+    },
+    {
+      "id": "fitz-roy",
+      "name": "Fitz Roy",
+      "aliases": [
+        "monte fitz roy",
+        "mount fitz roy",
+        "cerro chalten"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Monte Fitz Roy"
+    },
+    {
+      "id": "cerro-torre",
+      "name": "Cerro Torre",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Cerro Torre"
+    },
+    {
+      "id": "villarrica",
+      "name": "Villarrica",
+      "aliases": [
+        "villarrica volcano"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Villarrica (volcano)"
+    },
+    {
+      "id": "licancabur",
+      "name": "Licancabur",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Licancabur"
+    },
+    {
+      "id": "mount-damavand",
+      "name": "Mount Damavand",
+      "aliases": [
+        "damavand",
+        "demavend",
+        "mt damavand"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Damavand"
+    },
+    {
+      "id": "toubkal",
+      "name": "Toubkal",
+      "aliases": [
+        "jebel toubkal",
+        "mount toubkal"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Toubkal"
+    },
+    {
+      "id": "mount-cameroon",
+      "name": "Mount Cameroon",
+      "aliases": [
+        "mt cameroon"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Cameroon"
+    },
+    {
+      "id": "mount-stanley",
+      "name": "Mount Stanley",
+      "aliases": [
+        "mt stanley"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Stanley"
+    },
+    {
+      "id": "mount-meru",
+      "name": "Mount Meru",
+      "aliases": [
+        "mt meru",
+        "meru"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "mount-elgon",
+      "name": "Mount Elgon",
+      "aliases": [
+        "elgon",
+        "mt elgon"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Elgon"
+    },
+    {
+      "id": "mount-nyiragongo",
+      "name": "Mount Nyiragongo",
+      "aliases": [
+        "nyiragongo",
+        "mt nyiragongo"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Nyiragongo"
+    },
+    {
+      "id": "mount-apo",
+      "name": "Mount Apo",
+      "aliases": [
+        "apo",
+        "mt apo"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Apo"
+    },
+    {
+      "id": "mayon-volcano",
+      "name": "Mayon Volcano",
+      "aliases": [
+        "mayon",
+        "mount mayon",
+        "mt mayon"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mayon"
+    },
+    {
+      "id": "mount-rinjani",
+      "name": "Mount Rinjani",
+      "aliases": [
+        "rinjani",
+        "mt rinjani"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Rinjani"
+    },
+    {
+      "id": "mount-bromo",
+      "name": "Mount Bromo",
+      "aliases": [
+        "bromo",
+        "mt bromo"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Bromo"
+    },
+    {
+      "id": "mount-merapi",
+      "name": "Mount Merapi",
+      "aliases": [
+        "merapi",
+        "mt merapi"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Merapi"
+    },
+    {
+      "id": "hallasan",
+      "name": "Hallasan",
+      "aliases": [
+        "mount halla",
+        "mt halla"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Hallasan"
+    },
+    {
+      "id": "paektu-mountain",
+      "name": "Paektu Mountain",
+      "aliases": [
+        "mount paektu",
+        "mt paektu",
+        "changbai mountain",
+        "mount baekdu",
+        "baekdu"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Paektu Mountain"
+    },
+    {
+      "id": "mount-tai",
+      "name": "Mount Tai",
+      "aliases": [
+        "taishan",
+        "tai shan",
+        "mt tai"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Tai"
+    },
+    {
+      "id": "mount-hua",
+      "name": "Mount Hua",
+      "aliases": [
+        "huashan",
+        "hua shan",
+        "mt hua"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Hua"
+    },
+    {
+      "id": "mount-emei",
+      "name": "Mount Emei",
+      "aliases": [
+        "emeishan",
+        "emei shan",
+        "mt emei",
+        "emei"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Emei"
+    },
+    {
+      "id": "huangshan",
+      "name": "Huangshan",
+      "aliases": [
+        "yellow mountain",
+        "mount huang",
+        "mt huang"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Huangshan"
+    },
+    {
+      "id": "mount-aso",
+      "name": "Mount Aso",
+      "aliases": [
+        "aso",
+        "mt aso"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Aso"
+    },
+    {
+      "id": "mount-ontake",
+      "name": "Mount Ontake",
+      "aliases": [
+        "ontake",
+        "ontakesan",
+        "mt ontake"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Ontake"
+    },
+    {
+      "id": "mount-kazbek",
+      "name": "Mount Kazbek",
+      "aliases": [
+        "kazbek",
+        "mt kazbek"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Kazbek"
+    },
+    {
+      "id": "triglav",
+      "name": "Triglav",
+      "aliases": [
+        "mount triglav"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Triglav"
+    },
+    {
+      "id": "musala",
+      "name": "Musala",
+      "aliases": [
+        "mount musala"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Musala"
+    },
+    {
+      "id": "mulhacen",
+      "name": "Mulhacén",
+      "aliases": [
+        "mulhacen"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mulhacén"
+    },
+    {
+      "id": "aneto",
+      "name": "Aneto",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Aneto"
+    },
+    {
+      "id": "mont-ventoux",
+      "name": "Mont Ventoux",
+      "aliases": [
+        "ventoux",
+        "mount ventoux"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mont Ventoux"
+    },
+    {
+      "id": "puy-de-dome",
+      "name": "Puy de Dôme",
+      "aliases": [
+        "puy de dome"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Puy de Dôme"
+    },
+    {
+      "id": "gran-paradiso",
+      "name": "Gran Paradiso",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Gran Paradiso"
+    },
+    {
+      "id": "monte-viso",
+      "name": "Monte Viso",
+      "aliases": [
+        "monviso"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Monte Viso"
+    },
+    {
+      "id": "piz-bernina",
+      "name": "Piz Bernina",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Piz Bernina"
+    },
+    {
+      "id": "pilatus",
+      "name": "Pilatus",
+      "aliases": [
+        "mount pilatus",
+        "mt pilatus"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Pilatus (mountain)"
+    },
+    {
+      "id": "rigi",
+      "name": "Rigi",
+      "aliases": [
+        "mount rigi"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Rigi"
+    },
+    {
+      "id": "titlis",
+      "name": "Titlis",
+      "aliases": [
+        "mount titlis"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Titlis"
+    },
+    {
+      "id": "santis",
+      "name": "Säntis",
+      "aliases": [
+        "santis"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Säntis"
+    },
+    {
+      "id": "galdhpiggen",
+      "name": "Galdhøpiggen",
+      "aliases": [
+        "galdhopiggen"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Galdhøpiggen"
+    },
+    {
+      "id": "kebnekaise",
+      "name": "Kebnekaise",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Kebnekaise"
+    },
+    {
+      "id": "hekla",
+      "name": "Hekla",
+      "aliases": [
+        "mount hekla"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Hekla"
+    },
+    {
+      "id": "croagh-patrick",
+      "name": "Croagh Patrick",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Croagh Patrick"
+    },
+    {
+      "id": "carrauntoohil",
+      "name": "Carrauntoohil",
+      "aliases": [
+        "carrantuohill"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Carrauntoohil"
+    },
+    {
+      "id": "slieve-donard",
+      "name": "Slieve Donard",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Slieve Donard"
+    },
+    {
+      "id": "helvellyn",
+      "name": "Helvellyn",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Helvellyn"
+    },
+    {
+      "id": "skiddaw",
+      "name": "Skiddaw",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Skiddaw"
+    },
+    {
+      "id": "pen-y-fan",
+      "name": "Pen y Fan",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Pen y Fan"
+    },
+    {
+      "id": "ben-macdui",
+      "name": "Ben Macdui",
+      "aliases": [],
+      "manualPopularity": 1,
+      "wikiTitle": "Ben Macdui"
+    },
+    {
+      "id": "ben-lomond",
+      "name": "Ben Lomond",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cairn-gorm",
+      "name": "Cairn Gorm",
+      "aliases": [
+        "cairngorm"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Cairn Gorm"
+    },
+    {
+      "id": "arthur-s-seat",
+      "name": "Arthur's Seat",
+      "aliases": [
+        "arthurs seat"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Arthur's Seat"
+    },
+    {
+      "id": "mount-wellington",
+      "name": "Mount Wellington",
+      "aliases": [
+        "kunanyi",
+        "mt wellington"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Wellington (Tasmania)"
+    },
+    {
+      "id": "mount-ruapehu",
+      "name": "Mount Ruapehu",
+      "aliases": [
+        "ruapehu",
+        "mt ruapehu"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Ruapehu"
+    },
+    {
+      "id": "mount-taranaki",
+      "name": "Mount Taranaki",
+      "aliases": [
+        "taranaki",
+        "mount egmont",
+        "mt egmont",
+        "mt taranaki"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Taranaki"
+    },
+    {
+      "id": "mount-ngauruhoe",
+      "name": "Mount Ngauruhoe",
+      "aliases": [
+        "ngauruhoe",
+        "mount doom",
+        "mt ngauruhoe"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Mount Ngauruhoe"
+    },
+    {
+      "id": "mount-tongariro",
+      "name": "Mount Tongariro",
+      "aliases": [
+        "tongariro",
+        "mt tongariro"
+      ],
+      "manualPopularity": 1,
+      "wikiTitle": "Mount Tongariro"
     }
-  ]
+  ],
+  "showNotes": true
 }

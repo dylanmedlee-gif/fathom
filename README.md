@@ -69,7 +69,7 @@ npm run dev          # http://localhost:3000
    `(N - 1) mod boardCount`.
 4. Run `npm run build:rarity` and look over the tier preview.
 
-The shipped bank has 75 prompts and 5,703 answers (11 boards).
+The shipped bank has 75 prompts and 5,793 answers (11 boards).
 
 ## Answer matching
 
