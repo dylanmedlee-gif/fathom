@@ -206,3 +206,12 @@ html[data-reduced-motion="true"] *::after {
   animation-iteration-count: 1 !important;
   transition-duration: 0.001ms !important;
 }
+
+/* Seaweed mode (browser build): same game, kelp-forest palette */
+html[data-pack="seaweed"] {
+  --color-cyan: #8ee35a;
+  --color-sea: #12361a;
+}
+html[data-pack="seaweed"] body::before {
+  background: linear-gradient(180deg, #17402a 0%, #071a10 55%, #010603 100%);
+}

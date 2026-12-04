@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { computeStreaks } from "@/lib/progress";
+import { BRANDS, PACK_KEY, brand, canSwitchBrand } from "@/lib/brand";
 import { useHydrated, useStore } from "@/lib/client/storage";
 import { modeLabel } from "@/lib/client/types";
 import { Jelly } from "../Jelly";
@@ -18,8 +19,8 @@ export function HomeClient({ dayNumber, date, resetsAt }: { dayNumber: number; d
   return (
     <main id="main" className="mx-auto flex min-h-screen w-full max-w-md flex-col items-center px-4 py-10 text-center">
       <Jelly variant={store.selectedMascot} size={96} className="mb-4" />
-      <h1 className="font-pixel text-3xl tracking-widest text-cyan sm:text-4xl">FATHOM</h1>
-      <p className="font-pixel mt-3 text-[10px] text-pearl">the daily dive</p>
+      <h1 className="font-pixel text-3xl tracking-widest text-cyan sm:text-4xl">{brand().logo}</h1>
+      <p className="font-pixel mt-3 text-[10px] text-pearl">{brand().tagline}</p>
       <p className="mt-4 text-sm text-muted">7 prompts · 25 seconds each · rarer answers sink deeper</p>
 
       <div className="panel mt-8 flex w-full items-center justify-between gap-3 px-4 py-3 text-left">
@@ -66,6 +67,8 @@ export function HomeClient({ dayNumber, date, resetsAt }: { dayNumber: number; d
         </Link>
       </div>
 
+      {canSwitchBrand() && <EditionSwitch />}
+
       <details className="panel mt-6 w-full p-4 text-left">
         <summary className="cursor-pointer text-sm font-semibold">How to play</summary>
         <div className="mt-3">
@@ -77,5 +80,32 @@ export function HomeClient({ dayNumber, date, resetsAt }: { dayNumber: number; d
         next board in <Countdown resetsAt={resetsAt} />
       </p>
     </main>
+  );
+}
+
+/** Browser build only: flip between Fathom and Seaweed mode (each keeps its own saves). */
+function EditionSwitch() {
+  const next = brand().id === "fathom" ? BRANDS.seaweed : BRANDS.fathom;
+  return (
+    <div className="mt-4 w-full">
+      <button
+        type="button"
+        className="btn w-full"
+        data-testid="edition-switch"
+        onClick={() => {
+          try {
+            window.localStorage.setItem(PACK_KEY, next.id);
+          } catch {
+            /* storage off: the reload below falls back to Fathom */
+          }
+          window.location.reload();
+        }}
+      >
+        {next.id === "seaweed" ? "🌿 Seaweed mode" : "🌊 Back to Fathom"}
+      </button>
+      {next.id === "seaweed" && (
+        <p className="mt-1.5 text-xs text-muted">Cannabis trivia: strains, slang, gear, reggae and more. 21+.</p>
+      )}
+    </div>
   );
 }

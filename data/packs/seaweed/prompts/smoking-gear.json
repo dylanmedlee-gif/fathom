@@ -1,0 +1,423 @@
+{
+  "id": "smoking-gear",
+  "text": "Name a piece of smoking gear",
+  "category": "cannabis",
+  "notes": "Devices and accessories for smoking or vaping.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "bong",
+      "name": "Bong",
+      "aliases": [
+        "water pipe"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "pipe",
+      "name": "Pipe",
+      "aliases": [
+        "hand pipe",
+        "spoon pipe",
+        "spoon"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "rolling-papers",
+      "name": "Rolling papers",
+      "aliases": [
+        "papers",
+        "rolling paper",
+        "skins"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "grinder",
+      "name": "Grinder",
+      "aliases": [
+        "herb grinder"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "one-hitter",
+      "name": "One-hitter",
+      "aliases": [
+        "one hitter",
+        "dugout"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "chillum",
+      "name": "Chillum",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "bubbler",
+      "name": "Bubbler",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "steamroller",
+      "name": "Steamroller",
+      "aliases": [
+        "steam roller"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "vaporizer",
+      "name": "Vaporizer",
+      "aliases": [
+        "vape",
+        "dry herb vaporizer",
+        "dry herb vape"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "vape-pen",
+      "name": "Vape pen",
+      "aliases": [
+        "pen"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "dab-rig",
+      "name": "Dab rig",
+      "aliases": [
+        "rig",
+        "oil rig",
+        "dab"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "e-rig",
+      "name": "E-rig",
+      "aliases": [
+        "erig",
+        "electric rig",
+        "puffco peak"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "nectar-collector",
+      "name": "Nectar collector",
+      "aliases": [
+        "honey straw"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "hookah",
+      "name": "Hookah",
+      "aliases": [
+        "shisha pipe",
+        "water hookah"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "gravity-bong",
+      "name": "Gravity bong",
+      "aliases": [
+        "gravity bong",
+        "grav bong",
+        "bucket bong"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "apple-pipe",
+      "name": "Apple pipe",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "roach-clip",
+      "name": "Roach clip",
+      "aliases": [
+        "roach clipper"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "rolling-tray",
+      "name": "Rolling tray",
+      "aliases": [
+        "tray"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "rolling-machine",
+      "name": "Rolling machine",
+      "aliases": [
+        "roller"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ashtray",
+      "name": "Ashtray",
+      "aliases": [
+        "ash tray"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "lighter",
+      "name": "Lighter",
+      "aliases": [
+        "bic"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "hemp-wick",
+      "name": "Hemp wick",
+      "aliases": [
+        "wick"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "torch",
+      "name": "Torch",
+      "aliases": [
+        "butane torch",
+        "torch lighter"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "dab-tool",
+      "name": "Dab tool",
+      "aliases": [
+        "dabber"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "carb-cap",
+      "name": "Carb cap",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "banger",
+      "name": "Banger",
+      "aliases": [
+        "quartz banger"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "nail",
+      "name": "Nail",
+      "aliases": [
+        "dab nail",
+        "titanium nail"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "downstem",
+      "name": "Downstem",
+      "aliases": [
+        "down stem"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "percolator",
+      "name": "Percolator",
+      "aliases": [
+        "perc"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ash-catcher",
+      "name": "Ash catcher",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "bowl-piece",
+      "name": "Bowl piece",
+      "aliases": [
+        "slide",
+        "bowl"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "pipe-screen",
+      "name": "Pipe screen",
+      "aliases": [
+        "screen",
+        "screens"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "filter-tip",
+      "name": "Filter tip",
+      "aliases": [
+        "crutch",
+        "tip",
+        "roach",
+        "filter"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "stash-box",
+      "name": "Stash box",
+      "aliases": [
+        "stash jar",
+        "stash"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "humidity-pack",
+      "name": "Humidity pack",
+      "aliases": [
+        "boveda",
+        "boveda pack"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cone",
+      "name": "Cone",
+      "aliases": [
+        "cones",
+        "pre-rolled cone",
+        "pre rolled cone"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "blunt-wrap",
+      "name": "Blunt wrap",
+      "aliases": [
+        "wraps",
+        "hemp wrap",
+        "cigarillo"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "poker",
+      "name": "Poker",
+      "aliases": [
+        "pipe tool",
+        "pick"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sploof",
+      "name": "Sploof",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "cartridge",
+      "name": "Cartridge",
+      "aliases": [
+        "cart",
+        "vape cart",
+        "vape cartridge",
+        "510 cartridge"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "510-battery",
+      "name": "510 battery",
+      "aliases": [
+        "battery",
+        "vape battery"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "matches",
+      "name": "Matches",
+      "aliases": [
+        "match"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "beaker",
+      "name": "Beaker",
+      "aliases": [
+        "beaker bong"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "straight-tube",
+      "name": "Straight tube",
+      "aliases": [
+        "straight shooter"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "recycler",
+      "name": "Recycler",
+      "aliases": [
+        "recycler rig"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "silicone-pipe",
+      "name": "Silicone pipe",
+      "aliases": [
+        "silicone bong"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "bat",
+      "name": "Bat",
+      "aliases": [
+        "one-hitter bat"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "volcano",
+      "name": "Volcano",
+      "aliases": [
+        "volcano vaporizer"
+      ],
+      "manualPopularity": 2,
+      "wikiTitle": "Volcano (vaporizer)"
+    },
+    {
+      "id": "hot-knives",
+      "name": "Hot knives",
+      "aliases": [
+        "knives"
+      ],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

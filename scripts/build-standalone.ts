@@ -21,16 +21,24 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
 
-  // 1. game data
-  const prompts = readPromptFiles().map((p) => p.prompt);
-  const ids = prompts.map((p) => p.id);
-  const data = {
-    prompts,
-    schedule: readSchedule() ?? extendSchedule(null, ids),
+  // 1. game data: the main bank, plus each pack under data/packs/<name>/prompts
+  const ids = (ps: { id: string }[]) => ps.map((p) => p.id);
+  const main = readPromptFiles().map((p) => p.prompt);
+  const mainData = {
+    prompts: main,
+    schedule: readSchedule() ?? extendSchedule(null, ids(main)),
     popularity: readJsonIfExists<Record<string, Record<string, number>>>(POPULARITY_FILE) ?? {},
     overrides: Object.fromEntries([...loadOverrides()].map(([k, v]) => [k, Object.fromEntries(v)])),
   };
-  fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(data));
+  fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(mainData));
+  const seaweedDir = path.join(ROOT, "data", "packs", "seaweed", "prompts");
+  const seaweed = readPromptFiles(seaweedDir).map((p) => p.prompt);
+  if (seaweed.length < 7) throw new Error("Seaweed pack needs at least 7 prompts");
+  // deterministic schedule built from the pack's own prompts; popularity comes from manualPopularity
+  fs.writeFileSync(
+    path.join(OUT, "seaweed.json"),
+    JSON.stringify({ prompts: seaweed, schedule: extendSchedule(null, ids(seaweed)), popularity: {}, overrides: {} }),
+  );
 
   // 2. JavaScript: the real app, with server-only modules swapped for browser shims
   const swap = (to: string) => ({ path: path.join(SA, to) });

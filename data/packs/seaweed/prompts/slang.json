@@ -1,0 +1,411 @@
+{
+  "id": "slang",
+  "text": "Name a slang term for cannabis",
+  "category": "cannabis",
+  "notes": "Nicknames for the plant itself, not the ways to smoke it.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "weed",
+      "name": "Weed",
+      "aliases": [],
+      "manualPopularity": 5
+    },
+    {
+      "id": "pot",
+      "name": "Pot",
+      "aliases": [],
+      "manualPopularity": 5
+    },
+    {
+      "id": "grass",
+      "name": "Grass",
+      "aliases": [],
+      "manualPopularity": 5
+    },
+    {
+      "id": "ganja",
+      "name": "Ganja",
+      "aliases": [
+        "ganjah"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "herb",
+      "name": "Herb",
+      "aliases": [
+        "the herb"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "mary-jane",
+      "name": "Mary Jane",
+      "aliases": [
+        "maryjane",
+        "mj"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "reefer",
+      "name": "Reefer",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "dope",
+      "name": "Dope",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "bud",
+      "name": "Bud",
+      "aliases": [
+        "buds"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "chronic",
+      "name": "Chronic",
+      "aliases": [
+        "the chronic"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "kush",
+      "name": "Kush",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "dank",
+      "name": "Dank",
+      "aliases": [
+        "dank weed"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "loud",
+      "name": "Loud",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "gas",
+      "name": "Gas",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "sticky-icky",
+      "name": "Sticky icky",
+      "aliases": [
+        "sticky-icky",
+        "sticky icky icky"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "wacky-tobacky",
+      "name": "Wacky tobacky",
+      "aliases": [
+        "wacky tabacky",
+        "wacky tobaccy"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "devil-s-lettuce",
+      "name": "Devil's lettuce",
+      "aliases": [
+        "devils lettuce"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "za",
+      "name": "Za",
+      "aliases": [
+        "zaza",
+        "za za"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "mota",
+      "name": "Mota",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "skunk",
+      "name": "Skunk",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "trees",
+      "name": "Trees",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "aliases": [
+        "the green"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "jazz-cabbage",
+      "name": "Jazz cabbage",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "muggles",
+      "name": "Muggles",
+      "aliases": [
+        "muggle"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "tea",
+      "name": "Tea",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "boom",
+      "name": "Boom",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "hay",
+      "name": "Hay",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "indo",
+      "name": "Indo",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "cheeba",
+      "name": "Cheeba",
+      "aliases": [
+        "cheeba cheeba",
+        "chiba"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "schwag",
+      "name": "Schwag",
+      "aliases": [
+        "swag"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "mids",
+      "name": "Mids",
+      "aliases": [
+        "mid",
+        "middies"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "reggie",
+      "name": "Reggie",
+      "aliases": [
+        "regs",
+        "regular"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "kind-bud",
+      "name": "Kind bud",
+      "aliases": [
+        "kind"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "hydro",
+      "name": "Hydro",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sinsemilla",
+      "name": "Sinsemilla",
+      "aliases": [
+        "sensimilla",
+        "sinse"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "nugs",
+      "name": "Nugs",
+      "aliases": [
+        "nug",
+        "nuggets"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "flower",
+      "name": "Flower",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "ganj",
+      "name": "Ganj",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "dagga",
+      "name": "Dagga",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "bhang",
+      "name": "Bhang",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "kif",
+      "name": "Kif",
+      "aliases": [
+        "kef",
+        "kief"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "oregano",
+      "name": "Oregano",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "pakalolo",
+      "name": "Pakalolo",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "grifa",
+      "name": "Grifa",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "yerba",
+      "name": "Yerba",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "maconha",
+      "name": "Maconha",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "endo",
+      "name": "Endo",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ditch-weed",
+      "name": "Ditch weed",
+      "aliases": [
+        "ditchweed"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "krippy",
+      "name": "Krippy",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "purp",
+      "name": "Purp",
+      "aliases": [
+        "purple"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "marijuana",
+      "name": "Marijuana",
+      "aliases": [
+        "marihuana"
+      ],
+      "manualPopularity": 4,
+      "redHerring": true
+    },
+    {
+      "id": "bammer",
+      "name": "Bammer",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "giggle-weed",
+      "name": "Giggle weed",
+      "aliases": [
+        "giggle smoke"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "tical",
+      "name": "Tical",
+      "aliases": [],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

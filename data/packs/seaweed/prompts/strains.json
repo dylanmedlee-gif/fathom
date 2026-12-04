@@ -1,0 +1,864 @@
+{
+  "id": "strains",
+  "text": "Name a cannabis strain",
+  "category": "cannabis",
+  "notes": "Named cultivars, classic or modern.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "og-kush",
+      "name": "OG Kush",
+      "aliases": [
+        "og"
+      ],
+      "manualPopularity": 5,
+      "wikiTitle": "OG Kush"
+    },
+    {
+      "id": "blue-dream",
+      "name": "Blue Dream",
+      "aliases": [],
+      "manualPopularity": 5,
+      "wikiTitle": "Blue Dream"
+    },
+    {
+      "id": "sour-diesel",
+      "name": "Sour Diesel",
+      "aliases": [
+        "sour d",
+        "sour deez"
+      ],
+      "manualPopularity": 5,
+      "wikiTitle": "Sour Diesel"
+    },
+    {
+      "id": "girl-scout-cookies",
+      "name": "Girl Scout Cookies",
+      "aliases": [
+        "gsc",
+        "cookies"
+      ],
+      "manualPopularity": 5,
+      "wikiTitle": "Girl Scout Cookies (cannabis)"
+    },
+    {
+      "id": "gorilla-glue",
+      "name": "Gorilla Glue",
+      "aliases": [
+        "gorilla glue #4",
+        "gg4",
+        "gg #4",
+        "original glue",
+        "glue"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "granddaddy-purple",
+      "name": "Granddaddy Purple",
+      "aliases": [
+        "gdp",
+        "grandaddy purple",
+        "granddaddy purp"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "northern-lights",
+      "name": "Northern Lights",
+      "aliases": [],
+      "manualPopularity": 4,
+      "wikiTitle": "Northern Lights (cannabis)"
+    },
+    {
+      "id": "white-widow",
+      "name": "White Widow",
+      "aliases": [],
+      "manualPopularity": 4,
+      "wikiTitle": "White Widow (cannabis)"
+    },
+    {
+      "id": "jack-herer",
+      "name": "Jack Herer",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "pineapple-express",
+      "name": "Pineapple Express",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "ak-47",
+      "name": "AK-47",
+      "aliases": [
+        "ak47",
+        "ak 47"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "durban-poison",
+      "name": "Durban Poison",
+      "aliases": [],
+      "manualPopularity": 3,
+      "wikiTitle": "Durban Poison"
+    },
+    {
+      "id": "gelato",
+      "name": "Gelato",
+      "aliases": [
+        "gelato 33",
+        "larry bird"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "wedding-cake",
+      "name": "Wedding Cake",
+      "aliases": [
+        "triangle mints #23",
+        "pink cookies"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "zkittlez",
+      "name": "Zkittlez",
+      "aliases": [
+        "skittlez",
+        "skittles"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "purple-haze",
+      "name": "Purple Haze",
+      "aliases": [],
+      "manualPopularity": 4,
+      "wikiTitle": "Purple Haze (cannabis)"
+    },
+    {
+      "id": "green-crack",
+      "name": "Green Crack",
+      "aliases": [
+        "green cush",
+        "cush"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "trainwreck",
+      "name": "Trainwreck",
+      "aliases": [
+        "train wreck"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "bubba-kush",
+      "name": "Bubba Kush",
+      "aliases": [
+        "bubba"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "skunk-number-1",
+      "name": "Skunk #1",
+      "aliases": [
+        "skunk number 1",
+        "skunk no 1",
+        "skunk one",
+        "skunk 1",
+        "skunk"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "acapulco-gold",
+      "name": "Acapulco Gold",
+      "aliases": [],
+      "manualPopularity": 3,
+      "wikiTitle": "Acapulco Gold"
+    },
+    {
+      "id": "maui-wowie",
+      "name": "Maui Wowie",
+      "aliases": [
+        "maui waui",
+        "maui wauie"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "chemdawg",
+      "name": "Chemdawg",
+      "aliases": [
+        "chem dog",
+        "chemdog",
+        "chem"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "headband",
+      "name": "Headband",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "tangie",
+      "name": "Tangie",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemon-haze",
+      "name": "Lemon Haze",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "super-lemon-haze",
+      "name": "Super Lemon Haze",
+      "aliases": [
+        "slh"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "amnesia-haze",
+      "name": "Amnesia Haze",
+      "aliases": [
+        "amnesia"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "strawberry-cough",
+      "name": "Strawberry Cough",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "cherry-pie",
+      "name": "Cherry Pie",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "do-si-dos",
+      "name": "Do-Si-Dos",
+      "aliases": [
+        "dosidos",
+        "dosi",
+        "do si dos"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "runtz",
+      "name": "Runtz",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "ice-cream-cake",
+      "name": "Ice Cream Cake",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "mimosa",
+      "name": "Mimosa",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "harlequin",
+      "name": "Harlequin",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "acdc",
+      "name": "ACDC",
+      "aliases": [
+        "ac/dc",
+        "ac dc"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "charlotte-s-web",
+      "name": "Charlotte's Web",
+      "aliases": [
+        "charlottes web"
+      ],
+      "manualPopularity": 3,
+      "wikiTitle": "Charlotte's Web (cannabis)"
+    },
+    {
+      "id": "cannatonic",
+      "name": "Cannatonic",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "hindu-kush",
+      "name": "Hindu Kush",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "afghan-kush",
+      "name": "Afghan Kush",
+      "aliases": [
+        "afghani kush"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "master-kush",
+      "name": "Master Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "purple-kush",
+      "name": "Purple Kush",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "bruce-banner",
+      "name": "Bruce Banner",
+      "aliases": [
+        "bruce banner #3"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "death-star",
+      "name": "Death Star",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "la-confidential",
+      "name": "LA Confidential",
+      "aliases": [
+        "l a confidential"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "golden-goat",
+      "name": "Golden Goat",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "blackberry-kush",
+      "name": "Blackberry Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "tahoe-og",
+      "name": "Tahoe OG",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sfv-og",
+      "name": "SFV OG",
+      "aliases": [
+        "san fernando valley og"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "fire-og",
+      "name": "Fire OG",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "strawberry-banana",
+      "name": "Strawberry Banana",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "cookies-and-cream",
+      "name": "Cookies and Cream",
+      "aliases": [
+        "cookies n cream",
+        "cookies & cream"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sunset-sherbet",
+      "name": "Sunset Sherbet",
+      "aliases": [
+        "sherbert",
+        "sunset sherbert",
+        "sherbet"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "gushers",
+      "name": "Gushers",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "mac",
+      "name": "MAC",
+      "aliases": [
+        "miracle alien cookies",
+        "mac 1",
+        "mac1"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "apple-fritter",
+      "name": "Apple Fritter",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "purple-punch",
+      "name": "Purple Punch",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "biscotti",
+      "name": "Biscotti",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "animal-cookies",
+      "name": "Animal Cookies",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "thin-mint-gsc",
+      "name": "Thin Mint GSC",
+      "aliases": [
+        "thin mint cookies",
+        "thin mint"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "platinum-og",
+      "name": "Platinum OG",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "kosher-kush",
+      "name": "Kosher Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "larry-og",
+      "name": "Larry OG",
+      "aliases": [
+        "lemon larry"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "pineapple-kush",
+      "name": "Pineapple Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "mango-kush",
+      "name": "Mango Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "critical-kush",
+      "name": "Critical Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "big-bud",
+      "name": "Big Bud",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "hash-plant",
+      "name": "Hash Plant",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "shiva-skunk",
+      "name": "Shiva Skunk",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "blue-cheese",
+      "name": "Blue Cheese",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "aliases": [
+        "uk cheese",
+        "exodus cheese"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "juicy-fruit",
+      "name": "Juicy Fruit",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemon-kush",
+      "name": "Lemon Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "god-s-gift",
+      "name": "God's Gift",
+      "aliases": [
+        "gods gift"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "9-pound-hammer",
+      "name": "9 Pound Hammer",
+      "aliases": [
+        "nine pound hammer"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "dutch-treat",
+      "name": "Dutch Treat",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "candyland",
+      "name": "Candyland",
+      "aliases": [
+        "candy land"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "purple-urkle",
+      "name": "Purple Urkle",
+      "aliases": [
+        "urkle"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "bubblegum",
+      "name": "Bubblegum",
+      "aliases": [
+        "bubble gum"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemon-skunk",
+      "name": "Lemon Skunk",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "super-silver-haze",
+      "name": "Super Silver Haze",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "silver-haze",
+      "name": "Silver Haze",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "aliases": [],
+      "manualPopularity": 2,
+      "wikiTitle": "Haze (cannabis)"
+    },
+    {
+      "id": "neville-s-haze",
+      "name": "Neville's Haze",
+      "aliases": [
+        "nevilles haze"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "kali-mist",
+      "name": "Kali Mist",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "chocolope",
+      "name": "Chocolope",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "xj-13",
+      "name": "XJ-13",
+      "aliases": [
+        "xj13",
+        "xj 13"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "alien-og",
+      "name": "Alien OG",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "agent-orange",
+      "name": "Agent Orange",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "lemon-meringue",
+      "name": "Lemon Meringue",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "lamb-s-bread",
+      "name": "Lamb's Bread",
+      "aliases": [
+        "lambs bread",
+        "lamb's breath",
+        "lambs breath"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "panama-red",
+      "name": "Panama Red",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "colombian-gold",
+      "name": "Colombian Gold",
+      "aliases": [
+        "columbian gold"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "thai-stick",
+      "name": "Thai Stick",
+      "aliases": [
+        "thai sticks"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "malawi-gold",
+      "name": "Malawi Gold",
+      "aliases": [
+        "malawi"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "afghani",
+      "name": "Afghani",
+      "aliases": [
+        "afghan"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "kush",
+      "name": "Kush",
+      "aliases": [],
+      "manualPopularity": 3,
+      "wikiTitle": "Kush (cannabis)"
+    },
+    {
+      "id": "blue-cookies",
+      "name": "Blue Cookies",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "lemon-cherry-gelato",
+      "name": "Lemon Cherry Gelato",
+      "aliases": [
+        "lcg"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "peanut-butter-breath",
+      "name": "Peanut Butter Breath",
+      "aliases": [
+        "pbb"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "jealousy",
+      "name": "Jealousy",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "grape-ape",
+      "name": "Grape Ape",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "cinderella-99",
+      "name": "Cinderella 99",
+      "aliases": [
+        "c99",
+        "cinderella"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "jack-frost",
+      "name": "Jack Frost",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "willie-nelson",
+      "name": "Willie Nelson",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "mendo-breath",
+      "name": "Mendo Breath",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "tropicana-cookies",
+      "name": "Tropicana Cookies",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "gary-payton",
+      "name": "Gary Payton",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "white-runtz",
+      "name": "White Runtz",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "pink-runtz",
+      "name": "Pink Runtz",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "lemon-tree",
+      "name": "Lemon Tree",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ghost-train-haze",
+      "name": "Ghost Train Haze",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ghost-og",
+      "name": "Ghost OG",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "banana-kush",
+      "name": "Banana Kush",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "jillybean",
+      "name": "Jillybean",
+      "aliases": [
+        "jilly bean"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "pennywise",
+      "name": "Pennywise",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cherry-ak-47",
+      "name": "Cherry AK-47",
+      "aliases": [
+        "cherry ak47"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "frisian-dew",
+      "name": "Frisian Dew",
+      "aliases": [],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

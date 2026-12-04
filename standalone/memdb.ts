@@ -8,7 +8,9 @@ type Row = Record<string, unknown>;
 type Where = Record<string, unknown>;
 type Tables = Record<"attempt" | "round" | "promptExposure" | "answerTally" | "tierSnapshot" | "feedback", Row[]>;
 
-const STORAGE_KEY = "fathom:db:v1";
+import { brand } from "@/lib/brand";
+
+const storageKey = () => brand().dbKey;
 const COMPOSITE: Record<string, string[]> = {
   playerId_promptId: ["playerId", "promptId"],
   promptId_answerId: ["promptId", "answerId"],
@@ -31,7 +33,7 @@ const reviveDates = (_k: string, v: unknown) =>
 
 export function loadDb() {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(storageKey());
     db = raw ? { ...empty(), ...(JSON.parse(raw, reviveDates) as Tables) } : empty();
   } catch {
     db = empty(); // storage unavailable or corrupt: play in memory
@@ -40,7 +42,7 @@ export function loadDb() {
 
 export function saveDb() {
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(db));
+    window.localStorage.setItem(storageKey(), JSON.stringify(db));
   } catch {
     // full or disabled: keep going in memory
   }

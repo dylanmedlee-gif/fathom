@@ -1,0 +1,398 @@
+{
+  "id": "cannabis-products",
+  "text": "Name a type of cannabis product",
+  "category": "cannabis",
+  "notes": "Forms you could buy or make, from flower to concentrates.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "flower",
+      "name": "Flower",
+      "aliases": [
+        "bud",
+        "buds"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "pre-roll",
+      "name": "Pre-roll",
+      "aliases": [
+        "preroll",
+        "pre roll",
+        "joint"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "edible",
+      "name": "Edible",
+      "aliases": [
+        "edibles"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "gummy",
+      "name": "Gummy",
+      "aliases": [
+        "gummies",
+        "gummy bears"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "aliases": [
+        "pot brownie",
+        "space cake",
+        "brownies"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "cookie",
+      "name": "Cookie",
+      "aliases": [
+        "cookies"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "chocolate",
+      "name": "Chocolate",
+      "aliases": [
+        "chocolate bar",
+        "chocolates"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "tincture",
+      "name": "Tincture",
+      "aliases": [
+        "tinctures"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "topical",
+      "name": "Topical",
+      "aliases": [
+        "topicals",
+        "balm",
+        "salve",
+        "cream",
+        "lotion"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "capsule",
+      "name": "Capsule",
+      "aliases": [
+        "capsules",
+        "pill",
+        "pills"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "beverage",
+      "name": "Beverage",
+      "aliases": [
+        "drink",
+        "soda",
+        "seltzer",
+        "infused drink"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "vape-cartridge",
+      "name": "Vape cartridge",
+      "aliases": [
+        "cart",
+        "cartridge",
+        "vape cart"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "disposable-vape",
+      "name": "Disposable vape",
+      "aliases": [
+        "disposable"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "shatter",
+      "name": "Shatter",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "wax",
+      "name": "Wax",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "budder",
+      "name": "Budder",
+      "aliases": [
+        "butter"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "badder",
+      "name": "Badder",
+      "aliases": [
+        "batter"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "crumble",
+      "name": "Crumble",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "live-resin",
+      "name": "Live resin",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "live-rosin",
+      "name": "Live rosin",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "rosin",
+      "name": "Rosin",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "hash",
+      "name": "Hash",
+      "aliases": [
+        "hashish"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "bubble-hash",
+      "name": "Bubble hash",
+      "aliases": [
+        "ice water hash"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "kief",
+      "name": "Kief",
+      "aliases": [
+        "keef",
+        "kif"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "distillate",
+      "name": "Distillate",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "aliases": [
+        "terp sauce",
+        "hte"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "diamonds",
+      "name": "Diamonds",
+      "aliases": [
+        "thca diamonds"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "aliases": [
+        "sugar wax"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "pull-and-snap",
+      "name": "Pull-and-snap",
+      "aliases": [
+        "pull and snap",
+        "taffy"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "rso",
+      "name": "RSO",
+      "aliases": [
+        "rick simpson oil"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "bho",
+      "name": "BHO",
+      "aliases": [
+        "butane hash oil"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "co2-oil",
+      "name": "CO2 oil",
+      "aliases": [
+        "co2 extract"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "moon-rocks",
+      "name": "Moon rocks",
+      "aliases": [
+        "moonrocks",
+        "moon rock"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "cannabutter",
+      "name": "Cannabutter",
+      "aliases": [
+        "canna butter",
+        "weed butter"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "cannabis-oil",
+      "name": "Cannabis oil",
+      "aliases": [
+        "canna oil",
+        "weed oil"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "hash-oil",
+      "name": "Hash oil",
+      "aliases": [
+        "honey oil"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "infused-pre-roll",
+      "name": "Infused pre-roll",
+      "aliases": [
+        "infused joint",
+        "caviar joint",
+        "caviar"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "blunt",
+      "name": "Blunt",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "transdermal-patch",
+      "name": "Transdermal patch",
+      "aliases": [
+        "patch",
+        "patches"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "sublingual-strip",
+      "name": "Sublingual strip",
+      "aliases": [
+        "strip",
+        "strips",
+        "dissolvable strip"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "hard-candy",
+      "name": "Hard candy",
+      "aliases": [
+        "lollipop",
+        "lozenge"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "mints",
+      "name": "Mints",
+      "aliases": [
+        "mint"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "aliases": [
+        "caramels"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "aliases": [
+        "infused honey"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "suppository",
+      "name": "Suppository",
+      "aliases": [
+        "suppositories"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "bath-bomb",
+      "name": "Bath bomb",
+      "aliases": [
+        "bath bombs"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "charas",
+      "name": "Charas",
+      "aliases": [],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

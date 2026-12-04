@@ -5,7 +5,10 @@ import type { RoundTier } from "../tiers";
 import type { DiveMode } from "../types";
 import type { MascotId } from "../progress";
 
-export const STORAGE_KEY = "fathom:v1";
+import { brand } from "../brand";
+
+/** "fathom:v1" (or the Seaweed edition's own key) */
+export const storageKey = () => brand().storageKey;
 
 export interface Settings {
   sound: boolean;
@@ -114,7 +117,7 @@ function load(): StoreV1 {
   if (state) return state;
   let raw: unknown = null;
   try {
-    const s = window.localStorage.getItem(STORAGE_KEY);
+    const s = window.localStorage.getItem(storageKey());
     raw = s ? JSON.parse(s) : null;
   } catch {
     raw = null; // storage unavailable or corrupt: in-memory only
@@ -126,7 +129,7 @@ function load(): StoreV1 {
 
 function persist(s: StoreV1) {
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
+    window.localStorage.setItem(storageKey(), JSON.stringify(s));
   } catch {
     // storage full / disabled: keep going in memory
   }
@@ -147,7 +150,7 @@ export function updateStore(fn: (s: StoreV1) => StoreV1): StoreV1 {
 function subscribe(cb: () => void) {
   listeners.add(cb);
   const onStorage = (e: StorageEvent) => {
-    if (e.key === STORAGE_KEY) {
+    if (e.key === storageKey()) {
       state = null;
       cb();
     }

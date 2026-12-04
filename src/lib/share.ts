@@ -1,4 +1,5 @@
-import { GAME_NAME, SHARE_ICON } from "./constants";
+import { SHARE_ICON } from "./constants";
+import { brand } from "./brand";
 import { tierEmoji, type RoundTier } from "./tiers";
 import type { DiveMode } from "./types";
 
@@ -18,6 +19,7 @@ export interface ShareSettings {
 
 /** Spec §13. Never includes answers. */
 export function buildShareText(result: ShareableResult, settings: ShareSettings): string {
+  const GAME_NAME = brand().name;
   let line1: string;
   if (result.mode === "endless") {
     line1 = `${GAME_NAME} ∞ #${result.endlessNumber ?? 0} ${SHARE_ICON} ${result.totalScore}`;

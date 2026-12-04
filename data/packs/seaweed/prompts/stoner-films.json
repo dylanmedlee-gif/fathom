@@ -1,0 +1,333 @@
+{
+  "id": "stoner-films",
+  "text": "Name a stoner movie or TV show",
+  "category": "cannabis",
+  "notes": "Films and series where weed is at the heart of it.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "up-in-smoke",
+      "name": "Up in Smoke",
+      "aliases": [
+        "cheech and chong up in smoke",
+        "cheech & chong's up in smoke"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "cheech-chong-s-next-movie",
+      "name": "Cheech & Chong's Next Movie",
+      "aliases": [
+        "next movie"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "nice-dreams",
+      "name": "Nice Dreams",
+      "aliases": [
+        "cheech and chong's nice dreams"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "still-smokin",
+      "name": "Still Smokin'",
+      "aliases": [
+        "still smokin",
+        "still smoking"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "pineapple-express",
+      "name": "Pineapple Express",
+      "aliases": [],
+      "manualPopularity": 5
+    },
+    {
+      "id": "harold-kumar-go-to-white-castle",
+      "name": "Harold & Kumar Go to White Castle",
+      "aliases": [
+        "harold and kumar",
+        "harold & kumar",
+        "harold and kumar go to white castle"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "harold-kumar-escape-from-guantanamo-bay",
+      "name": "Harold & Kumar Escape from Guantanamo Bay",
+      "aliases": [
+        "harold and kumar escape from guantanamo bay"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "a-very-harold-kumar-christmas",
+      "name": "A Very Harold & Kumar Christmas",
+      "aliases": [
+        "a very harold and kumar christmas",
+        "a very harold & kumar 3d christmas"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "friday",
+      "name": "Friday",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "next-friday",
+      "name": "Next Friday",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "friday-after-next",
+      "name": "Friday After Next",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "half-baked",
+      "name": "Half Baked",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "how-high",
+      "name": "How High",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "dazed-and-confused",
+      "name": "Dazed and Confused",
+      "aliases": [
+        "dazed & confused"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "the-big-lebowski",
+      "name": "The Big Lebowski",
+      "aliases": [
+        "big lebowski"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "fast-times-at-ridgemont-high",
+      "name": "Fast Times at Ridgemont High",
+      "aliases": [
+        "fast times"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "reefer-madness",
+      "name": "Reefer Madness",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "super-troopers",
+      "name": "Super Troopers",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "grandma-s-boy",
+      "name": "Grandma's Boy",
+      "aliases": [
+        "grandmas boy"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "smiley-face",
+      "name": "Smiley Face",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "this-is-the-end",
+      "name": "This Is the End",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "your-highness",
+      "name": "Your Highness",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "ted",
+      "name": "Ted",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "dude-where-s-my-car",
+      "name": "Dude, Where's My Car?",
+      "aliases": [
+        "dude where's my car",
+        "dude wheres my car"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "inherent-vice",
+      "name": "Inherent Vice",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "the-wackness",
+      "name": "The Wackness",
+      "aliases": [
+        "wackness"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "saving-grace",
+      "name": "Saving Grace",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "kid-cannabis",
+      "name": "Kid Cannabis",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "mac-devin-go-to-high-school",
+      "name": "Mac & Devin Go to High School",
+      "aliases": [
+        "mac and devin go to high school"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "easy-rider",
+      "name": "Easy Rider",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "fear-and-loathing-in-las-vegas",
+      "name": "Fear and Loathing in Las Vegas",
+      "aliases": [
+        "fear & loathing in las vegas"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "bongwater",
+      "name": "Bongwater",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "homegrown",
+      "name": "Homegrown",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "high-school",
+      "name": "High School",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "the-stoned-age",
+      "name": "The Stoned Age",
+      "aliases": [
+        "stoned age"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "strange-wilderness",
+      "name": "Strange Wilderness",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "leaves-of-grass",
+      "name": "Leaves of Grass",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "weeds",
+      "name": "Weeds",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "that-70s-show",
+      "name": "That '70s Show",
+      "aliases": [
+        "that 70s show",
+        "that seventies show"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "broad-city",
+      "name": "Broad City",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "high-maintenance",
+      "name": "High Maintenance",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "disjointed",
+      "name": "Disjointed",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "workaholics",
+      "name": "Workaholics",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "trailer-park-boys",
+      "name": "Trailer Park Boys",
+      "aliases": [
+        "tpb"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "cheech-chong-s-animated-movie",
+      "name": "Cheech & Chong's Animated Movie",
+      "aliases": [
+        "cheech and chong's animated movie"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "puff-puff-pass",
+      "name": "Puff, Puff, Pass",
+      "aliases": [
+        "puff puff pass"
+      ],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

@@ -30,6 +30,7 @@ import * as timeout from "@/app/api/attempts/[id]/rounds/[i]/timeout/route";
 import { setBankData, type StandaloneData } from "./shims/bank";
 import { loadDb, saveDb } from "./memdb";
 import { initRouter, useRoute } from "./router";
+import { PACK_KEY, brand, setBrand } from "@/lib/brand";
 
 type Handler = (req: Request, ctx: { params: Promise<Record<string, string>> }) => Response | Promise<Response>;
 type RouteModule = Partial<Record<"GET" | "POST", Handler>>;
@@ -112,9 +113,9 @@ function App() {
   );
 }
 
-async function loadData(status: HTMLElement | null): Promise<StandaloneData> {
-  const res = await fetch("data.json");
-  if (!res.ok || !res.body) throw new Error(`data.json: HTTP ${res.status}`);
+async function loadData(file: string, status: HTMLElement | null): Promise<StandaloneData> {
+  const res = await fetch(file);
+  if (!res.ok || !res.body) throw new Error(`${file}: HTTP ${res.status}`);
   const reader = res.body.getReader();
   const chunks: Uint8Array[] = [];
   let received = 0;
@@ -132,8 +133,18 @@ async function loadData(status: HTMLElement | null): Promise<StandaloneData> {
 async function boot() {
   const root = document.getElementById("root")!;
   const status = document.getElementById("boot-status");
+  // Fathom or Seaweed mode: chosen on the home screen, remembered in this browser
+  let pack: string | null = null;
   try {
-    setBankData(await loadData(status));
+    pack = window.localStorage.getItem(PACK_KEY);
+  } catch {
+    pack = null;
+  }
+  setBrand(pack === "seaweed" ? "seaweed" : "fathom", { switchable: true });
+  document.documentElement.dataset.pack = brand().id;
+  document.title = brand().name;
+  try {
+    setBankData(await loadData(brand().id === "seaweed" ? "seaweed.json" : "data.json", status));
   } catch (e) {
     if (status) status.textContent = `Couldn't load the game data (${e instanceof Error ? e.message : "unknown error"}).`;
     return;

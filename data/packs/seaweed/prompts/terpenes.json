@@ -1,0 +1,369 @@
+{
+  "id": "terpenes",
+  "text": "Name a terpene",
+  "category": "cannabis",
+  "notes": "The aroma compounds in cannabis, citrus, pine, hops and more.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "myrcene",
+      "name": "Myrcene",
+      "aliases": [
+        "beta-myrcene",
+        "b-myrcene"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "limonene",
+      "name": "Limonene",
+      "aliases": [
+        "d-limonene"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "caryophyllene",
+      "name": "Caryophyllene",
+      "aliases": [
+        "beta-caryophyllene",
+        "bcp"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "linalool",
+      "name": "Linalool",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "pinene",
+      "name": "Pinene",
+      "aliases": [
+        "alpha-pinene",
+        "a-pinene"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "beta-pinene",
+      "name": "Beta-pinene",
+      "aliases": [
+        "b-pinene"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "humulene",
+      "name": "Humulene",
+      "aliases": [
+        "alpha-humulene"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "terpinolene",
+      "name": "Terpinolene",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "ocimene",
+      "name": "Ocimene",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "bisabolol",
+      "name": "Bisabolol",
+      "aliases": [
+        "alpha-bisabolol",
+        "levomenol"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "nerolidol",
+      "name": "Nerolidol",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "geraniol",
+      "name": "Geraniol",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "eucalyptol",
+      "name": "Eucalyptol",
+      "aliases": [
+        "cineole",
+        "1,8-cineole"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "borneol",
+      "name": "Borneol",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "camphene",
+      "name": "Camphene",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "terpineol",
+      "name": "Terpineol",
+      "aliases": [
+        "alpha-terpineol"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "valencene",
+      "name": "Valencene",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "guaiol",
+      "name": "Guaiol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "phytol",
+      "name": "Phytol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "sabinene",
+      "name": "Sabinene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "carene",
+      "name": "Carene",
+      "aliases": [
+        "delta-3-carene",
+        "3-carene"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "fenchol",
+      "name": "Fenchol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "isopulegol",
+      "name": "Isopulegol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "pulegone",
+      "name": "Pulegone",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cedrene",
+      "name": "Cedrene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "farnesene",
+      "name": "Farnesene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "nerol",
+      "name": "Nerol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "citronellol",
+      "name": "Citronellol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "menthol",
+      "name": "Menthol",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "camphor",
+      "name": "Camphor",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "thymol",
+      "name": "Thymol",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "carvacrol",
+      "name": "Carvacrol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "elemene",
+      "name": "Elemene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "selinene",
+      "name": "Selinene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "eudesmol",
+      "name": "Eudesmol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "germacrene",
+      "name": "Germacrene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "bergamotene",
+      "name": "Bergamotene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cymene",
+      "name": "Cymene",
+      "aliases": [
+        "p-cymene"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "phellandrene",
+      "name": "Phellandrene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "terpinene",
+      "name": "Terpinene",
+      "aliases": [
+        "alpha-terpinene",
+        "gamma-terpinene"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "fenchone",
+      "name": "Fenchone",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "isoborneol",
+      "name": "Isoborneol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "squalene",
+      "name": "Squalene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "citral",
+      "name": "Citral",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "carvone",
+      "name": "Carvone",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "menthone",
+      "name": "Menthone",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "thujone",
+      "name": "Thujone",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "santalol",
+      "name": "Santalol",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "patchoulol",
+      "name": "Patchoulol",
+      "aliases": [
+        "patchouli alcohol"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "zingiberene",
+      "name": "Zingiberene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "cadinene",
+      "name": "Cadinene",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "lycopene",
+      "name": "Lycopene",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "beta-carotene",
+      "name": "Beta-carotene",
+      "aliases": [
+        "carotene"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "geranyl-acetate",
+      "name": "Geranyl acetate",
+      "aliases": [],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}

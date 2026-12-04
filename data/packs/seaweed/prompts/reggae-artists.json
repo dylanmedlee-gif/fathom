@@ -1,0 +1,485 @@
+{
+  "id": "reggae-artists",
+  "text": "Name a reggae artist",
+  "category": "music",
+  "notes": "Solo artists and bands, roots to dancehall.",
+  "showNotes": true,
+  "answers": [
+    {
+      "id": "bob-marley",
+      "name": "Bob Marley",
+      "aliases": [
+        "bob marley and the wailers",
+        "bob marley & the wailers",
+        "marley"
+      ],
+      "manualPopularity": 5
+    },
+    {
+      "id": "peter-tosh",
+      "name": "Peter Tosh",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "bunny-wailer",
+      "name": "Bunny Wailer",
+      "aliases": [
+        "bunny livingston"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "the-wailers",
+      "name": "The Wailers",
+      "aliases": [
+        "wailers"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "jimmy-cliff",
+      "name": "Jimmy Cliff",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "toots-and-the-maytals",
+      "name": "Toots and the Maytals",
+      "aliases": [
+        "toots & the maytals",
+        "toots hibbert",
+        "the maytals",
+        "toots"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "burning-spear",
+      "name": "Burning Spear",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "gregory-isaacs",
+      "name": "Gregory Isaacs",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "dennis-brown",
+      "name": "Dennis Brown",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "lee-scratch-perry",
+      "name": "Lee \"Scratch\" Perry",
+      "aliases": [
+        "lee scratch perry",
+        "lee perry",
+        "scratch perry"
+      ],
+      "manualPopularity": 3
+    },
+    {
+      "id": "ziggy-marley",
+      "name": "Ziggy Marley",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "damian-marley",
+      "name": "Damian Marley",
+      "aliases": [
+        "jr gong",
+        "junior gong",
+        "damian jr gong marley"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "stephen-marley",
+      "name": "Stephen Marley",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "shaggy",
+      "name": "Shaggy",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "sean-paul",
+      "name": "Sean Paul",
+      "aliases": [],
+      "manualPopularity": 4
+    },
+    {
+      "id": "ub40",
+      "name": "UB40",
+      "aliases": [
+        "ub 40"
+      ],
+      "manualPopularity": 4
+    },
+    {
+      "id": "steel-pulse",
+      "name": "Steel Pulse",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "black-uhuru",
+      "name": "Black Uhuru",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "culture",
+      "name": "Culture",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "israel-vibration",
+      "name": "Israel Vibration",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "third-world",
+      "name": "Third World",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "inner-circle",
+      "name": "Inner Circle",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "desmond-dekker",
+      "name": "Desmond Dekker",
+      "aliases": [
+        "desmond dekker and the aces"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sugar-minott",
+      "name": "Sugar Minott",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "barrington-levy",
+      "name": "Barrington Levy",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "yellowman",
+      "name": "Yellowman",
+      "aliases": [
+        "yellow man"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "eek-a-mouse",
+      "name": "Eek-A-Mouse",
+      "aliases": [
+        "eek a mouse"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "beenie-man",
+      "name": "Beenie Man",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "buju-banton",
+      "name": "Buju Banton",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "chronixx",
+      "name": "Chronixx",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "protoje",
+      "name": "Protoje",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "koffee",
+      "name": "Koffee",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "sizzla",
+      "name": "Sizzla",
+      "aliases": [
+        "sizzla kalonji"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "capleton",
+      "name": "Capleton",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "luciano",
+      "name": "Luciano",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "garnett-silk",
+      "name": "Garnett Silk",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "beres-hammond",
+      "name": "Beres Hammond",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "freddie-mcgregor",
+      "name": "Freddie McGregor",
+      "aliases": [
+        "freddie mcgregor"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "junior-murvin",
+      "name": "Junior Murvin",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "horace-andy",
+      "name": "Horace Andy",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "augustus-pablo",
+      "name": "Augustus Pablo",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "king-tubby",
+      "name": "King Tubby",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "sly-and-robbie",
+      "name": "Sly and Robbie",
+      "aliases": [
+        "sly & robbie"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "max-romeo",
+      "name": "Max Romeo",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "alpha-blondy",
+      "name": "Alpha Blondy",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "lucky-dube",
+      "name": "Lucky Dube",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "matisyahu",
+      "name": "Matisyahu",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "rebelution",
+      "name": "Rebelution",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "slightly-stoopid",
+      "name": "Slightly Stoopid",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "soja",
+      "name": "SOJA",
+      "aliases": [
+        "soldiers of jah army"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "stick-figure",
+      "name": "Stick Figure",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "tarrus-riley",
+      "name": "Tarrus Riley",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "morgan-heritage",
+      "name": "Morgan Heritage",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "alborosie",
+      "name": "Alborosie",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "jah-cure",
+      "name": "Jah Cure",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "johnny-nash",
+      "name": "Johnny Nash",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "marcia-griffiths",
+      "name": "Marcia Griffiths",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "judy-mowatt",
+      "name": "Judy Mowatt",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "rita-marley",
+      "name": "Rita Marley",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "big-youth",
+      "name": "Big Youth",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "u-roy",
+      "name": "U-Roy",
+      "aliases": [
+        "u roy"
+      ],
+      "manualPopularity": 1
+    },
+    {
+      "id": "prince-buster",
+      "name": "Prince Buster",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "ini-kamoze",
+      "name": "Ini Kamoze",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "chaka-demus-pliers",
+      "name": "Chaka Demus & Pliers",
+      "aliases": [
+        "chaka demus and pliers"
+      ],
+      "manualPopularity": 2
+    },
+    {
+      "id": "shabba-ranks",
+      "name": "Shabba Ranks",
+      "aliases": [],
+      "manualPopularity": 3
+    },
+    {
+      "id": "super-cat",
+      "name": "Super Cat",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "mad-professor",
+      "name": "Mad Professor",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "pato-banton",
+      "name": "Pato Banton",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "aswad",
+      "name": "Aswad",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "musical-youth",
+      "name": "Musical Youth",
+      "aliases": [],
+      "manualPopularity": 2
+    },
+    {
+      "id": "bitty-mclean",
+      "name": "Bitty McLean",
+      "aliases": [],
+      "manualPopularity": 1
+    },
+    {
+      "id": "the-abyssinians",
+      "name": "The Abyssinians",
+      "aliases": [
+        "abyssinians"
+      ],
+      "manualPopularity": 1,
+      "pearl": true
+    }
+  ]
+}
